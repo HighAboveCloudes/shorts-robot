@@ -52,15 +52,26 @@ def ig_encode(src):
     return out
 
 
-def publish_reel(video_path, caption, share_to_feed=True):
-    video_path = ig_encode(video_path)
-    G, tok, ig = _ctx()
-    c = request("POST", f"{G}/{ig}/media", params={"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-                                                   "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
-    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{c['id']}"
+def _public_copy(video_path):
+    """Put the video on a public link (a GitHub release on this repo) so Instagram can fetch it itself.
+    Only works when the repo is public. Returns (url, cleanup)."""
+    repo, gt = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+    h = {"Authorization": f"Bearer {gt}", "Accept": "application/vnd.github+json"}
+    tag = f"media-{int(time.time())}"
+    rel = request("POST", f"https://api.github.com/repos/{repo}/releases", data={"tag_name": tag, "name": tag, "prerelease": True}, headers=h)
     data = Path(video_path).read_bytes()
-    request("POST", uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data)),
-                                                "Content-Type": "application/octet-stream"}, timeout=1800)
+    a = request("POST", f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets", params={"name": "reel.mp4"},
+                data=data, headers={**h, "Content-Type": "video/mp4"}, timeout=600)
+    def cleanup():
+        try:
+            request("DELETE", f"https://api.github.com/repos/{repo}/releases/{rel['id']}", headers=h)
+            request("DELETE", f"https://api.github.com/repos/{repo}/git/refs/tags/{tag}", headers=h)
+        except Exception as e:
+            print("cleanup skipped:", e)
+    return a["browser_download_url"], cleanup
+
+
+def _wait_and_publish(G, ig, tok, cid):
     for _ in range(40):  # wait up to ~10 minutes for Instagram to process the video
         st = request("GET", f"{G}/{cid}", params={"fields": "status_code,status", "access_token": tok})
         if st.get("status_code") == "FINISHED":
@@ -71,6 +82,34 @@ def publish_reel(video_path, caption, share_to_feed=True):
     else:
         raise RuntimeError("Instagram processing timed out")
     return request("POST", f"{G}/{ig}/media_publish", params={"creation_id": cid, "access_token": tok})["id"]
+
+
+def publish_reel(video_path, caption, share_to_feed=True):
+    video_path = ig_encode(video_path)
+    G, tok, ig = _ctx()
+    try:
+        return _publish_resumable(G, tok, ig, video_path, caption, share_to_feed)
+    except RuntimeError as e:
+        if not os.environ.get("GITHUB_TOKEN"):
+            raise
+        print("Direct upload refused, letting Instagram fetch a public copy instead:", str(e)[:200])
+    url, cleanup = _public_copy(video_path)
+    try:
+        c = request("POST", f"{G}/{ig}/media", params={"media_type": "REELS", "video_url": url, "caption": caption,
+                                                       "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
+        return _wait_and_publish(G, ig, tok, c["id"])
+    finally:
+        cleanup()
+
+
+def _publish_resumable(G, tok, ig, video_path, caption, share_to_feed):
+    c = request("POST", f"{G}/{ig}/media", params={"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+                                                   "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
+    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{c['id']}"
+    data = Path(video_path).read_bytes()
+    request("POST", uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data)),
+                                                "Content-Type": "application/octet-stream"}, timeout=1800)
+    return _wait_and_publish(G, ig, tok, cid)
 
 
 def insights(media_id):
