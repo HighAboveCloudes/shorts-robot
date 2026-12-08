@@ -45,6 +45,14 @@ jobs:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
         run: python src/post.py
+      - name: Preview frames (test runs only)
+        if: inputs.dry_run
+        run: |
+          f=$(ls out/*.mp4 | head -1)
+          ffmpeg -loglevel error -y -i "$f" -vf "fps=1/4,scale=270:-1,tile=8x1" -frames:v 1 /tmp/preview.png
+          git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan previews && git rm -rfq . && cp /tmp/preview.png preview.png
+          git add preview.png && git commit -qm "Preview $(date -u +%F)" && git push -f origin previews
       - name: Collect stats
         if: always() && !inputs.dry_run
         env:
