@@ -22,9 +22,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
           case "${{ inputs.task }}" in
-            instagram-token) python src/instagram.py setup "${{ inputs.a }}" "${{ inputs.b }}" "${{ inputs.c }}" > ig.txt; grep -o "IG_USER_ID=[0-9A-Z_ ]*" ig.txt; echo "Page token saved as artifact (download, then delete the run).";;
             youtube-check) python src/youtube.py channel;;
             instagram-check) python src/instagram.py me;;
           esac

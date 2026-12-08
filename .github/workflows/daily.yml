@@ -43,6 +43,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
         run: python src/post.py
       - name: Preview frames (test runs only)
@@ -61,6 +62,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python src/stats.py
       - name: Save log
         if: always() && !inputs.dry_run
