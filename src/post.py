@@ -11,7 +11,8 @@ LOG = ROOT / "data" / "posted.json"
 
 def main():
     cfg = json.loads((ROOT / "config.json").read_text())
-    if cfg.get("pause"):
+    dry = os.environ.get("DRY_RUN") == "true"
+    if cfg.get("pause") and not dry:
         print("Paused in config.json, nothing posted."); return 0
     posted = json.loads(LOG.read_text()) if LOG.exists() else {}
     queue = sorted((ROOT / "scripts" / "queue").glob("*.json"))
@@ -22,6 +23,8 @@ def main():
     rec = posted.setdefault(vid, {})
     import build
     video = build.build(str(path))
+    if dry:
+        print("Test run: video built, nothing posted."); return 0
     failed = False
     if "youtube" in cfg["post_to"] and not rec.get("youtube"):
         try:
