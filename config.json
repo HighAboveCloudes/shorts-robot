@@ -1,7 +1,9 @@
 {
   "channel_series": "UNSTOPPABLE",
   "voice": "am_onyx",
-  "post_to": ["youtube", "instagram"],
+  "post_to": [
+    "youtube"
+  ],
   "post_time_utc": "22:00",
-  "pause": true
+  "pause": false
 }
