@@ -54,7 +54,7 @@ def build(script_path):
 
     out = ROOT / "out" / f"{vid}.mp4"
     cmd = ["npx", "remotion", "render", "src/index.ts", "Short", str(out), f"--props={job/'props.json'}",
-           f"--public-dir={job}", "--codec=h264", "--crf=23", "--concurrency=4", "--log=error"]
+           f"--public-dir={job}", "--codec=h264", "--crf=23", f"--concurrency={os.cpu_count() or 2}", "--log=error"]
     if BROWSER:
         cmd.append(f"--browser-executable={BROWSER}")
     subprocess.run(cmd, cwd=EDITOR, check=True)
