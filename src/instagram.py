@@ -9,6 +9,7 @@ from pathlib import Path
 from net import request
 
 V = os.environ.get("GRAPH_VERSION", "v24.0")
+IG_ACCOUNT_ID = "17841444689617793"  # unstoppable.dayone (shown in the Meta app dashboard)
 
 
 def _extend(tok):
@@ -29,10 +30,14 @@ def _extend(tok):
 def _ctx():
     tok = os.environ.get("IG_TOKEN")
     if tok:
-        tok = _extend(tok)
-        g = f"https://graph.instagram.com/{V}"
-        me = request("GET", f"{g}/me", params={"fields": "user_id,username", "access_token": tok})
-        return g, tok, me.get("user_id") or me["id"]
+        # Instagram-login tokens work on graph.instagram.com; system-user tokens (Unified login) on graph.facebook.com
+        try:
+            g = f"https://graph.instagram.com/{V}"
+            me = request("GET", f"{g}/me", params={"fields": "user_id,username", "access_token": tok}, tries=1)
+            return g, _extend(tok), me.get("user_id") or me["id"]
+        except RuntimeError:
+            ig = os.environ.get("IG_USER_ID") or IG_ACCOUNT_ID
+            return f"https://graph.facebook.com/{V}", tok, ig
     return f"https://graph.facebook.com/{V}", os.environ["IG_PAGE_TOKEN"], os.environ["IG_USER_ID"]
 
 
