@@ -1,0 +1,72 @@
+{
+  "id": "day-004",
+  "series": "DAY 4 · UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "scenes": [
+    {
+      "lines": [
+        "Motivation is a *liar*."
+      ],
+      "palette": 0,
+      "footage": "alarm clock early morning dark"
+    },
+    {
+      "lines": [
+        "It shows up when you don't need it,",
+        "and disappears the moment things get hard."
+      ],
+      "palette": 1,
+      "footage": "person lying in bed phone night"
+    },
+    {
+      "lines": [
+        "That's why waiting to feel ready",
+        "never works."
+      ],
+      "palette": 2,
+      "footage": "man staring out window rain"
+    },
+    {
+      "lines": [
+        "Discipline is different.",
+        "It doesn't care how you *feel*."
+      ],
+      "palette": 3,
+      "footage": "boxer training alone gym"
+    },
+    {
+      "lines": [
+        "Two minutes.",
+        "That's all you promise yourself.",
+        "Two minutes of the thing you're avoiding."
+      ],
+      "palette": 4,
+      "footage": "timer clock close up"
+    },
+    {
+      "lines": [
+        "Most days, two becomes twenty.",
+        "And that's how *discipline* is built."
+      ],
+      "palette": 0,
+      "footage": "man writing notebook desk lamp"
+    }
+  ],
+  "youtube": {
+    "title": "Motivation Is a Liar #shorts",
+    "description": "Day 4 of becoming unstoppable. Motivation shows up when it wants. Discipline shows up every day.\n\nNew video every day.\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "discipline",
+      "habits",
+      "self improvement",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Motivation is a liar. Discipline isn't. 🔥\n\nDay 4 of becoming unstoppable.\n\n#motivation #discipline #habits #mindset #selfimprovement #consistency"
+  }
+}

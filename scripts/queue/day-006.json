@@ -1,0 +1,73 @@
+{
+  "id": "day-006",
+  "series": "DAY 6 · UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "scenes": [
+    {
+      "lines": [
+        "You're scrolling,",
+        "and everyone seems *ahead* of you."
+      ],
+      "palette": 0,
+      "footage": "person scrolling phone dark room"
+    },
+    {
+      "lines": [
+        "Better body.",
+        "More money.",
+        "Bigger life."
+      ],
+      "palette": 1,
+      "footage": "luxury car city"
+    },
+    {
+      "lines": [
+        "But you're comparing your chapter one",
+        "to their chapter *twenty*."
+      ],
+      "palette": 2,
+      "footage": "man reading book"
+    },
+    {
+      "lines": [
+        "You don't see the years they failed.",
+        "The nights nobody watched."
+      ],
+      "palette": 3,
+      "footage": "man working late night office"
+    },
+    {
+      "lines": [
+        "Close the app.",
+        "Write your own chapter."
+      ],
+      "palette": 4,
+      "footage": "phone turned off table"
+    },
+    {
+      "lines": [
+        "Twenty chapters from now,",
+        "someone will be comparing *themselves* to you."
+      ],
+      "palette": 0,
+      "footage": "man walking forward city sunrise"
+    }
+  ],
+  "youtube": {
+    "title": "Stop Comparing Your Chapter 1 #shorts",
+    "description": "Day 6 of becoming unstoppable. You're comparing your beginning to someone else's middle.\n\nNew video every day.\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "comparison",
+      "mindset",
+      "self improvement",
+      "patience"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Stop comparing your chapter 1 to someone else's chapter 20. 📖🔥\n\nDay 6 of becoming unstoppable.\n\n#motivation #mindset #comparison #selfimprovement #patience #growth"
+  }
+}

@@ -1,0 +1,59 @@
+name: Daily video
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 22:00 UTC = 5 PM US Eastern = 1 AM Turkey
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: daily
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22", cache: npm, cache-dependency-path: editor/package-lock.json}
+      - name: Voice model (cached)
+        uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - run: |
+          mkdir -p models
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -f models/$f ] || curl -sSL -o models/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f
+          done
+          pip install -q kokoro-onnx==0.6.1 soundfile
+          sudo apt-get -qq install -y ffmpeg
+          cd editor && npm ci --silent
+      - name: Build and post
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+        run: python src/post.py
+      - name: Collect stats
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+        run: python src/stats.py
+      - name: Save log
+        if: always()
+        run: |
+          git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
+          git add data && git commit -m "Daily run $(date -u +%F)" && git push || echo "nothing to save"
+      - name: Keep the video for 14 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: video, path: out/*.mp4, retention-days: 14, if-no-files-found: ignore}

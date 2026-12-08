@@ -1,0 +1,78 @@
+{
+  "id": "day-002",
+  "series": "DAY 2 · UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 3,
+  "scenes": [
+    {
+      "lines": [
+        "December, 1914.",
+        "Thomas Edison is sixty-seven years old,",
+        "and his factory is on *fire*."
+      ],
+      "palette": 2,
+      "footage": "factory fire night flames"
+    },
+    {
+      "lines": [
+        "Years of work.",
+        "Machines. Records. Prototypes.",
+        "All of it burning in one night."
+      ],
+      "palette": 2,
+      "footage": "burning embers sparks"
+    },
+    {
+      "lines": [
+        "His son finds him calmly watching the flames.",
+        "And Edison says,",
+        "go get your mother. She'll never see a fire like this again."
+      ],
+      "palette": 4,
+      "footage": "old man watching fire"
+    },
+    {
+      "lines": [
+        "The next morning, he looks at the ashes and says,",
+        "all our mistakes are burned up.",
+        "Now we can start *anew*."
+      ],
+      "palette": 0,
+      "footage": "ashes smoke morning"
+    },
+    {
+      "lines": [
+        "Three weeks later,",
+        "the factory was already working again."
+      ],
+      "palette": 1,
+      "footage": "workers rebuilding construction"
+    },
+    {
+      "lines": [
+        "You will lose things you built.",
+        "The question is,",
+        "will you *rebuild*?"
+      ],
+      "palette": 4,
+      "footage": "hands building brick wall"
+    }
+  ],
+  "youtube": {
+    "title": "He Watched His Life's Work Burn. Then He Said This. #shorts",
+    "description": "Day 2 of becoming unstoppable. In December 1914, Thomas Edison's factory burned down when he was 67. His answer is a lesson for anyone who has lost something they built.\n\nNew video every day.\n\n#motivation #edison #resilience #mindset #shorts",
+    "tags": [
+      "motivation",
+      "thomas edison",
+      "resilience",
+      "comeback",
+      "mindset",
+      "true story"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "December 1914. Edison's factory is on fire. He's 67. What he said next changed how I see failure. 🔥\n\nDay 2 of becoming unstoppable.\n\n#motivation #edison #resilience #mindset #comeback #neverquit #history"
+  }
+}

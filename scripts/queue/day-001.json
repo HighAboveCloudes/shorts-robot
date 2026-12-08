@@ -1,0 +1,76 @@
+{
+  "id": "day-001",
+  "series": "DAY 1 · UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "scenes": [
+    {
+      "lines": [
+        "Nobody is coming to *save* you."
+      ],
+      "palette": 0,
+      "footage": "man standing alone city night rain"
+    },
+    {
+      "lines": [
+        "Not your parents.",
+        "Not your friends.",
+        "Not some lucky break."
+      ],
+      "palette": 1,
+      "footage": "empty road fog"
+    },
+    {
+      "lines": [
+        "You keep waiting for the right moment,",
+        "the right mood,",
+        "the right person to push you."
+      ],
+      "palette": 2,
+      "footage": "person waiting bus stop night"
+    },
+    {
+      "lines": [
+        "But here's the truth.",
+        "That's the *best* news you'll ever hear."
+      ],
+      "palette": 4,
+      "footage": "sunrise mountain silhouette"
+    },
+    {
+      "lines": [
+        "Because if nobody's coming,",
+        "then *you* get to decide",
+        "who you become."
+      ],
+      "palette": 3,
+      "footage": "man walking toward light tunnel"
+    },
+    {
+      "lines": [
+        "So stop waiting.",
+        "Start today.",
+        "Day one."
+      ],
+      "palette": 0,
+      "footage": "runner at dawn"
+    }
+  ],
+  "youtube": {
+    "title": "Nobody Is Coming To Save You #shorts",
+    "description": "Day 1 of becoming unstoppable. Nobody is coming to save you, and that's the best news you'll ever hear.\n\nNew video every day. Subscribe and start your Day 1.\n\n#motivation #discipline #selfimprovement #mindset #shorts",
+    "tags": [
+      "motivation",
+      "discipline",
+      "self improvement",
+      "mindset",
+      "motivational video",
+      "day one"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Nobody is coming to save you. And that's the best news you'll ever hear. 🔥\n\nDay 1 of becoming unstoppable. Follow for Day 2.\n\n#motivation #discipline #mindset #selfimprovement #grind #motivationalquotes #dayone"
+  }
+}

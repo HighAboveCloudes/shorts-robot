@@ -1,0 +1,33 @@
+name: One-time setup helpers
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "instagram-token | youtube-check | instagram-check | test-video"
+        required: true
+      a: {description: "Meta app id (instagram-token)", required: false}
+      b: {description: "Meta app secret (instagram-token)", required: false}
+      c: {description: "Short user token from Graph API Explorer (instagram-token)", required: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: echo "::add-mask::${{ inputs.b }}"; echo "::add-mask::${{ inputs.c }}"
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+        run: |
+          case "${{ inputs.task }}" in
+            instagram-token) python src/instagram.py setup "${{ inputs.a }}" "${{ inputs.b }}" "${{ inputs.c }}" > ig.txt; grep -o "IG_USER_ID=[0-9A-Z_ ]*" ig.txt; echo "Page token saved as artifact (download, then delete the run).";;
+            youtube-check) python src/youtube.py channel;;
+            instagram-check) python src/instagram.py me;;
+          esac
+      - if: inputs.task == 'instagram-token'
+        uses: actions/upload-artifact@v4
+        with: {name: ig-token, path: ig.txt, retention-days: 1}

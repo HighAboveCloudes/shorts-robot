@@ -1,0 +1,72 @@
+"""YouTube: one-time sign-in, upload a Short, list and manage the channel's videos.
+Secrets (env): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN."""
+import os, sys, urllib.parse
+from pathlib import Path
+from net import request, form
+
+SCOPES = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly"
+REDIRECT = "http://localhost"
+
+def consent_url(client_id):
+    q = {"client_id": client_id, "redirect_uri": REDIRECT, "response_type": "code", "scope": SCOPES,
+         "access_type": "offline", "prompt": "consent"}
+    return "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode(q)
+
+def exchange_code(client_id, client_secret, code):
+    r = form("https://oauth2.googleapis.com/token", {"code": code, "client_id": client_id, "client_secret": client_secret,
+                                                      "redirect_uri": REDIRECT, "grant_type": "authorization_code"})
+    return r["refresh_token"]
+
+def access_token():
+    r = form("https://oauth2.googleapis.com/token", {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                                      "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
+    return r["access_token"]
+
+def _auth():
+    return {"Authorization": f"Bearer {access_token()}"}
+
+def upload(video_path, title, description, tags, ai_realistic=False, privacy="public"):
+    meta = {"snippet": {"title": title[:100], "description": description, "tags": tags, "categoryId": "22"},
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(ai_realistic)}}
+    size = Path(video_path).stat().st_size
+    h = {**_auth(), "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
+    resp, _ = request("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                      data=meta, headers=h, raw=True)
+    loc = resp.headers["Location"]
+    r = request("PUT", loc, data=Path(video_path).read_bytes(), headers={"Content-Type": "video/mp4"}, timeout=1800)
+    return r["id"]
+
+def my_channel():
+    r = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(),
+                params={"part": "snippet,statistics,contentDetails", "mine": "true"})
+    return r["items"][0] if r.get("items") else None
+
+def my_videos():
+    ch = my_channel()
+    if not ch: return []
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    r = request("GET", "https://www.googleapis.com/youtube/v3/playlistItems", headers=_auth(),
+                params={"part": "snippet", "playlistId": uploads, "maxResults": 50})
+    return [{"id": i["snippet"]["resourceId"]["videoId"], "title": i["snippet"]["title"], "date": i["snippet"]["publishedAt"]} for i in r.get("items", [])]
+
+def set_private(video_id):
+    """Hide an old video (can be undone in YouTube Studio), safer than deleting."""
+    request("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status", headers=_auth(),
+            data={"id": video_id, "status": {"privacyStatus": "private"}})
+
+def stats(video_ids):
+    r = request("GET", "https://www.googleapis.com/youtube/v3/videos", headers=_auth(),
+                params={"part": "statistics", "id": ",".join(video_ids)})
+    return {i["id"]: i["statistics"] for i in r.get("items", [])}
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "url":
+        print(consent_url(os.environ["YT_CLIENT_ID"]))
+    elif cmd == "code":  # python youtube.py code "<the whole localhost URL or just the code>"
+        raw = sys.argv[2]
+        code = urllib.parse.parse_qs(urllib.parse.urlparse(raw).query).get("code", [raw])[0]
+        print(exchange_code(os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"], code))
+    elif cmd == "channel":
+        ch = my_channel(); print(ch["snippet"]["title"], ch["statistics"])
+        for v in my_videos(): print(v)

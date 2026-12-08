@@ -1,0 +1,68 @@
+"""Visuals step: fetch a free vertical stock clip (Pexels, then Pixabay) or make a free AI image
+(Cloudflare Workers AI, FLUX schnell) for each scene. Keys come from environment variables:
+PEXELS_API_KEY, PIXABAY_API_KEY, CF_ACCOUNT_ID, CF_API_TOKEN. Not tested yet (blocked in this sandbox)."""
+import base64, json, os, urllib.parse, urllib.request
+from pathlib import Path
+
+STYLE = "cinematic, moody dark lighting, warm golden rim light, film grain, shallow depth of field, no text, no faces in close-up"
+
+def _get(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "shorts-bot/0.1", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+def _download(url, dest):
+    Path(dest).write_bytes(_get(url))
+    return dest
+
+def pexels_video(query, dest, used=()):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key: return None
+    q = urllib.parse.urlencode({"query": query, "orientation": "portrait", "size": "medium", "per_page": 15})
+    data = json.loads(_get(f"https://api.pexels.com/videos/search?{q}", {"Authorization": key}))
+    for v in data.get("videos", []):
+        if str(v["id"]) in used or v.get("duration", 0) < 4: continue
+        files = [f for f in v["video_files"] if f.get("height") and f["height"] >= 1280 and f["height"] > f["width"]]
+        if files:
+            best = min(files, key=lambda f: abs(f["height"] - 1920))
+            return {"src": _download(best["link"], dest), "id": str(v["id"]), "credit": v["user"]["name"]}
+    return None
+
+def pixabay_video(query, dest, used=()):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key: return None
+    q = urllib.parse.urlencode({"key": key, "q": query, "per_page": 20, "safesearch": "true"})
+    data = json.loads(_get(f"https://pixabay.com/api/videos/?{q}"))
+    for h in data.get("hits", []):
+        if str(h["id"]) in used: continue
+        v = h["videos"].get("large") or h["videos"].get("medium")
+        if v and v.get("url"):
+            return {"src": _download(v["url"], dest), "id": str(h["id"]), "credit": h.get("user", "")}
+    return None
+
+def flux_image(prompt, dest):
+    acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if not (acc and tok): return None
+    body = json.dumps({"prompt": f"{prompt}, {STYLE}, vertical 9:16", "steps": 4}).encode()
+    req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell",
+                                 data=body, headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        img = json.loads(r.read())["result"]["image"]
+    Path(dest).write_bytes(base64.b64decode(img))
+    return {"src": dest, "id": "ai", "credit": "AI image"}
+
+def scene_background(scene, idx, folder, used):
+    """footage query first; AI image if the scene asks for one or no clip is found; else procedural."""
+    folder = Path(folder); folder.mkdir(parents=True, exist_ok=True)
+    if scene.get("image_prompt"):
+        r = flux_image(scene["image_prompt"], str(folder / f"s{idx}.jpg"))
+        if r: return {"kind": "image", "src": r["src"]}, r
+    if scene.get("footage"):
+        for fn in (pexels_video, pixabay_video):
+            try:
+                r = fn(scene["footage"], str(folder / f"s{idx}.mp4"), used)
+            except Exception as e:
+                print("footage error:", fn.__name__, e); r = None
+            if r:
+                used.add(r["id"]); return {"kind": "video", "src": r["src"]}, r
+    return None, None

@@ -1,0 +1,6 @@
+.venv/
+models/
+out/
+editor/node_modules/
+__pycache__/
+*.wav
