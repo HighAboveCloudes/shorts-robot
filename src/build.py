@@ -14,7 +14,7 @@ def loudness(path):
     """Bring the audio to -14 LUFS, the level Shorts and Reels play at."""
     tmp = Path(str(path) + ".tmp.mp4")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(path), "-c:v", "copy",
-                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(tmp)], check=True)
+                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(tmp)], check=True)
     tmp.replace(path)
 
 def build(script_path):

@@ -47,7 +47,8 @@ def publish_reel(video_path, caption, share_to_feed=True):
                                                    "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
     cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{c['id']}"
     data = Path(video_path).read_bytes()
-    request("POST", uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))}, timeout=1800)
+    request("POST", uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data)),
+                                                "Content-Type": "application/octet-stream"}, timeout=1800)
     for _ in range(40):  # wait up to ~10 minutes for Instagram to process the video
         st = request("GET", f"{G}/{cid}", params={"fields": "status_code,status", "access_token": tok})
         if st.get("status_code") == "FINISHED":
