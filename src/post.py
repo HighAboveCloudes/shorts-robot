@@ -15,6 +15,12 @@ def main():
     if cfg.get("pause") and not dry:
         print("Paused in config.json, nothing posted."); return 0
     posted = json.loads(LOG.read_text()) if LOG.exists() else {}
+    # A late scheduled run must not post twice in one day (e.g. after a manual post the same evening).
+    last = max((r.get("date", "") for r in posted.values()), default="")
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and last and not dry:
+        hours = (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() / 3600
+        if hours < 12:
+            print(f"Already posted {hours:.1f}h ago, skipping this scheduled run."); return 0
     queue = sorted((ROOT / "scripts" / "queue").glob("*.json"))
     todo = [p for p in queue if not all(posted.get(p.stem, {}).get(k) for k in cfg["post_to"])]
     if not todo:
