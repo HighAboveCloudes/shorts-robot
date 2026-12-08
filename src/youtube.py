@@ -1,6 +1,6 @@
 """YouTube: one-time sign-in, upload a Short, list and manage the channel's videos.
 Secrets (env): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN."""
-import os, sys, urllib.parse
+import os, sys, time, urllib.parse
 from pathlib import Path
 from net import request, form
 
@@ -17,9 +17,13 @@ def exchange_code(client_id, client_secret, code):
                                                       "redirect_uri": REDIRECT, "grant_type": "authorization_code"})
     return r["refresh_token"]
 
+_tok = {}
 def access_token():
+    if _tok.get("v") and _tok["exp"] > time.time():
+        return _tok["v"]
     r = form("https://oauth2.googleapis.com/token", {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
                                                       "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
+    _tok.update(v=r["access_token"], exp=time.time() + r.get("expires_in", 3600) - 120)
     return r["access_token"]
 
 def _auth():

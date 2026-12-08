@@ -1,7 +1,16 @@
 """Tiny HTTP helpers (standard library only, so the robot has fewer things that can break)."""
-import json, urllib.parse, urllib.request
+import json, time, urllib.parse, urllib.request
 
-def request(method, url, data=None, headers=None, params=None, raw=False, timeout=300):
+def request(method, url, data=None, headers=None, params=None, raw=False, timeout=300, tries=4):
+    for i in range(tries):
+        try:
+            return _request(method, url, data, headers, params, raw, timeout)
+        except RuntimeError as e:
+            if i == tries - 1 or not any(f"-> {c}" in str(e) for c in (429, 500, 502, 503, 504)):
+                raise
+            time.sleep(5 * (i + 1))
+
+def _request(method, url, data=None, headers=None, params=None, raw=False, timeout=300):
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     body = None
