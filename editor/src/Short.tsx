@@ -14,6 +14,7 @@ export type ShortProps = {
   durationSec: number; series: string; voice: string; music: string;
   sfx: {src: string; at: number; vol: number}[];
   words: Word[]; scenes: Scene[];
+  hook?: {text: string; until: number};
 };
 
 // Signature colours: deep night blues + warm gold highlight
@@ -54,27 +55,32 @@ const SceneBg: React.FC<{scene: Scene; idx: number}> = ({scene, idx}) => {
   const f = useCurrentFrame();
   const len = Math.max(1, Math.round((scene.e - scene.s) * FPS));
   const zoom = interpolate(f, [0, len], [1.08, 1.2]);
-  const punch = interpolate(f, [0, 6], [1.12, 1], {extrapolateRight: 'clamp'});
+  const punch = idx === 0
+    ? interpolate(f, [0, 10], [1.45, 1], {extrapolateRight: 'clamp'})
+    : interpolate(f, [0, 6], [1.12, 1], {extrapolateRight: 'clamp'});
+  const jolt = idx === 0 ? interpolate(f, [0, 12], [1, 0], {extrapolateRight: 'clamp'}) : 0;
   const media = scene.bg.kind === 'image'
     ? <Img src={staticFile(scene.bg.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     : scene.bg.kind === 'video'
       ? <OffthreadVideo src={staticFile(scene.bg.src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       : <Procedural palette={scene.bg.palette} seed={`s${idx}`} len={len} />;
   return (
-    <AbsoluteFill style={{transform: `scale(${zoom * punch}) translateX(${(idx % 2 ? -1 : 1) * interpolate(f, [0, len], [0, 1.5])}%)`}}>
+    <AbsoluteFill style={{transform: `scale(${zoom * punch}) translate(${(idx % 2 ? -1 : 1) * interpolate(f, [0, len], [0, 1.5]) + jolt * 1.2 * Math.sin(f * 2.1)}%, ${jolt * 1.2 * Math.cos(f * 2.7)}%)`}}>
       {media}
       {scene.bg.kind !== 'procedural' && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,.55) 100%)'}} />}
     </AbsoluteFill>
   );
 };
 
-// Group words into short caption chunks (max 3 words, break on punctuation)
+// Group words into punchy caption chunks: 1-2 words, long words stand alone
 const chunk = (words: Word[]) => {
   const out: Word[][] = [];
   let cur: Word[] = [];
   words.forEach((w, i) => {
     cur.push(w);
-    const end = /[.!?,;:]$/.test(w.t) || cur.length >= 3 || w.emph || (words[i + 1] && words[i + 1].emph) || (words[i + 1] && words[i + 1].s - w.e > 0.25);
+    const clean = w.t.replace(/[^\w']/g, '');
+    const nxt = words[i + 1] ? words[i + 1].t.replace(/[^\w']/g, '') : '';
+    const end = /[.!?,;:]$/.test(w.t) || cur.length >= 2 || clean.length >= 6 || nxt.length >= 6 || w.emph || (words[i + 1] && words[i + 1].emph) || (words[i + 1] && words[i + 1].s - w.e > 0.25);
     if (end) { out.push(cur); cur = []; }
   });
   if (cur.length) out.push(cur);
@@ -101,7 +107,7 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
           const clean = w.t.replace(/[*]/g, '');
           return (
             <span key={i} style={{
-              fontFamily: ANTON, fontSize: w.emph ? 175 : 132, textTransform: 'uppercase', letterSpacing: 1,
+              fontFamily: ANTON, fontSize: w.emph ? 170 : 140, textTransform: 'uppercase', letterSpacing: 1,
               color: w.emph ? GOLD : active ? '#ffffff' : 'rgba(255,255,255,0.55)',
               WebkitTextStroke: '6px #000', paintOrder: 'stroke fill',
               textShadow: w.emph ? `0 0 40px ${GOLD}99, 0 8px 0 #000` : '0 8px 0 #000, 0 0 30px rgba(0,0,0,.7)',
@@ -114,7 +120,26 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
   );
 };
 
-const Overlay: React.FC<{series: string; durationSec: number; cuts: number[]}> = ({series, durationSec, cuts}) => {
+const Hook: React.FC<{text: string; until: number}> = ({text, until}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const end = until * fps;
+  if (f > end + 8) return null;
+  const inn = spring({frame: f, fps, config: {damping: 14, stiffness: 260, mass: 0.5}});
+  const out = interpolate(f, [end, end + 8], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', top: 230, width: '100%', padding: '0 80px', textAlign: 'center', opacity: out, transform: `scale(${0.85 + 0.15 * inn})`}}>
+      {text.split(' ').map((w, i) => {
+        const hot = w.startsWith('*');
+        return <span key={i} style={{fontFamily: ANTON, fontSize: 92, lineHeight: 1.08, textTransform: 'uppercase', display: 'inline-block', margin: '0 12px',
+          color: hot ? '#111' : '#fff', background: hot ? GOLD : 'transparent', padding: hot ? '0 14px' : 0,
+          WebkitTextStroke: hot ? '0' : '5px #000', paintOrder: 'stroke fill', textShadow: hot ? 'none' : '0 6px 0 #000'}}>{w.replace(/[*]/g, '')}</span>;
+      })}
+    </div>
+  );
+};
+
+const Overlay: React.FC<{series: string; durationSec: number; cuts: number[]; hookUntil: number}> = ({series, durationSec, cuts, hookUntil}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const p = f / (durationSec * fps);
@@ -125,7 +150,7 @@ const Overlay: React.FC<{series: string; durationSec: number; cuts: number[]}> =
       <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, transparent 45%, rgba(0,0,0,.75) 100%)'}} />
       <AbsoluteFill style={{opacity: 0.035, backgroundImage: `repeating-radial-gradient(circle at ${grain * 100}% ${random(`h${f}`) * 100}%, #fff 0 1px, transparent 1px 3px)`}} />
       <AbsoluteFill style={{background: '#fff', opacity: flash * 0.35}} />
-      <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center'}}>
+      <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center', opacity: interpolate(f, [hookUntil * fps, hookUntil * fps + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
         <span style={{fontFamily: INTER, fontWeight: 800, fontSize: 44, letterSpacing: 8, color: GOLD, background: 'rgba(0,0,0,.55)', padding: '12px 28px', borderRadius: 40, border: `2px solid ${GOLD}66`}}>{series}</span>
       </div>
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 12, width: `${p * 100}%`, background: GOLD, boxShadow: `0 0 20px ${GOLD}`}} />
@@ -142,7 +167,8 @@ export const Short: React.FC<ShortProps> = (props) => {
           <SceneBg scene={sc} idx={i} />
         </Sequence>
       ))}
-      <Overlay series={props.series} durationSec={props.durationSec} cuts={cuts} />
+      <Overlay series={props.series} durationSec={props.durationSec} cuts={cuts} hookUntil={props.hook ? props.hook.until : 0} />
+      {props.hook && <Hook text={props.hook.text} until={props.hook.until} />}
       <Captions words={props.words} />
       <Audio src={staticFile(props.voice)} />
       {props.sfx.map((x, i) => (

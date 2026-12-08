@@ -4,75 +4,73 @@
   "voice": "am_onyx",
   "music_seed": 1,
   "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Your brain uses this *trick* on you",
   "scenes": [
     {
       "lines": [
-        "December, 1914.",
-        "Thomas Edison is sixty-seven years old,",
-        "and his factory is on *fire*."
-      ],
-      "palette": 2,
-      "footage": "factory fire night flames"
-    },
-    {
-      "lines": [
-        "Years of work.",
-        "Machines. Records. Prototypes.",
-        "All of it burning in one night."
-      ],
-      "palette": 2,
-      "footage": "burning embers sparks"
-    },
-    {
-      "lines": [
-        "His son finds him calmly watching the flames.",
-        "And Edison says,",
-        "go get your mother. She'll never see a fire like this again."
-      ],
-      "palette": 4,
-      "footage": "old man watching fire"
-    },
-    {
-      "lines": [
-        "The next morning, he looks at the ashes and says,",
-        "all our mistakes are burned up.",
-        "Now we can start *anew*."
+        "Your brain has a *trick*.",
+        "It uses it on you every single day."
       ],
       "palette": 0,
-      "footage": "ashes smoke morning"
+      "image_prompt": "surreal cinematic photo, a lone man standing on a giant clock face floating in a dark void, the clock hands frozen, dramatic rim light, vertical, ultra detailed"
     },
     {
       "lines": [
-        "Three weeks later,",
-        "the factory was already working again."
+        "It never says *no*.",
+        "It just says... later."
       ],
       "palette": 1,
-      "footage": "workers rebuilding construction"
+      "footage": "man lying on couch phone dark room"
     },
     {
       "lines": [
-        "You will lose things you built.",
-        "The question is,",
-        "will you *rebuild*?"
+        "Later sounds harmless.",
+        "But later becomes tomorrow.",
+        "And tomorrow becomes *never*."
+      ],
+      "palette": 2,
+      "footage": "clock time lapse dark"
+    },
+    {
+      "lines": [
+        "So next time you hear it,",
+        "don't argue. Don't think.",
+        "Just give it *two minutes*."
       ],
       "palette": 4,
-      "footage": "hands building brick wall"
+      "footage": "man tying running shoes"
+    },
+    {
+      "lines": [
+        "Two minutes is enough to start.",
+        "And starting is the whole fight."
+      ],
+      "palette": 3,
+      "footage": "man running sunrise"
+    },
+    {
+      "lines": [
+        "Because remember..."
+      ],
+      "palette": 0,
+      "footage": "man standing alone city night"
     }
   ],
   "youtube": {
-    "title": "He Watched His Life's Work Burn. Then He Said This. #shorts",
-    "description": "Day 2 of becoming unstoppable. In December 1914, Thomas Edison's factory burned down when he was 67. His answer is a lesson for anyone who has lost something they built.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #edison #resilience #mindset #shorts",
+    "title": "Your Brain Uses This Trick On You Every Day #shorts",
+    "description": "Day 2 of becoming unstoppable. Your brain rarely says no. It says later. Here is the two-minute way to beat it.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #procrastination #mindset #shorts",
     "tags": [
       "motivation",
-      "thomas edison",
-      "resilience",
-      "comeback",
+      "discipline",
+      "procrastination",
       "mindset",
-      "true story"
+      "self improvement",
+      "two minute rule"
     ],
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "December 1914. Edison's factory is on fire. He's 67. What he said next changed how I see failure. 🔥\n\nDay 2 of becoming unstoppable.\n\n#motivation #edison #resilience #mindset #comeback #neverquit #history"
+    "caption": "Your brain never says no. It says later. 🧠\n\nWatch it twice, then go do 2 minutes of the thing you've been putting off.\n\nDay 2 of becoming unstoppable.\n\n#motivation #discipline #procrastination #mindset #selfimprovement #fyp"
   }
 }

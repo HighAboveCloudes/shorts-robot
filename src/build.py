@@ -24,7 +24,8 @@ def build(script_path):
     job = ROOT / "out" / "jobs" / vid
     shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
 
-    voice, words, scene_times = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"), speed=sc.get("speed", 0.95))
+    voice, words, scene_times = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"), speed=sc.get("speed", 0.95),
+                                                  lead=sc.get("lead", 0.25))
     duration = len(voice) / audio.SR + 0.8
     music = audio.music(duration, seed=sc.get("music_seed", 0))
     cuts = [s for s, _ in scene_times[1:]]
@@ -50,6 +51,8 @@ def build(script_path):
         scenes.append({"s": round(s if i else 0, 3), "e": round(e, 3), "bg": bg})
     props = {"durationSec": round(duration, 3), "series": sc["series"], "voice": "mix.wav", "music": "", "sfx": [],
              "words": words, "scenes": scenes}
+    if sc.get("hook_text"):  # big headline on screen for the first scene, so muted scrollers get the hook too
+        props["hook"] = {"text": sc["hook_text"], "until": round(scene_times[1][0] if len(scene_times) > 1 else 2.5, 3)}
     (job / "props.json").write_text(json.dumps(props))
     print(f"[{vid}] audio ready: {duration:.1f}s, {len(words)} words, {len(scenes)} scenes ({time.time()-t0:.0f}s)")
 
