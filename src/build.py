@@ -43,6 +43,7 @@ def build(script_path):
             bg, _ = visuals.scene_background(sc["scenes"][i], i, job / "media", used)
             if bg: bg = {**bg, "src": str(Path(bg["src"]).relative_to(ROOT))}
         bg = bg or {"kind": "procedural", "palette": sc["scenes"][i].get("palette", i)}
+        print(f"  scene {i + 1}: {bg['kind']}")
         if bg["kind"] in ("image", "video"):
             shutil.copy(ROOT / bg["src"], job / Path(bg["src"]).name)
             bg = {**bg, "src": Path(bg["src"]).name}
