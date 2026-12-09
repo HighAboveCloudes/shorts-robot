@@ -1,0 +1,72 @@
+{
+  "id": "day-009",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "You are *one decision* away",
+  "scenes": [
+    {
+      "lines": [
+        "You are *one* decision away",
+        "from a completely different life."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man standing at a fork where the road splits into a dark storm and a golden sunrise"
+    },
+    {
+      "lines": [
+        "Not a lucky break.",
+        "Not a perfect plan."
+      ],
+      "palette": 1,
+      "footage": "man walking alone road"
+    },
+    {
+      "lines": [
+        "One decision.",
+        "That you make again tomorrow.",
+        "And the day after."
+      ],
+      "palette": 4,
+      "footage": "sunrise time lapse city"
+    },
+    {
+      "lines": [
+        "That's the *secret* nobody sells you.",
+        "It's boring. It's repetitive."
+      ],
+      "palette": 2,
+      "footage": "man training gym early morning"
+    },
+    {
+      "lines": [
+        "And it works every single time."
+      ],
+      "palette": 3,
+      "footage": "man running stairs"
+    },
+    {
+      "lines": [
+        "So remember..."
+      ],
+      "palette": 0,
+      "footage": "man looking at horizon"
+    }
+  ],
+  "youtube": {
+    "title": "You're One Decision Away From a Different Life #shorts",
+    "description": "One decision, made every day, changes everything. Make it today.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "discipline",
+      "mindset",
+      "decision"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "One decision. Made again tomorrow. And the day after. 🔁\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

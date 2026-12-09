@@ -1,7 +1,11 @@
 name: Daily video
 on:
   schedule:
-    - cron: "0 22 * * *"   # 22:00 UTC = 5 PM US Eastern = 1 AM Turkey
+    # 3 slots a day (UTC). Which platforms each slot posts to is set in config.json "slots".
+    # Minute 7, not 0: GitHub drops more runs at the top of the hour.
+    - cron: "7 13 * * *"   # 8 AM US Eastern, 4 PM Turkey: YouTube
+    - cron: "7 17 * * *"   # noon US Eastern, 8 PM Turkey: YouTube + Instagram
+    - cron: "7 22 * * *"   # 5 PM US Eastern, 1 AM Turkey: YouTube + Instagram
   workflow_dispatch:
     inputs:
       dry_run:

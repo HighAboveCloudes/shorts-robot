@@ -5,6 +5,19 @@
     "youtube",
     "instagram"
   ],
-  "post_time_utc": "22:00",
-  "pause": false
+  "pause": false,
+  "slots": {
+    "13": [
+      "youtube"
+    ],
+    "17": [
+      "youtube",
+      "instagram"
+    ],
+    "22": [
+      "youtube",
+      "instagram"
+    ]
+  },
+  "min_gap_hours": 2.5
 }

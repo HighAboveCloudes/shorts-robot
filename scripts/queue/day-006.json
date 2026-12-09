@@ -1,6 +1,6 @@
 {
   "id": "day-006",
-  "series": "DAY 6 · UNSTOPPABLE",
+  "series": "BECOMING UNSTOPPABLE",
   "voice": "am_onyx",
   "music_seed": 5,
   "turn_scene": 3,
@@ -11,7 +11,8 @@
         "and everyone seems *ahead* of you."
       ],
       "palette": 0,
-      "footage": "person scrolling phone dark room"
+      "footage": "person scrolling phone dark room",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man reading a tiny book in front of a giant towering book in a dark library"
     },
     {
       "lines": [
@@ -57,7 +58,7 @@
   ],
   "youtube": {
     "title": "Stop Comparing Your Chapter 1 #shorts",
-    "description": "Day 6 of becoming unstoppable. You're comparing your beginning to someone else's middle.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "description": "You're comparing your beginning to someone else's middle.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
     "tags": [
       "motivation",
       "comparison",
@@ -68,6 +69,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "Stop comparing your chapter 1 to someone else's chapter 20. 📖🔥\n\nDay 6 of becoming unstoppable.\n\n#motivation #mindset #comparison #selfimprovement #patience #growth"
-  }
+    "caption": "Stop comparing your chapter 1 to someone else's chapter 20. 📖🔥\n\n#motivation #mindset #comparison #selfimprovement #patience #growth"
+  },
+  "hook_text": "Stop comparing your *chapter 1*",
+  "lead": 0.1
 }

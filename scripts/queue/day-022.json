@@ -1,0 +1,74 @@
+{
+  "id": "day-022",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Who are you when *nobody* is watching",
+  "scenes": [
+    {
+      "lines": [
+        "Who are you",
+        "when *nobody* is watching?"
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man training alone in a dark warehouse lit by a single hanging bulb"
+    },
+    {
+      "lines": [
+        "Anyone can work hard",
+        "when people are clapping."
+      ],
+      "palette": 1,
+      "footage": "crowd cheering"
+    },
+    {
+      "lines": [
+        "But the real you",
+        "shows up at eleven P.M.",
+        "when you could skip."
+      ],
+      "palette": 2,
+      "footage": "man training night gym"
+    },
+    {
+      "lines": [
+        "That's where *champions* are built.",
+        "In the dark."
+      ],
+      "palette": 4,
+      "footage": "boxer training alone"
+    },
+    {
+      "lines": [
+        "The applause comes later.",
+        "Way later."
+      ],
+      "palette": 3,
+      "footage": "athlete victory"
+    },
+    {
+      "lines": [
+        "So tonight,",
+        "ask yourself..."
+      ],
+      "palette": 0,
+      "footage": "man looking mirror night"
+    }
+  ],
+  "youtube": {
+    "title": "Who Are You When Nobody's Watching? #shorts",
+    "description": "Your real character is built in private.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "character",
+      "discipline",
+      "motivation",
+      "integrity"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Champions are built when the cameras are off. 🎥\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

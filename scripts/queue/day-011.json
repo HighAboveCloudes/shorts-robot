@@ -1,0 +1,73 @@
+{
+  "id": "day-011",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Nobody *claps* for day 37",
+  "scenes": [
+    {
+      "lines": [
+        "Nobody claps for day *thirty-seven*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a lone runner on an endless track inside a giant empty stadium at night, one spotlight"
+    },
+    {
+      "lines": [
+        "Day one gets applause.",
+        "The big win gets applause."
+      ],
+      "palette": 1,
+      "footage": "crowd cheering stadium"
+    },
+    {
+      "lines": [
+        "But the quiet middle?",
+        "Nobody's watching.",
+        "Nobody cares."
+      ],
+      "palette": 2,
+      "footage": "empty gym night"
+    },
+    {
+      "lines": [
+        "That's exactly where",
+        "*most* people quit."
+      ],
+      "palette": 4,
+      "footage": "man tired sitting alone"
+    },
+    {
+      "lines": [
+        "And that's exactly where",
+        "you can pass all of them."
+      ],
+      "palette": 3,
+      "footage": "runner overtaking track"
+    },
+    {
+      "lines": [
+        "So keep going.",
+        "Even when..."
+      ],
+      "palette": 0,
+      "footage": "man running alone night city"
+    }
+  ],
+  "youtube": {
+    "title": "Nobody Claps For Day 37 #shorts",
+    "description": "The quiet middle is where most people quit. And where winners are made.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "consistency",
+      "discipline",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Day 1 gets applause. Day 1000 gets applause. Day 37 gets nothing. Keep going anyway. 👏\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

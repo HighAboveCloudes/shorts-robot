@@ -1,6 +1,6 @@
 {
   "id": "day-007",
-  "series": "DAY 7 · UNSTOPPABLE",
+  "series": "BECOMING UNSTOPPABLE",
   "voice": "am_onyx",
   "music_seed": 6,
   "turn_scene": 3,
@@ -11,7 +11,8 @@
         "you said *Day one*."
       ],
       "palette": 0,
-      "footage": "calendar marking days"
+      "footage": "calendar marking days",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a road covered with abandoned running shoes, one man still walking forward into the light"
     },
     {
       "lines": [
@@ -57,7 +58,7 @@
   ],
   "youtube": {
     "title": "One Week. Most People Quit By Now. #shorts",
-    "description": "Day 7 of becoming unstoppable. One week done. Here's why the next week matters even more.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "description": "One week done. Here's why the next week matters even more.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
     "tags": [
       "motivation",
       "consistency",
@@ -68,6 +69,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "One week. Most people quit by now. You didn't. 🔥\n\nDay 7 of becoming unstoppable. Comment 'day 7' if you're still here.\n\n#motivation #consistency #discipline #habits #mindset #oneweek"
-  }
+    "caption": "One week. Most people quit by now. You didn't. 🔥\n\nComment 'day 7' if you're still here.\n\n#motivation #consistency #discipline #habits #mindset #oneweek"
+  },
+  "hook_text": "Most people *quit* by now",
+  "lead": 0.1
 }

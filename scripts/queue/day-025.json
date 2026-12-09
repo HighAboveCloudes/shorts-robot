@@ -1,0 +1,71 @@
+{
+  "id": "day-025",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Losers have goals *too*",
+  "scenes": [
+    {
+      "lines": [
+        "Losers have goals *too*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, two runners at a starting line, one surrounded by gears and machinery, one empty-handed, dramatic"
+    },
+    {
+      "lines": [
+        "Every athlete wants gold.",
+        "Every student wants an A."
+      ],
+      "palette": 1,
+      "footage": "athletes starting line race"
+    },
+    {
+      "lines": [
+        "The goal doesn't *separate* them.",
+        "The system does."
+      ],
+      "palette": 4,
+      "footage": "man planning notebook calendar"
+    },
+    {
+      "lines": [
+        "What you do every day",
+        "beats what you want someday."
+      ],
+      "palette": 3,
+      "footage": "man training daily routine"
+    },
+    {
+      "lines": [
+        "So stop staring at the goal.",
+        "Build the routine."
+      ],
+      "palette": 2,
+      "footage": "man running morning"
+    },
+    {
+      "lines": [
+        "Because remember..."
+      ],
+      "palette": 0,
+      "footage": "man silhouette sunset"
+    }
+  ],
+  "youtube": {
+    "title": "Losers Have Goals Too #shorts",
+    "description": "Everyone wants to win. Systems decide who does.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "systems",
+      "goals",
+      "habits",
+      "discipline"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Everyone has the same goal. Not everyone has a system. ⚙️\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

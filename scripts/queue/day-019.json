@@ -1,0 +1,72 @@
+{
+  "id": "day-019",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Your comfort zone is *lying*",
+  "scenes": [
+    {
+      "lines": [
+        "Your comfort zone",
+        "is *lying* to you."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a cozy armchair slowly sinking into quicksand in a dark empty desert"
+    },
+    {
+      "lines": [
+        "It says you're safe.",
+        "You're not. You're *stuck*."
+      ],
+      "palette": 1,
+      "footage": "man on couch tv dark"
+    },
+    {
+      "lines": [
+        "Everything you want",
+        "is on the other side of awkward."
+      ],
+      "palette": 4,
+      "footage": "man walking into light tunnel"
+    },
+    {
+      "lines": [
+        "The awkward call.",
+        "The hard workout.",
+        "The first post."
+      ],
+      "palette": 2,
+      "footage": "man nervous phone call"
+    },
+    {
+      "lines": [
+        "Do one uncomfortable thing today."
+      ],
+      "palette": 3,
+      "footage": "cold water swim"
+    },
+    {
+      "lines": [
+        "Because your comfort zone..."
+      ],
+      "palette": 0,
+      "footage": "man silhouette door light"
+    }
+  ],
+  "youtube": {
+    "title": "Your Comfort Zone Is Lying To You #shorts",
+    "description": "Comfortable today. Stuck in five years.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "comfort zone",
+      "growth",
+      "motivation",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Comfortable now. Stuck later. Choose your hard. 🔥\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

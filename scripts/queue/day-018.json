@@ -1,0 +1,73 @@
+{
+  "id": "day-018",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Read this if you want to *quit*",
+  "scenes": [
+    {
+      "lines": [
+        "If you want to *quit* today,",
+        "listen."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man kneeling in the rain on a mountain ridge, a faint golden light breaking through the clouds"
+    },
+    {
+      "lines": [
+        "You're not tired of the goal.",
+        "You're tired of *waiting* for it."
+      ],
+      "palette": 1,
+      "footage": "man sitting rain alone"
+    },
+    {
+      "lines": [
+        "That's normal.",
+        "Results always show up late."
+      ],
+      "palette": 3,
+      "footage": "seed growing time lapse"
+    },
+    {
+      "lines": [
+        "Some bamboo grows roots underground for years",
+        "before anything shows above ground."
+      ],
+      "palette": 4,
+      "footage": "bamboo forest"
+    },
+    {
+      "lines": [
+        "You might be one week",
+        "from your breakthrough."
+      ],
+      "palette": 2,
+      "footage": "man climbing mountain"
+    },
+    {
+      "lines": [
+        "So before you quit,",
+        "read this again."
+      ],
+      "palette": 0,
+      "footage": "man standing mountain top"
+    }
+  ],
+  "youtube": {
+    "title": "Read This If You Want To Quit #shorts",
+    "description": "Before you quit, remember why you started.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "dont quit",
+      "motivation",
+      "keep going",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Send this to someone who's about to give up. 🫡\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

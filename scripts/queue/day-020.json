@@ -1,0 +1,73 @@
+{
+  "id": "day-020",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "She started at *40*",
+  "scenes": [
+    {
+      "lines": [
+        "She didn't design her first dress",
+        "until she was *forty*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a woman standing in a vast dark hall filled with floating white wedding dresses, cinematic light"
+    },
+    {
+      "lines": [
+        "Vera Wang",
+        "missed her Olympic skating dream."
+      ],
+      "palette": 1,
+      "footage": "figure skating ice rink"
+    },
+    {
+      "lines": [
+        "She worked as an editor",
+        "for years."
+      ],
+      "palette": 2,
+      "footage": "woman office working"
+    },
+    {
+      "lines": [
+        "Then, at forty,",
+        "she started *over*."
+      ],
+      "palette": 4,
+      "footage": "fashion sketch drawing"
+    },
+    {
+      "lines": [
+        "Today her name",
+        "is on dresses around the world."
+      ],
+      "palette": 3,
+      "footage": "wedding dress runway"
+    },
+    {
+      "lines": [
+        "So stop saying it's too late.",
+        "It's not. Because..."
+      ],
+      "palette": 0,
+      "footage": "woman looking city window"
+    }
+  ],
+  "youtube": {
+    "title": "She Was 40 When She Started. Now She's a Legend. #shorts",
+    "description": "Vera Wang designed her first dress at 40. Your timeline is your own.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "late bloomer",
+      "vera wang",
+      "success"
+    ],
+    "ai_realistic": true
+  },
+  "instagram": {
+    "caption": "40 isn't late. It's just your starting line. 👗\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

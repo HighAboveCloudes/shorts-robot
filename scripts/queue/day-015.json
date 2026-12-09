@@ -1,0 +1,74 @@
+{
+  "id": "day-015",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Your phone is *winning*",
+  "scenes": [
+    {
+      "lines": [
+        "Thousands of engineers",
+        "are paid to keep you *scrolling*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, giant glowing smartphone with chains wrapped around a tiny man, dark void"
+    },
+    {
+      "lines": [
+        "You're not weak.",
+        "You're outnumbered."
+      ],
+      "palette": 1,
+      "footage": "phone notifications screen"
+    },
+    {
+      "lines": [
+        "So stop fighting with willpower.",
+        "Fight with *distance*."
+      ],
+      "palette": 4,
+      "footage": "phone in drawer"
+    },
+    {
+      "lines": [
+        "Phone in another room.",
+        "Notifications off.",
+        "One hour of real work."
+      ],
+      "palette": 3,
+      "footage": "man working desk focused"
+    },
+    {
+      "lines": [
+        "You'll be shocked",
+        "what you can do in one hour."
+      ],
+      "palette": 2,
+      "footage": "man writing whiteboard"
+    },
+    {
+      "lines": [
+        "Now put the phone down.",
+        "Because..."
+      ],
+      "palette": 0,
+      "footage": "man putting phone down"
+    }
+  ],
+  "youtube": {
+    "title": "Your Phone Is Winning. Here's How To Fight Back. #shorts",
+    "description": "Every app is built to keep you. Build your own system to escape.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "phone addiction",
+      "focus",
+      "discipline",
+      "dopamine"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Thousands of engineers want your attention. How many are working for you? 📱\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "day-021",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "The *2-minute* rule",
+  "scenes": [
+    {
+      "lines": [
+        "Two minutes.",
+        "That's all I'm asking."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a giant hourglass in a dark desert with a man pushing it to turn it over"
+    },
+    {
+      "lines": [
+        "Don't promise an hour.",
+        "Your brain will *fight* an hour."
+      ],
+      "palette": 1,
+      "footage": "man procrastinating desk"
+    },
+    {
+      "lines": [
+        "Promise two minutes.",
+        "Your brain can't argue with that."
+      ],
+      "palette": 4,
+      "footage": "timer phone countdown"
+    },
+    {
+      "lines": [
+        "One page.",
+        "One set.",
+        "One email."
+      ],
+      "palette": 3,
+      "footage": "man reading book"
+    },
+    {
+      "lines": [
+        "Starting is the *hardest* part.",
+        "So make it tiny."
+      ],
+      "palette": 2,
+      "footage": "man lacing shoes"
+    },
+    {
+      "lines": [
+        "Go. Two minutes.",
+        "That's all..."
+      ],
+      "palette": 0,
+      "footage": "man running start"
+    }
+  ],
+  "youtube": {
+    "title": "The 2 Minute Rule That Kills Procrastination #shorts",
+    "description": "If it takes less than two minutes, do it now. If it's bigger, just start for two minutes.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "procrastination",
+      "productivity",
+      "two minute rule",
+      "habits"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Two minutes. That's all you have to give it. ⏱️\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

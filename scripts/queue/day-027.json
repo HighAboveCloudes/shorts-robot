@@ -1,0 +1,73 @@
+{
+  "id": "day-027",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Small *wins* are lying to you",
+  "scenes": [
+    {
+      "lines": [
+        "Small wins feel *useless*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a tiny man stacking glowing cubes that rise into a massive tower reaching the stars"
+    },
+    {
+      "lines": [
+        "One workout.",
+        "One page.",
+        "One good choice."
+      ],
+      "palette": 1,
+      "footage": "man doing pushup"
+    },
+    {
+      "lines": [
+        "It feels like *nothing*.",
+        "That's the trick."
+      ],
+      "palette": 2,
+      "footage": "man journaling"
+    },
+    {
+      "lines": [
+        "Stack them for a year,",
+        "and you're a different person."
+      ],
+      "palette": 4,
+      "footage": "time lapse building construction"
+    },
+    {
+      "lines": [
+        "You won't notice the change.",
+        "Everyone else will."
+      ],
+      "palette": 3,
+      "footage": "man confident walking city"
+    },
+    {
+      "lines": [
+        "So don't skip today.",
+        "Because small wins..."
+      ],
+      "palette": 0,
+      "footage": "man running night city"
+    }
+  ],
+  "youtube": {
+    "title": "Small Wins Are Lying To You (In a Good Way) #shorts",
+    "description": "Small wins feel like nothing. Stacked up, they're everything.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "habits",
+      "compound effect",
+      "motivation",
+      "consistency"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "1% better a day. It doesn't feel like much. Until it does. 📈\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

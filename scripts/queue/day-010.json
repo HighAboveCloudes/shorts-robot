@@ -1,0 +1,74 @@
+{
+  "id": "day-010",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Stop asking *how do I feel*",
+  "scenes": [
+    {
+      "lines": [
+        "Stop asking",
+        "how do I *feel* today?"
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man calmly sitting at a desk while a thunderstorm rages inside the room"
+    },
+    {
+      "lines": [
+        "Your feelings are the weather.",
+        "They change every hour."
+      ],
+      "palette": 1,
+      "footage": "storm clouds time lapse"
+    },
+    {
+      "lines": [
+        "Ask a better question.",
+        "What did I *promise* myself?"
+      ],
+      "palette": 4,
+      "footage": "man writing in notebook"
+    },
+    {
+      "lines": [
+        "The people you admire",
+        "don't feel ready either.",
+        "They just don't ask."
+      ],
+      "palette": 2,
+      "footage": "athlete training rain"
+    },
+    {
+      "lines": [
+        "They show up.",
+        "Rain or shine."
+      ],
+      "palette": 3,
+      "footage": "man running rain"
+    },
+    {
+      "lines": [
+        "So tomorrow morning,",
+        "stop asking..."
+      ],
+      "palette": 0,
+      "footage": "alarm clock morning"
+    }
+  ],
+  "youtube": {
+    "title": "Stop Asking How You Feel. Ask This Instead. #shorts",
+    "description": "Feelings are weather. Your schedule is climate.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "discipline",
+      "motivation",
+      "mindset",
+      "habits"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Feelings are the weather. Your habits are the climate. 🌦️\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

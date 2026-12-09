@@ -1,0 +1,73 @@
+{
+  "id": "day-024",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "This is your sign to *start*",
+  "scenes": [
+    {
+      "lines": [
+        "You've been waiting for a *sign*.",
+        "This is it."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a giant glowing neon arrow sign in the middle of a dark forest pointing up a mountain path"
+    },
+    {
+      "lines": [
+        "That idea you keep thinking about",
+        "at two A.M."
+      ],
+      "palette": 1,
+      "footage": "man awake night thinking"
+    },
+    {
+      "lines": [
+        "It keeps coming back",
+        "for a *reason*."
+      ],
+      "palette": 2,
+      "footage": "city lights night drive"
+    },
+    {
+      "lines": [
+        "Today, do the first step.",
+        "Just the first."
+      ],
+      "palette": 4,
+      "footage": "man walking up stairs"
+    },
+    {
+      "lines": [
+        "A year from now,",
+        "you'll wish you started today."
+      ],
+      "palette": 3,
+      "footage": "calendar pages flipping"
+    },
+    {
+      "lines": [
+        "So if you're still waiting...",
+        "This is your sign."
+      ],
+      "palette": 0,
+      "footage": "sunrise mountain"
+    }
+  ],
+  "youtube": {
+    "title": "This Is Your Sign To Start #shorts",
+    "description": "You've been waiting for a sign. This is it.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "sign",
+      "start",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "You were looking for a sign. Here it is. Comment START if you're in. 🚦\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

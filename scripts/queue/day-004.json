@@ -1,6 +1,6 @@
 {
   "id": "day-004",
-  "series": "DAY 4 · UNSTOPPABLE",
+  "series": "BECOMING UNSTOPPABLE",
   "voice": "am_onyx",
   "music_seed": 3,
   "turn_scene": 3,
@@ -10,7 +10,8 @@
         "Motivation is a *liar*."
       ],
       "palette": 0,
-      "footage": "alarm clock early morning dark"
+      "footage": "alarm clock early morning dark",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a smiling mask floating in darkness with a crack revealing an empty void"
     },
     {
       "lines": [
@@ -56,7 +57,7 @@
   ],
   "youtube": {
     "title": "Motivation Is a Liar #shorts",
-    "description": "Day 4 of becoming unstoppable. Motivation shows up when it wants. Discipline shows up every day.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "description": "Motivation shows up when it wants. Discipline shows up every day.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
     "tags": [
       "motivation",
       "discipline",
@@ -67,6 +68,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "Motivation is a liar. Discipline isn't. 🔥\n\nDay 4 of becoming unstoppable.\n\n#motivation #discipline #habits #mindset #selfimprovement #consistency"
-  }
+    "caption": "Motivation is a liar. Discipline isn't. 🔥\n\n#motivation #discipline #habits #mindset #selfimprovement #consistency"
+  },
+  "hook_text": "Motivation is a *liar*",
+  "lead": 0.1
 }

@@ -1,0 +1,72 @@
+{
+  "id": "day-012",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "The 5 AM club is *not* the secret",
+  "scenes": [
+    {
+      "lines": [
+        "Waking up at five A.M.",
+        "is *not* the secret."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a giant alarm clock melting over a dark city skyline at dawn"
+    },
+    {
+      "lines": [
+        "Plenty of people wake up early",
+        "and waste it on their phone."
+      ],
+      "palette": 1,
+      "footage": "man scrolling phone bed"
+    },
+    {
+      "lines": [
+        "The secret is",
+        "what you do in your *first hour*."
+      ],
+      "palette": 4,
+      "footage": "man journaling coffee morning"
+    },
+    {
+      "lines": [
+        "Win the first hour,",
+        "and the day follows you."
+      ],
+      "palette": 3,
+      "footage": "man workout sunrise"
+    },
+    {
+      "lines": [
+        "Lose it,",
+        "and you chase the day until midnight."
+      ],
+      "palette": 2,
+      "footage": "city night traffic time lapse"
+    },
+    {
+      "lines": [
+        "So it's not about the clock."
+      ],
+      "palette": 0,
+      "footage": "clock close up"
+    }
+  ],
+  "youtube": {
+    "title": "Waking Up at 5 AM Isn't The Secret #shorts",
+    "description": "It's not when you wake up. It's what you do first.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "morning routine",
+      "discipline",
+      "productivity"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "5 AM won't save you. Your first hour will. ⏰\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

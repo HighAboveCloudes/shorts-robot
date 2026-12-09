@@ -1,0 +1,75 @@
+{
+  "id": "day-016",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 4,
+  "lead": 0.1,
+  "hook_text": "He started at *62*",
+  "scenes": [
+    {
+      "lines": [
+        "Most people retire at his age.",
+        "He *started*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, an old man in a white suit walking alone down an endless highway at sunset, cinematic"
+    },
+    {
+      "lines": [
+        "Harland Sanders",
+        "was in his sixties",
+        "when his restaurant failed."
+      ],
+      "palette": 1,
+      "footage": "old roadside diner"
+    },
+    {
+      "lines": [
+        "He had a recipe,",
+        "a car,",
+        "and a lot of rejection."
+      ],
+      "palette": 2,
+      "footage": "old car driving road"
+    },
+    {
+      "lines": [
+        "He drove town to town",
+        "selling it *himself*."
+      ],
+      "palette": 4,
+      "footage": "small town road driving"
+    },
+    {
+      "lines": [
+        "That recipe became KFC."
+      ],
+      "palette": 3,
+      "footage": "city lights night"
+    },
+    {
+      "lines": [
+        "So no,",
+        "you are not too old.",
+        "You're just..."
+      ],
+      "palette": 0,
+      "footage": "man looking mirror"
+    }
+  ],
+  "youtube": {
+    "title": "He Started His Empire At 62 #shorts",
+    "description": "Colonel Harland Sanders began franchising his chicken recipe in his sixties. It's never too late.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "never too late",
+      "kfc",
+      "colonel sanders"
+    ],
+    "ai_realistic": true
+  },
+  "instagram": {
+    "caption": "62 years old. Started over. Built an empire. What's your excuse? 🍗\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

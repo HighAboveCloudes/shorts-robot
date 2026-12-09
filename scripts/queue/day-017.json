@@ -1,0 +1,75 @@
+{
+  "id": "day-017",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Discipline is *self-respect*",
+  "scenes": [
+    {
+      "lines": [
+        "Discipline isn't punishment.",
+        "It's *self-respect*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man shaking hands with his own reflection in a giant cracked mirror"
+    },
+    {
+      "lines": [
+        "Every time you break a promise",
+        "to yourself,",
+        "you trust yourself less."
+      ],
+      "palette": 1,
+      "footage": "man lying bed ceiling"
+    },
+    {
+      "lines": [
+        "Every time you keep one,",
+        "you trust yourself *more*."
+      ],
+      "palette": 4,
+      "footage": "man making bed morning"
+    },
+    {
+      "lines": [
+        "Start tiny.",
+        "Ten push-ups.",
+        "One page."
+      ],
+      "palette": 3,
+      "footage": "man pushups floor"
+    },
+    {
+      "lines": [
+        "Small promises, kept,",
+        "become a different person."
+      ],
+      "palette": 2,
+      "footage": "man running sunrise beach"
+    },
+    {
+      "lines": [
+        "And that person",
+        "will thank you, because..."
+      ],
+      "palette": 0,
+      "footage": "man smiling mirror"
+    }
+  ],
+  "youtube": {
+    "title": "Discipline Is Just Self Respect #shorts",
+    "description": "Every promise you keep to yourself makes the next one easier.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "discipline",
+      "self respect",
+      "motivation",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Every promise you keep to yourself is a vote for who you're becoming. 🗳️\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

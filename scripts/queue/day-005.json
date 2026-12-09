@@ -1,6 +1,6 @@
 {
   "id": "day-005",
-  "series": "DAY 5 · UNSTOPPABLE",
+  "series": "BECOMING UNSTOPPABLE",
   "voice": "am_onyx",
   "music_seed": 4,
   "turn_scene": 3,
@@ -11,7 +11,8 @@
         "and he didn't make the *varsity* team."
       ],
       "palette": 0,
-      "footage": "empty high school gym"
+      "footage": "empty high school gym",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a lone teenage basketball player standing in an empty dark gym, one spotlight, a list on the wall"
     },
     {
       "lines": [
@@ -58,7 +59,7 @@
   ],
   "youtube": {
     "title": "Cut From The Team. Then He Became The Greatest. #shorts",
-    "description": "Day 5 of becoming unstoppable. As a high school sophomore, Michael Jordan didn't make his school's varsity basketball team. Here's what he did next.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "description": "As a high school sophomore, Michael Jordan didn't make his school's varsity basketball team. Here's what he did next.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
     "tags": [
       "motivation",
       "michael jordan",
@@ -69,6 +70,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "He didn't make the varsity team. He went home and cried. Then he went back to work. 🏀🔥\n\nDay 5 of becoming unstoppable.\n\n#motivation #michaeljordan #neverquit #basketball #mindset #rejection"
-  }
+    "caption": "He didn't make the varsity team. He went home and cried. Then he went back to work. 🏀🔥\n\n#motivation #michaeljordan #neverquit #basketball #mindset #rejection"
+  },
+  "hook_text": "He got *cut* from the team",
+  "lead": 0.1
 }

@@ -1,0 +1,72 @@
+{
+  "id": "day-026",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Your future self is *watching*",
+  "scenes": [
+    {
+      "lines": [
+        "Your future self",
+        "is *watching* you right now."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, an older version of a man watching his younger self through a glass wall in a dark room"
+    },
+    {
+      "lines": [
+        "Every lazy choice,",
+        "they pay for it."
+      ],
+      "palette": 1,
+      "footage": "man lying couch"
+    },
+    {
+      "lines": [
+        "Every hard choice,",
+        "they get to *enjoy* it."
+      ],
+      "palette": 4,
+      "footage": "man training sweat"
+    },
+    {
+      "lines": [
+        "They can't change anything.",
+        "Only you can."
+      ],
+      "palette": 2,
+      "footage": "man looking mirror"
+    },
+    {
+      "lines": [
+        "So do something today",
+        "they'll thank you for."
+      ],
+      "palette": 3,
+      "footage": "man running sunrise"
+    },
+    {
+      "lines": [
+        "Because right now..."
+      ],
+      "palette": 0,
+      "footage": "man looking camera dark"
+    }
+  ],
+  "youtube": {
+    "title": "Your Future Self Is Watching You Right Now #shorts",
+    "description": "Every choice today is a message to the person you'll become.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "future self",
+      "motivation",
+      "discipline",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Your future self is watching. Make them proud. ⌛\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

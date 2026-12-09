@@ -1,6 +1,6 @@
 {
   "id": "day-003",
-  "series": "DAY 3 · UNSTOPPABLE",
+  "series": "BECOMING UNSTOPPABLE",
   "voice": "am_onyx",
   "music_seed": 2,
   "turn_scene": 3,
@@ -11,7 +11,8 @@
         "for January first."
       ],
       "palette": 1,
-      "footage": "fireworks new year night"
+      "footage": "fireworks new year night",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a giant calendar page frozen in ice with a man trapped waiting in front of it"
     },
     {
       "lines": [
@@ -60,7 +61,7 @@
   ],
   "youtube": {
     "title": "Don't Wait For January 1st #shorts",
-    "description": "Day 3 of becoming unstoppable. Most people wait for New Year to change, and most quit by mid-January. Start in December instead.\n\nNew video every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #goals #shorts",
+    "description": "Most people wait for New Year to change, and most quit by mid-January. Start in December instead.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #goals #shorts",
     "tags": [
       "motivation",
       "new year",
@@ -72,6 +73,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "Don't wait for January 1st. Start in December and be ahead while everyone else is still waiting. 🔥\n\nDay 3 of becoming unstoppable.\n\n#motivation #newyear #goals #discipline #mindset #newyearnewme #startnow"
-  }
+    "caption": "Don't wait for January 1st. Start in December and be ahead while everyone else is still waiting. 🔥\n\n#motivation #newyear #goals #discipline #mindset #newyearnewme #startnow"
+  },
+  "hook_text": "Stop waiting for *January*",
+  "lead": 0.1
 }

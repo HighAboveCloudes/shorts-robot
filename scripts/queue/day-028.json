@@ -1,0 +1,73 @@
+{
+  "id": "day-028",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Do it *tired*",
+  "scenes": [
+    {
+      "lines": [
+        "Do it *tired*."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, an exhausted boxer standing in a dark ring under a single spotlight, sweat and dust in the air"
+    },
+    {
+      "lines": [
+        "You'll almost never",
+        "feel one hundred percent."
+      ],
+      "palette": 1,
+      "footage": "man tired gym"
+    },
+    {
+      "lines": [
+        "If you only work when you feel great,",
+        "you'll work *twice* a month."
+      ],
+      "palette": 2,
+      "footage": "calendar empty"
+    },
+    {
+      "lines": [
+        "Do it tired.",
+        "Do it unmotivated.",
+        "Do it half as well."
+      ],
+      "palette": 4,
+      "footage": "man running rain night"
+    },
+    {
+      "lines": [
+        "Half done beats",
+        "perfectly *skipped*."
+      ],
+      "palette": 3,
+      "footage": "man finishing workout"
+    },
+    {
+      "lines": [
+        "So tonight,",
+        "you know what to do."
+      ],
+      "palette": 0,
+      "footage": "man looking at camera gym"
+    }
+  ],
+  "youtube": {
+    "title": "Do It Tired #shorts",
+    "description": "You won't always feel fresh. Do it anyway.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "discipline",
+      "no excuses",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Tired is not a reason. It's a test. 💪\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

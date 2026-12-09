@@ -1,0 +1,73 @@
+{
+  "id": "day-013",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 4,
+  "lead": 0.1,
+  "hook_text": "She was *rejected* 12 times",
+  "scenes": [
+    {
+      "lines": [
+        "One manuscript.",
+        "*Twelve* publishers said no."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a towering pile of rejection letters reaching into dark clouds, a single glowing book at the top"
+    },
+    {
+      "lines": [
+        "She was a single mother,",
+        "living on very little,",
+        "writing in cafés."
+      ],
+      "palette": 1,
+      "footage": "woman writing cafe notebook"
+    },
+    {
+      "lines": [
+        "Most people stop",
+        "after the *third* no."
+      ],
+      "palette": 2,
+      "footage": "crumpled paper trash"
+    },
+    {
+      "lines": [
+        "She kept sending it.",
+        "The thirteenth said yes."
+      ],
+      "palette": 4,
+      "footage": "mail envelope letter"
+    },
+    {
+      "lines": [
+        "That book became Harry Potter."
+      ],
+      "palette": 3,
+      "footage": "library books magic light"
+    },
+    {
+      "lines": [
+        "So how many no's",
+        "are you willing to hear?"
+      ],
+      "palette": 0,
+      "footage": "woman looking out window"
+    }
+  ],
+  "youtube": {
+    "title": "Rejected 12 Times. Then She Changed The World. #shorts",
+    "description": "J.K. Rowling's first Harry Potter book was turned down by 12 publishers before one said yes.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "rejection",
+      "jk rowling",
+      "never give up"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "12 publishers said no. The 13th changed history. 📚\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}

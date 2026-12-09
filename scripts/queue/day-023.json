@@ -1,0 +1,73 @@
+{
+  "id": "day-023",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Stop *waiting* for the right time",
+  "scenes": [
+    {
+      "lines": [
+        "There is no *right* time."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man waiting at an empty train station where every clock shows a different time, fog"
+    },
+    {
+      "lines": [
+        "When you have more money.",
+        "When things calm down.",
+        "When you feel ready."
+      ],
+      "palette": 1,
+      "footage": "man waiting bench"
+    },
+    {
+      "lines": [
+        "That day *never* comes.",
+        "Life doesn't calm down."
+      ],
+      "palette": 2,
+      "footage": "busy city time lapse"
+    },
+    {
+      "lines": [
+        "The people who make it",
+        "start messy.",
+        "Start scared."
+      ],
+      "palette": 4,
+      "footage": "man starting work desk"
+    },
+    {
+      "lines": [
+        "And fix it on the way."
+      ],
+      "palette": 3,
+      "footage": "man building workshop"
+    },
+    {
+      "lines": [
+        "So stop waiting.",
+        "Because there is..."
+      ],
+      "palette": 0,
+      "footage": "man walking forward road"
+    }
+  ],
+  "youtube": {
+    "title": "Stop Waiting For The Right Time #shorts",
+    "description": "The right time is a myth. Start with what you have.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #selfimprovement #shorts",
+    "tags": [
+      "motivation",
+      "start now",
+      "procrastination",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "The right time is a myth. Start ugly. Start now. ✅\n\nFollow for one push a day.\n\n#motivation #discipline #mindset #selfimprovement #success #fyp"
+  }
+}
