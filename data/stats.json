@@ -48,6 +48,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-09T21:39+00:00",
+        "viewCount": "1361",
+        "likeCount": "48",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -65,6 +73,26 @@
         "at": "2026-12-09T18:28+00:00",
         "viewCount": "12",
         "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "at": "2026-12-09T21:39+00:00",
+        "viewCount": "437",
+        "likeCount": "15",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    ]
+  },
+  "day-003": {
+    "youtube": [
+      {
+        "at": "2026-12-09T21:39+00:00",
+        "viewCount": "1",
+        "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
