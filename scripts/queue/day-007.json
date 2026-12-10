@@ -7,8 +7,8 @@
   "scenes": [
     {
       "lines": [
-        "Seven days ago,",
-        "you said *Day one*."
+        "Most people don't quit on day one.",
+        "They *quit* in week two."
       ],
       "palette": 0,
       "footage": "calendar marking days",
@@ -16,8 +16,8 @@
     },
     {
       "lines": [
-        "Most people who start",
-        "don't make it this far."
+        "Day one is exciting.",
+        "Everyone's watching."
       ],
       "palette": 1,
       "footage": "crowd running marathon start"
@@ -48,17 +48,16 @@
     },
     {
       "lines": [
-        "Comment day seven",
-        "if you're still here.",
-        "See you tomorrow."
+        "Comment *week two*",
+        "if you're still here."
       ],
       "palette": 0,
       "footage": "sunrise over city skyline"
     }
   ],
   "youtube": {
-    "title": "One Week. Most People Quit By Now. #shorts",
-    "description": "One week done. Here's why the next week matters even more.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "title": "Most People Quit In Week Two. Don't. #shorts",
+    "description": "Day one is exciting. Week two is where it gets quiet, and where most people quit. Keep going.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\n\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
     "tags": [
       "motivation",
       "consistency",
@@ -69,8 +68,8 @@
     "ai_realistic": false
   },
   "instagram": {
-    "caption": "One week. Most people quit by now. You didn't. 🔥\n\nComment 'day 7' if you're still here.\n\nSend this to someone who needs it today. 📩\n\n#motivation #consistency #discipline #habits"
+    "caption": "Most people don't quit on day one. They quit in week two. 🔥\n\nComment 'week two' if you're still here.\n\nSend this to someone who needs it today. 📩\n\n#motivation #consistency #discipline #habits"
   },
-  "hook_text": "Most people *quit* by now",
+  "hook_text": "Most people *quit* in week two",
   "lead": 0.1
 }

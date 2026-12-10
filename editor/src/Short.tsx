@@ -14,7 +14,7 @@ export type ShortProps = {
   durationSec: number; series: string; voice: string; music: string;
   sfx: {src: string; at: number; vol: number}[];
   words: Word[]; scenes: Scene[];
-  hook?: {text: string; until: number};
+  hook?: {text: string; until: number; big?: number};
   beats?: number[];
 };
 
@@ -57,7 +57,7 @@ const SceneBg: React.FC<{scene: Scene; idx: number}> = ({scene, idx}) => {
   const len = Math.max(1, Math.round((scene.e - scene.s) * FPS));
   const zoom = interpolate(f, [0, len], [1.08, 1.2]);
   const punch = idx === 0
-    ? interpolate(f, [0, 10], [1.45, 1], {extrapolateRight: 'clamp'})
+    ? interpolate(f, [0, 10], [1.25, 1], {extrapolateRight: 'clamp'})
     : interpolate(f, [0, 6], [1.12, 1], {extrapolateRight: 'clamp'});
   const jolt = idx === 0 ? interpolate(f, [0, 12], [1, 0], {extrapolateRight: 'clamp'}) : 0;
   const media = scene.bg.kind === 'image'
@@ -66,9 +66,9 @@ const SceneBg: React.FC<{scene: Scene; idx: number}> = ({scene, idx}) => {
       ? <OffthreadVideo src={staticFile(scene.bg.src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       : <Procedural palette={scene.bg.palette} seed={`s${idx}`} len={len} />;
   return (
-    <AbsoluteFill style={{transform: `scale(${zoom * punch}) translate(${(idx % 2 ? -1 : 1) * interpolate(f, [0, len], [0, 1.5]) + jolt * 1.2 * Math.sin(f * 2.1)}%, ${jolt * 1.2 * Math.cos(f * 2.7)}%)`}}>
+    <AbsoluteFill style={{filter: idx === 0 ? 'brightness(1.12) contrast(1.08) saturate(1.12)' : undefined, transform: `scale(${zoom * punch}) translate(${(idx % 2 ? -1 : 1) * interpolate(f, [0, len], [0, 1.5]) + jolt * 1.2 * Math.sin(f * 2.1)}%, ${jolt * 1.2 * Math.cos(f * 2.7)}%)`}}>
       {media}
-      {scene.bg.kind !== 'procedural' && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,.55) 100%)'}} />}
+      {scene.bg.kind !== 'procedural' && <AbsoluteFill style={{background: idx === 0 ? 'linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.05) 40%, rgba(0,0,0,.35) 100%)' : 'linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,.55) 100%)'}} />}
     </AbsoluteFill>
   );
 };
@@ -88,11 +88,11 @@ const chunk = (words: Word[]) => {
   return out;
 };
 
-const Captions: React.FC<{words: Word[]}> = ({words}) => {
+const Captions: React.FC<{words: Word[]; hideBefore?: number}> = ({words, hideBefore = 0}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const now = f / fps;
-  const groups = chunk(words);
+  const groups = chunk(words.filter((w) => w.s >= hideBefore - 0.05));
   const g = groups.find((grp, i) => now >= grp[0].s - 0.05 && now < (groups[i + 1] ? groups[i + 1][0].s - 0.05 : grp[grp.length - 1].e + 0.6));
   if (!g) return null;
   const startF = Math.round((g[0].s - 0.05) * fps);
@@ -121,20 +121,27 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
   );
 };
 
-const Hook: React.FC<{text: string; until: number}> = ({text, until}) => {
+// The hook: for the first spoken line it is a big title card in the middle of the screen (the frame that
+// decides whether people swipe away), then it docks at the top while captions take over.
+const Hook: React.FC<{text: string; until: number; big: number}> = ({text, until, big}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const end = until * fps;
+  const bigEnd = big * fps;
   if (f > end + 8) return null;
   const inn = spring({frame: f, fps, config: {damping: 14, stiffness: 260, mass: 0.5}});
   const out = interpolate(f, [end, end + 8], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const dock = interpolate(f, [bigEnd, bigEnd + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const size = 132 - 40 * dock;
+  const top = 900 - 600 * dock;
   return (
-    <div style={{position: 'absolute', top: 300, width: '100%', padding: '0 80px', textAlign: 'center', opacity: out, transform: `scale(${0.85 + 0.15 * inn})`}}>
+    <div style={{position: 'absolute', top, width: '100%', padding: '0 70px', textAlign: 'center', opacity: out,
+      transform: `translateY(${-50 * (1 - dock)}%) scale(${0.9 + 0.1 * inn})`}}>
       {text.split(' ').map((w, i) => {
         const hot = w.startsWith('*');
-        return <span key={i} style={{fontFamily: ANTON, fontSize: 92, lineHeight: 1.08, textTransform: 'uppercase', display: 'inline-block', margin: '0 12px',
+        return <span key={i} style={{fontFamily: ANTON, fontSize: size, lineHeight: 1.08, textTransform: 'uppercase', display: 'inline-block', margin: '0 12px',
           color: hot ? '#111' : '#fff', background: hot ? GOLD : 'transparent', padding: hot ? '0 14px' : 0,
-          WebkitTextStroke: hot ? '0' : '5px #000', paintOrder: 'stroke fill', textShadow: hot ? 'none' : '0 6px 0 #000'}}>{w.replace(/[*]/g, '')}</span>;
+          WebkitTextStroke: hot ? '0' : `${7 - 2 * dock}px #000`, paintOrder: 'stroke fill', textShadow: hot ? 'none' : '0 8px 0 #000, 0 0 40px rgba(0,0,0,.6)'}}>{w.replace(/[*]/g, '')}</span>;
       })}
     </div>
   );
@@ -187,8 +194,8 @@ export const Short: React.FC<ShortProps> = (props) => {
         ))}
       </JumpZoom>
       <Overlay series={props.series} durationSec={props.durationSec} cuts={cuts} hookUntil={props.hook ? props.hook.until : 0} />
-      {props.hook && <Hook text={props.hook.text} until={props.hook.until} />}
-      <Captions words={props.words} />
+      {props.hook && <Hook text={props.hook.text} until={props.hook.until} big={props.hook.big ?? 0} />}
+      <Captions words={props.words} hideBefore={props.hook ? (props.hook.big ?? 0) : 0} />
       <Audio src={staticFile(props.voice)} />
       {props.sfx.map((x, i) => (
         <Sequence key={`fx${i}`} from={Math.round(x.at * FPS)}><Audio src={staticFile(x.src)} volume={x.vol} /></Sequence>

@@ -78,7 +78,9 @@ def build(script_path):
              # jump-cut zoom on every new line that isn't already a scene cut
              "beats": [b for b in line_starts if all(abs(b - sc_["s"]) > 0.3 for sc_ in scenes)]}
     if sc.get("hook_text"):  # big headline on screen for the first scene, so muted scrollers get the hook too
-        props["hook"] = {"text": sc["hook_text"], "until": round(scene_times[1][0] if len(scene_times) > 1 else 2.5, 3)}
+        until = scene_times[1][0] if len(scene_times) > 1 else 2.5
+        big = line_starts[1] if len(line_starts) > 1 else until
+        props["hook"] = {"text": sc["hook_text"], "until": round(until, 3), "big": round(min(max(big, 1.2), until), 3)}
     (job / "props.json").write_text(json.dumps(props))
     print(f"[{vid}] audio ready: {duration:.1f}s, {len(words)} words, {len(scenes)} scenes ({time.time()-t0:.0f}s)")
 
