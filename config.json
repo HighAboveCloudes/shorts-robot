@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "pause": true,
+  "pause": false,
   "slots": {
     "13": [
       "youtube"

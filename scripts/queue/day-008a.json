@@ -52,7 +52,8 @@
         "Because your {next_year}..."
       ],
       "palette": 0,
-      "footage": "man looking sunrise"
+      "footage": "man looking sunrise",
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man standing on a cliff edge watching the first sunrise of the year over the clouds"
     }
   ],
   "youtube": {
