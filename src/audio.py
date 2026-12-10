@@ -19,12 +19,13 @@ def _trim(x, thr=0.01, pad=0.03, sr=SR):
     a = max(0, idx[0] - int(pad * sr)); b = min(len(x), idx[-1] + int(pad * sr))
     return x[a:b]
 
-def voice_track(scenes, voice="am_onyx", speed=0.95, line_gap=0.28, sentence_gap=0.5, scene_gap=0.15, lead=0.25):
+def voice_track(scenes, voice="am_onyx", speed=1.0, line_gap=0.16, sentence_gap=0.3, scene_gap=0.08, lead=0.1):
     """Speak each line separately so we know exactly where every line starts and ends.
-    Inside a line, word times are spread by word length (good enough for 1-3 word captions)."""
+    Inside a line, word times are spread by word length (good enough for 1-3 word captions).
+    Gaps are kept short on purpose: dead air is where viewers swipe away."""
     pieces = [np.zeros(int(lead * SR), np.float32)]
     t = lead
-    words, scene_times = [], []
+    words, scene_times, line_starts = [], [], []
     for sc in scenes:
         sc_start = t
         for li, line in enumerate(sc["lines"]):
@@ -32,6 +33,7 @@ def voice_track(scenes, voice="am_onyx", speed=0.95, line_gap=0.28, sentence_gap
             audio, sr = kokoro().create(spoken, voice=voice, speed=speed, lang="en-us")
             a = _trim(_resample(audio, sr))
             dur = len(a) / SR
+            line_starts.append(round(t, 3))
             toks = line.split()
             weights = [len(re.sub(r"[^\w']", "", w)) + 2.5 + (2.5 if re.search(r"[.!?]$", w) else 1.2 if re.search(r"[,;:]$", w) else 0) for w in toks]
             tot = sum(weights); acc = 0.0
@@ -46,7 +48,7 @@ def voice_track(scenes, voice="am_onyx", speed=0.95, line_gap=0.28, sentence_gap
         scene_times.append([round(sc_start, 3), round(t, 3)])
     v = np.concatenate(pieces)
     v = v / (np.max(np.abs(v)) + 1e-9) * 0.9
-    return v, words, scene_times
+    return v, words, scene_times, line_starts
 
 # ---------- music ----------
 def _note(m):  # midi -> Hz
@@ -131,6 +133,15 @@ def boom(length=1.8):
     y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tl * 2.2)
     y += _lowpass(rng.standard_normal(n).astype(np.float32), 200) * np.exp(-tl * 6) * 2
     return _reverb((y / np.max(np.abs(y)) * 0.8).astype(np.float32), 1.5, 0.3)
+
+def hit(length=0.45):
+    """Short punchy impact for emphasised words: a fast sub drop plus a tiny click."""
+    n = int(length * SR); tl = np.arange(n) / SR
+    f = 95 * np.exp(-tl * 14) + 42
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tl * 9)
+    click = rng.standard_normal(n).astype(np.float32) * np.exp(-tl * 250) * 0.6
+    y = y + click
+    return (y / (np.max(np.abs(y)) + 1e-9) * 0.8).astype(np.float32)
 
 def mixdown(voice, music_track, sfx, duration):
     n = int(duration * SR)

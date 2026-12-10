@@ -1,6 +1,6 @@
 """Scheduled run: for each platform this time slot posts to, take the next script that platform hasn't had,
 build it, post it, and remember it in data/posted.json. Platforms move through the queue independently,
-so YouTube can post 3 a day while Instagram posts 2. One platform failing doesn't stop the other;
+so YouTube can post 3 a day while Instagram posts 2. Scheduled runs only post what slots.py says is due. One platform failing doesn't stop the other;
 a failure makes the GitHub run go red, which emails you."""
 import json, os, sys, traceback
 from datetime import datetime, timezone
@@ -11,40 +11,18 @@ sys.path.insert(0, str(ROOT / "src"))
 LOG = ROOT / "data" / "posted.json"
 
 
-def slot_platforms(cfg, now):
-    """Which platforms this run posts to. Scheduled runs use config 'slots' (UTC hour -> platforms),
-    picking the latest slot at or before now (GitHub often starts runs late). Manual runs post everywhere."""
-    slots = cfg.get("slots")
-    if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or not slots:
-        return list(cfg["post_to"]), None
-    hours = sorted(int(h) for h in slots)
-    past = [h for h in hours if h <= now.hour] or [hours[-1]]
-    h = past[-1]
-    return [p for p in slots[str(h)] if p in cfg["post_to"]], h
-
-
 def main():
     cfg = json.loads((ROOT / "config.json").read_text())
     dry = os.environ.get("DRY_RUN") == "true"
     if cfg.get("pause") and not dry:
         print("Paused in config.json, nothing posted."); return 0
     posted = json.loads(LOG.read_text()) if LOG.exists() else {}
-    now = datetime.now(timezone.utc)
-    platforms, slot = slot_platforms(cfg, now)
-
-    # A late scheduled run must not double-post: skip platforms that already posted within the gap.
-    gap = float(cfg.get("min_gap_hours", 2.5))
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not dry:
-        keep = []
-        for p in platforms:
-            last = max((r.get(f"{p}_at", r.get("date", "")) for r in posted.values() if r.get(p)), default="")
-            hrs = (now - datetime.fromisoformat(last)).total_seconds() / 3600 if last else 99
-            if hrs < gap:
-                print(f"{p}: posted {hrs:.1f}h ago, skipping it this run.")
-            else:
-                keep.append(p)
-        platforms = keep
-    print(f"Slot {slot} UTC, posting to: {platforms or 'nothing'}")
+        import slots
+        platforms = slots.due_platforms(cfg, posted)  # re-checked here: another run may have just posted
+    else:
+        platforms = list(cfg["post_to"])  # manual runs post everywhere
+    print(f"Posting to: {platforms or 'nothing due'}")
 
     queue = sorted((ROOT / "scripts" / "queue").glob("*.json"))
     plan = {}  # script path -> platforms to post it to
@@ -54,15 +32,19 @@ def main():
             print(f"QUEUE EMPTY for {p}: no script waiting. Add more to scripts/queue.")
             continue
         plan.setdefault(nxt, []).append(p)
-    if dry and not plan and queue:
-        plan[queue[-1]] = []
+    if dry:  # a test run builds one video only
+        pick = os.environ.get("SCRIPT", "").strip()
+        if pick:
+            plan = {ROOT / "scripts" / "queue" / f"{pick.removesuffix('.json')}.json": []}
+        else:
+            plan = dict(list(plan.items())[:1]) or ({queue[-1]: []} if queue else {})
     if not plan:
         return 1 if platforms else 0
 
     import build
     failed = False
     for path, plats in plan.items():
-        sc = json.loads(path.read_text()); vid = sc["id"]
+        sc = build.load_script(path); vid = sc["id"]
         video = build.build(str(path))
         if dry:
             print("Test run: video built, nothing posted."); continue

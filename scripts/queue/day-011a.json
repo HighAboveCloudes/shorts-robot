@@ -1,0 +1,75 @@
+{
+  "id": "day-011a",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 2,
+  "lead": 0.1,
+  "hook_text": "December is a *free trial*",
+  "scenes": [
+    {
+      "lines": [
+        "December is a *free trial*",
+        "of the person you want to be next year."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man walking through a dark snowy forest holding a glowing lantern, golden light"
+    },
+    {
+      "lines": [
+        "Most people treat it like a write-off.",
+        "Too busy. Too cold. Too late."
+      ],
+      "palette": 1,
+      "footage": "christmas lights city night"
+    },
+    {
+      "lines": [
+        "But what if you used it",
+        "as a *test run*?"
+      ],
+      "palette": 2,
+      "footage": "man running winter morning"
+    },
+    {
+      "lines": [
+        "Wake up at the same time.",
+        "Train three times a week.",
+        "Read ten pages a day."
+      ],
+      "palette": 4,
+      "footage": "man journaling coffee"
+    },
+    {
+      "lines": [
+        "By January, it's not a resolution.",
+        "It's already your life."
+      ],
+      "palette": 3,
+      "footage": "man walking snow city"
+    },
+    {
+      "lines": [
+        "So don't waste it.",
+        "Because December..."
+      ],
+      "palette": 0,
+      "footage": "snow falling night"
+    }
+  ],
+  "youtube": {
+    "title": "Don't Waste December (Do This Instead) #shorts",
+    "description": "December is a free trial of next year's you. Use it.\n\nComment \"I'm in\" if you're starting today.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #shorts",
+    "tags": [
+      "motivation",
+      "december",
+      "new year",
+      "discipline",
+      "habits"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "December is a free trial of next year's you. Use it. ❄️\n\nSend this to someone who needs it today. 📩\n\n#motivation #newyear #discipline #mindset"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "day-014a",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Do this before *{next_year}*",
+  "scenes": [
+    {
+      "lines": [
+        "Before {next_year},",
+        "write down *three* things."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man at a desk writing in a notebook by candlelight, snow falling outside the window"
+    },
+    {
+      "lines": [
+        "One.",
+        "What you'll *stop* doing."
+      ],
+      "palette": 1,
+      "footage": "pen writing paper"
+    },
+    {
+      "lines": [
+        "Two.",
+        "Who you'll stop listening to."
+      ],
+      "palette": 2,
+      "footage": "man walking alone road"
+    },
+    {
+      "lines": [
+        "Three.",
+        "The one habit you'll do every single day,",
+        "*no matter what*."
+      ],
+      "palette": 4,
+      "footage": "man training sunrise"
+    },
+    {
+      "lines": [
+        "Most people only write the wish list.",
+        "Winners write the *stop* list."
+      ],
+      "palette": 3,
+      "footage": "man looking out window"
+    },
+    {
+      "lines": [
+        "So grab a pen.",
+        "Before {next_year}..."
+      ],
+      "palette": 0,
+      "footage": "notebook desk"
+    }
+  ],
+  "youtube": {
+    "title": "Write These 3 Things Before {next_year} #shorts",
+    "description": "Wish lists don't change lives. Stop lists do.\n\nComment \"I'm in\" if you're starting today.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #shorts",
+    "tags": [
+      "motivation",
+      "new year",
+      "goals",
+      "discipline",
+      "self improvement"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Wish lists don't change lives. Stop lists do. Write yours tonight. ✍️ Save this so you don't forget.\n\nSend this to someone who needs it today. 📩\n\n#motivation #newyear #discipline #mindset"
+  }
+}

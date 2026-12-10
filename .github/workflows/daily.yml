@@ -1,26 +1,42 @@
 name: Daily video
 on:
   schedule:
-    # 3 slots a day (UTC). Which platforms each slot posts to is set in config.json "slots".
-    # Minute 7, not 0: GitHub drops more runs at the top of the hour.
-    - cron: "7 13 * * *"   # 8 AM US Eastern, 4 PM Turkey: YouTube
-    - cron: "7 17 * * *"   # noon US Eastern, 8 PM Turkey: YouTube + Instagram
-    - cron: "7 22 * * *"   # 5 PM US Eastern, 1 AM Turkey: YouTube + Instagram
+    # GitHub's timer often starts runs late or skips them, so we wake up every 15 minutes and let
+    # src/slots.py decide whether a post is due (slots and platforms are set in config.json).
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Test only: build the video but don't post it"
         type: boolean
         default: true
+      script:
+        description: "Test runs only: which script to build, e.g. day-012 (empty = next in line)"
+        required: false
+        default: ""
 permissions:
   contents: write
-concurrency: daily
 jobs:
-  post:
+  gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.check.outputs.due }}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python3 src/slots.py >> "$GITHUB_OUTPUT"; fi
+  post:
+    needs: gate
+    if: needs.gate.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency: {group: post, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v4
@@ -50,6 +66,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          SCRIPT: ${{ inputs.script }}
         run: python src/post.py
       - name: Preview frames (test runs only)
         if: inputs.dry_run
@@ -73,7 +90,10 @@ jobs:
         if: always() && !inputs.dry_run
         run: |
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
-          git add data && git commit -m "Daily run $(date -u +%F)" && git push || echo "nothing to save"
+          git add data
+          git commit -qm "Daily run $(date -u +%F)" || { echo "nothing to save"; exit 0; }
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          echo "::error::could not save data/posted.json"; exit 1
       - name: Keep the video for 14 days
         if: always()
         uses: actions/upload-artifact@v4

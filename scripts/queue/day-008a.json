@@ -1,0 +1,73 @@
+{
+  "id": "day-008a",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "hook_text": "Your *{next_year}* starts today",
+  "scenes": [
+    {
+      "lines": [
+        "Your *{next_year}* doesn't start on January first.",
+        "It starts today."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a man stepping through a glowing doorway from a dark winter night into golden morning light"
+    },
+    {
+      "lines": [
+        "Everyone makes big promises at midnight."
+      ],
+      "palette": 1,
+      "footage": "new year party crowd"
+    },
+    {
+      "lines": [
+        "And most of them are gone",
+        "before February."
+      ],
+      "palette": 2,
+      "footage": "man lying bed morning"
+    },
+    {
+      "lines": [
+        "The people who win next year",
+        "are the ones who *start* now,",
+        "while everyone else is waiting."
+      ],
+      "palette": 4,
+      "footage": "man training gym early morning"
+    },
+    {
+      "lines": [
+        "No countdown. No fireworks.",
+        "Just day one. Today."
+      ],
+      "palette": 3,
+      "footage": "man running snow"
+    },
+    {
+      "lines": [
+        "Because your {next_year}..."
+      ],
+      "palette": 0,
+      "footage": "man looking sunrise"
+    }
+  ],
+  "youtube": {
+    "title": "Your {next_year} Starts Today, Not January 1st #shorts",
+    "description": "Everyone starts on January 1st. Be the one who started in December.\n\nComment \"I'm in\" if you're starting today.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #shorts",
+    "tags": [
+      "motivation",
+      "new year",
+      "new year resolution",
+      "discipline",
+      "start now"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Everyone starts on January 1st. Be the one who started in December. 🔥\n\nSend this to someone who needs it today. 📩\n\n#motivation #newyear #discipline #mindset"
+  }
+}

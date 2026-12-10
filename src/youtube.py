@@ -30,7 +30,8 @@ def _auth():
     return {"Authorization": f"Bearer {access_token()}"}
 
 def upload(video_path, title, description, tags, ai_realistic=False, privacy="public"):
-    meta = {"snippet": {"title": title[:100], "description": description, "tags": tags, "categoryId": "22"},
+    meta = {"snippet": {"title": title[:100], "description": description, "tags": tags, "categoryId": "22",
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(ai_realistic)}}
     size = Path(video_path).stat().st_size
     h = {**_auth(), "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
@@ -80,6 +81,44 @@ def channel_full():
                 params={"part": "snippet,brandingSettings,statistics,contentDetails", "mine": "true"})
     return r["items"][0]
 
+CHANNEL_DESCRIPTION = """One push a day to become unstoppable.
+
+Short, hard-hitting motivation on discipline, mindset and self-improvement. No fluff, just the reminder you need to get up and do the thing.
+
+New Shorts every day.
+Instagram: @unstoppable.dayone"""
+CHANNEL_KEYWORDS = 'motivation discipline mindset "self improvement" "daily motivation" "motivational speech" habits success "no excuses" shorts'
+
+def set_branding(banner_path=None):
+    """Channel description, keywords, language and banner. The profile picture and handle can't be set through the API."""
+    ch = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(),
+                 params={"part": "brandingSettings", "mine": "true"})["items"][0]
+    bs = ch.get("brandingSettings", {})
+    c = bs.setdefault("channel", {})
+    c.update(description=CHANNEL_DESCRIPTION, keywords=CHANNEL_KEYWORDS, defaultLanguage="en")
+    if banner_path:
+        r = request("POST", "https://www.googleapis.com/upload/youtube/v3/channelBanners/insert?uploadType=media",
+                    data=Path(banner_path).read_bytes(), headers={**_auth(), "Content-Type": "image/png"}, timeout=300)
+        bs.setdefault("image", {})["bannerExternalUrl"] = r["url"]
+        print("banner uploaded")
+    request("PUT", "https://www.googleapis.com/youtube/v3/channels?part=brandingSettings", headers=_auth(),
+            data={"id": ch["id"], "brandingSettings": bs})
+    print("channel branding updated")
+
+def set_language_all(lang="en"):
+    """Tell YouTube our public videos are in English, so it tests them on English-speaking viewers."""
+    for v in my_videos():
+        r = request("GET", "https://www.googleapis.com/youtube/v3/videos", headers=_auth(), params={"part": "snippet,status", "id": v["id"]})
+        if not r.get("items"): continue
+        it = r["items"][0]
+        if it["status"]["privacyStatus"] != "public": continue
+        sn = it["snippet"]
+        if sn.get("defaultAudioLanguage", "").startswith(lang) and sn.get("defaultLanguage", "").startswith(lang): continue
+        body = {"id": v["id"], "snippet": {"title": sn["title"], "description": sn.get("description", ""), "tags": sn.get("tags", []),
+                                           "categoryId": sn["categoryId"], "defaultLanguage": lang, "defaultAudioLanguage": lang}}
+        request("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet", headers=_auth(), data=body)
+        print("language set:", v["title"])
+
 def report():
     """Print everything Claude needs to judge how the channel is doing."""
     import json
@@ -105,6 +144,9 @@ if __name__ == "__main__":
         print(exchange_code(os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"], code))
     elif cmd == "report":
         report()
+    elif cmd == "branding":
+        set_branding(sys.argv[2] if len(sys.argv) > 2 else None)
+        set_language_all()
     elif cmd == "channel":
         ch = my_channel(); print(ch["snippet"]["title"], ch["statistics"])
         for v in my_videos(): print(v)

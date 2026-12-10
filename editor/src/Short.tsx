@@ -15,6 +15,7 @@ export type ShortProps = {
   sfx: {src: string; at: number; vol: number}[];
   words: Word[]; scenes: Scene[];
   hook?: {text: string; until: number};
+  beats?: number[];
 };
 
 // Signature colours: deep night blues + warm gold highlight
@@ -128,7 +129,7 @@ const Hook: React.FC<{text: string; until: number}> = ({text, until}) => {
   const inn = spring({frame: f, fps, config: {damping: 14, stiffness: 260, mass: 0.5}});
   const out = interpolate(f, [end, end + 8], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <div style={{position: 'absolute', top: 230, width: '100%', padding: '0 80px', textAlign: 'center', opacity: out, transform: `scale(${0.85 + 0.15 * inn})`}}>
+    <div style={{position: 'absolute', top: 300, width: '100%', padding: '0 80px', textAlign: 'center', opacity: out, transform: `scale(${0.85 + 0.15 * inn})`}}>
       {text.split(' ').map((w, i) => {
         const hot = w.startsWith('*');
         return <span key={i} style={{fontFamily: ANTON, fontSize: 92, lineHeight: 1.08, textTransform: 'uppercase', display: 'inline-block', margin: '0 12px',
@@ -150,23 +151,41 @@ const Overlay: React.FC<{series: string; durationSec: number; cuts: number[]; ho
       <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, transparent 45%, rgba(0,0,0,.75) 100%)'}} />
       <AbsoluteFill style={{opacity: 0.035, backgroundImage: `repeating-radial-gradient(circle at ${grain * 100}% ${random(`h${f}`) * 100}%, #fff 0 1px, transparent 1px 3px)`}} />
       <AbsoluteFill style={{background: '#fff', opacity: flash * 0.35}} />
-      <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center', opacity: interpolate(f, [hookUntil * fps, hookUntil * fps + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
-        <span style={{fontFamily: INTER, fontWeight: 800, fontSize: 44, letterSpacing: 8, color: GOLD, background: 'rgba(0,0,0,.55)', padding: '12px 28px', borderRadius: 40, border: `2px solid ${GOLD}66`}}>{series}</span>
+      <div style={{position: 'absolute', top: 1390, width: '100%', textAlign: 'center', opacity: 0.55 * interpolate(f, [hookUntil * fps, hookUntil * fps + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
+        <span style={{fontFamily: INTER, fontWeight: 800, fontSize: 30, letterSpacing: 8, color: '#fff', textShadow: '0 2px 8px rgba(0,0,0,.8)'}}>{series}</span>
       </div>
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 12, width: `${p * 100}%`, background: GOLD, boxShadow: `0 0 20px ${GOLD}`}} />
     </AbsoluteFill>
   );
 };
 
+// Every new spoken line that isn't a scene cut flips the framing between wide and tight (a "jump cut"),
+// with a tiny overshoot, so the picture changes every 1-2 seconds.
+const JumpZoom: React.FC<{beats: number[]; children: React.ReactNode}> = ({beats, children}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  const past = beats.filter((b) => b <= t);
+  const k = past.length;
+  if (!k) return <AbsoluteFill>{children}</AbsoluteFill>;
+  const since = (t - past[k - 1]) * fps;
+  const pop = interpolate(since, [0, 4], [0.035, 0], {extrapolateRight: 'clamp'});
+  const scale = (k % 2 ? 1.12 : 1.0) + pop;
+  const ox = (k % 4 === 1 ? -2 : k % 4 === 3 ? 2 : 0);
+  return <AbsoluteFill style={{transform: `scale(${scale}) translateX(${ox}%)`}}>{children}</AbsoluteFill>;
+};
+
 export const Short: React.FC<ShortProps> = (props) => {
   const cuts = props.scenes.slice(1).map((s) => s.s);
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      {props.scenes.map((sc, i) => (
-        <Sequence key={i} from={Math.round(sc.s * FPS)} durationInFrames={Math.max(1, Math.round((sc.e - sc.s) * FPS))}>
-          <SceneBg scene={sc} idx={i} />
-        </Sequence>
-      ))}
+      <JumpZoom beats={props.beats || []}>
+        {props.scenes.map((sc, i) => (
+          <Sequence key={i} from={Math.round(sc.s * FPS)} durationInFrames={Math.max(1, Math.round((sc.e - sc.s) * FPS))}>
+            <SceneBg scene={sc} idx={i} />
+          </Sequence>
+        ))}
+      </JumpZoom>
       <Overlay series={props.series} durationSec={props.durationSec} cuts={cuts} hookUntil={props.hook ? props.hook.until : 0} />
       {props.hook && <Hook text={props.hook.text} until={props.hook.until} />}
       <Captions words={props.words} />

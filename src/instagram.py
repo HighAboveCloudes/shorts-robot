@@ -3,7 +3,7 @@ Two ways to sign in (the robot uses whichever secret is present):
   A) Instagram Login (simplest): secret IG_TOKEN, the token from the app dashboard's "Generate token".
      It lasts about 60 days; the robot asks Instagram to extend it once a week.
   B) Facebook Login: secrets IG_USER_ID + IG_PAGE_TOKEN."""
-import os, subprocess, sys, time
+import os, re, subprocess, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 from net import request
@@ -84,7 +84,16 @@ def _wait_and_publish(G, ig, tok, cid):
     return request("POST", f"{G}/{ig}/media_publish", params={"creation_id": cid, "access_token": tok})["id"]
 
 
+def tidy_caption(caption, max_tags=5):
+    """Instagram allows at most 5 hashtags per post (since Dec 2025); keep the first ones."""
+    tags = re.findall(r"#\w+", caption)
+    for t in tags[max_tags:]:
+        caption = caption.replace(" " + t, "").replace(t, "")
+    return caption.strip()
+
+
 def publish_reel(video_path, caption, share_to_feed=True):
+    caption = tidy_caption(caption)
     video_path = ig_encode(video_path)
     G, tok, ig = _ctx()
     try:
@@ -96,7 +105,8 @@ def publish_reel(video_path, caption, share_to_feed=True):
     url, cleanup = _public_copy(video_path)
     try:
         c = request("POST", f"{G}/{ig}/media", params={"media_type": "REELS", "video_url": url, "caption": caption,
-                                                       "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
+                                                       "share_to_feed": str(share_to_feed).lower(),
+                                                       "thumb_offset": "1200", "access_token": tok})
         return _wait_and_publish(G, ig, tok, c["id"])
     finally:
         cleanup()
@@ -104,7 +114,8 @@ def publish_reel(video_path, caption, share_to_feed=True):
 
 def _publish_resumable(G, tok, ig, video_path, caption, share_to_feed):
     c = request("POST", f"{G}/{ig}/media", params={"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-                                                   "share_to_feed": str(share_to_feed).lower(), "access_token": tok})
+                                                   "share_to_feed": str(share_to_feed).lower(),
+                                                       "thumb_offset": "1200", "access_token": tok})
     cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{c['id']}"
     data = Path(video_path).read_bytes()
     request("POST", uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data)),

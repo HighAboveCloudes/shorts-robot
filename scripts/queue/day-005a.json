@@ -1,0 +1,75 @@
+{
+  "id": "day-005a",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 2,
+  "lead": 0.1,
+  "hook_text": "Only *{days_left} days* left in {year}",
+  "scenes": [
+    {
+      "lines": [
+        "There are only *{days_left}* days left this year.",
+        "And most people already gave up on it."
+      ],
+      "palette": 0,
+      "image_prompt": "surreal cinematic photo, vertical 9:16, dramatic rim light, ultra detailed, dark moody, a giant hourglass with the last sand falling, a lone man standing before it in a snowy night"
+    },
+    {
+      "lines": [
+        "They're waiting for January",
+        "to start over."
+      ],
+      "palette": 1,
+      "footage": "calendar pages flipping"
+    },
+    {
+      "lines": [
+        "But {days_left} days is enough",
+        "to build one habit.",
+        "To *finish* something."
+      ],
+      "palette": 2,
+      "footage": "man running night city"
+    },
+    {
+      "lines": [
+        "Pick one thing.",
+        "Do it every day until the thirty-first."
+      ],
+      "palette": 4,
+      "footage": "man writing notebook"
+    },
+    {
+      "lines": [
+        "So when the new year comes,",
+        "you're not starting.",
+        "You're *continuing*."
+      ],
+      "palette": 3,
+      "footage": "fireworks night sky"
+    },
+    {
+      "lines": [
+        "Because there are only..."
+      ],
+      "palette": 0,
+      "footage": "sunrise mountain"
+    }
+  ],
+  "youtube": {
+    "title": "Only {days_left} Days Left In {year}. Don't Waste Them. #shorts",
+    "description": "There are only {days_left} days left this year. That's enough to build one habit before January.\n\nComment \"I'm in\" if you're starting today.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #newyear #discipline #shorts",
+    "tags": [
+      "motivation",
+      "new year",
+      "discipline",
+      "end of year",
+      "habits"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "{days_left} days left in {year}. Pick ONE thing and do it every day until December 31st. ⏳\n\nSend this to someone who needs it today. 📩\n\n#motivation #newyear #discipline #mindset"
+  }
+}

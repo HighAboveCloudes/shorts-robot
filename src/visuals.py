@@ -1,6 +1,6 @@
 """Visuals step: fetch a free vertical stock clip (Pexels, then Pixabay) or make a free AI image
 (Cloudflare Workers AI, FLUX schnell) for each scene. Keys come from environment variables:
-PEXELS_API_KEY, PIXABAY_API_KEY, CF_ACCOUNT_ID, CF_API_TOKEN. Not tested yet (blocked in this sandbox)."""
+PEXELS_API_KEY, PIXABAY_API_KEY, CF_ACCOUNT_ID, CF_API_TOKEN. Stock clips must pass a tag check; otherwise the scene gets an AI image."""
 import base64, json, os, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -28,6 +28,23 @@ def pexels_video(query, dest, used=()):
             return {"src": _download(best["link"], dest), "id": str(v["id"]), "credit": v["user"]["name"]}
     return None
 
+STOP = {"a", "an", "the", "and", "or", "of", "in", "on", "at", "to", "with", "dark", "night", "close", "up", "time", "lapse",
+        "slow", "motion", "morning", "alone", "early", "light", "city"}
+
+def _stem(w):
+    w = w.lower().strip()
+    return w[:-1] if len(w) > 3 and w.endswith("s") else w
+
+def relevant(query, tags):
+    """Stock search engines return loosely related clips (we once got a dog for 'man lying on couch').
+    Keep a clip only if its tags contain the query's subject (first meaningful word) or two of its words."""
+    words = [_stem(w) for w in query.split() if w.lower() not in STOP]
+    tagset = {_stem(x) for t in tags for x in t.replace(",", " ").split()}
+    if not words:
+        return True
+    hits = sum(1 for w in words if w in tagset)
+    return words[0] in tagset or hits >= 2
+
 def pixabay_video(query, dest, used=()):
     key = os.environ.get("PIXABAY_API_KEY")
     if not key: return None
@@ -35,6 +52,8 @@ def pixabay_video(query, dest, used=()):
     data = json.loads(_get(f"https://pixabay.com/api/videos/?{q}"))
     for h in data.get("hits", []):
         if str(h["id"]) in used: continue
+        if not relevant(query, [h.get("tags", "")]):
+            print(f"  skip off-topic clip for '{query}': {h.get('tags', '')}"); continue
         v = h["videos"].get("large") or h["videos"].get("medium")
         if v and v.get("url"):
             return {"src": _download(v["url"], dest), "id": str(h["id"]), "credit": h.get("user", "")}
@@ -55,8 +74,11 @@ def scene_background(scene, idx, folder, used):
     """footage query first; AI image if the scene asks for one or no clip is found; else procedural."""
     folder = Path(folder); folder.mkdir(parents=True, exist_ok=True)
     if scene.get("image_prompt"):
-        r = flux_image(scene["image_prompt"], str(folder / f"s{idx}.jpg"))
-        if r: return {"kind": "image", "src": r["src"]}, r
+        try:
+            r = flux_image(scene["image_prompt"], str(folder / f"s{idx}.jpg"))
+            if r: return {"kind": "image", "src": r["src"]}, r
+        except Exception as e:
+            print("AI image error:", e)
     if scene.get("footage"):
         for fn in (pexels_video, pixabay_video):
             try:
@@ -65,4 +87,10 @@ def scene_background(scene, idx, folder, used):
                 print("footage error:", fn.__name__, e); r = None
             if r:
                 used.add(r["id"]); return {"kind": "video", "src": r["src"]}, r
+        # no fitting clip: paint the scene instead, in the channel's look
+        try:
+            r = flux_image(f"cinematic photo of {scene['footage']}", str(folder / f"s{idx}.jpg"))
+            if r: return {"kind": "image", "src": r["src"]}, r
+        except Exception as e:
+            print("AI image error:", e)
     return None, None

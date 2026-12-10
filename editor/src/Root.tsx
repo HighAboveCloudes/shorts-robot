@@ -1,5 +1,6 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
+import {Avatar, Banner} from './Brand';
 import {Short, ShortProps, FPS} from './Short';
 
 const defaults: ShortProps = {
@@ -8,6 +9,10 @@ const defaults: ShortProps = {
 };
 
 export const Root: React.FC = () => (
+  <>
+  <Still id="Avatar" component={Avatar} width={1080} height={1080} defaultProps={{variant: 0}} />
+  <Still id="Avatar2" component={Avatar} width={1080} height={1080} defaultProps={{variant: 1}} />
+  <Still id="Banner" component={Banner} width={2560} height={1440} />
   <Composition
     id="Short"
     component={Short}
@@ -18,4 +23,5 @@ export const Root: React.FC = () => (
     defaultProps={defaults}
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})}
   />
+  </>
 );
