@@ -27,6 +27,7 @@ jobs:
           case "${{ inputs.task }}" in
             youtube-check) python src/youtube.py channel;;
             instagram-check) python src/instagram.py me;;
+            report) python src/youtube.py report;;
             stats) python src/stats.py && python src/youtube.py channel; python src/instagram.py me; echo "STATS_JSON"; cat data/stats.json;;
           esac
       - if: inputs.task == 'instagram-token'

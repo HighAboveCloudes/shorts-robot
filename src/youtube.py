@@ -63,6 +63,38 @@ def stats(video_ids):
                 params={"part": "statistics", "id": ",".join(video_ids)})
     return {i["id"]: i["statistics"] for i in r.get("items", [])}
 
+def analytics(start, end, metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained"):
+    """Per-video report from YouTube Analytics (data lags 1-2 days)."""
+    params = {"ids": "channel==MINE", "startDate": start, "endDate": end, "metrics": metrics,
+              "dimensions": "video", "sort": "-views", "maxResults": "50"}
+    try:
+        return request("GET", "https://youtubeanalytics.googleapis.com/v2/reports", headers=_auth(), params=params)
+    except RuntimeError as e:
+        if "engagedViews" in metrics:
+            print("analytics without engagedViews:", str(e)[:200])
+            return analytics(start, end, metrics.replace("engagedViews,", ""))
+        raise
+
+def channel_full():
+    r = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(),
+                params={"part": "snippet,brandingSettings,statistics,contentDetails", "mine": "true"})
+    return r["items"][0]
+
+def report():
+    """Print everything Claude needs to judge how the channel is doing."""
+    import json
+    from datetime import date, timedelta
+    ch = channel_full()
+    print("CHANNEL", json.dumps({"id": ch["id"], "title": ch["snippet"]["title"], "customUrl": ch["snippet"].get("customUrl"),
+                                 "country": ch["snippet"].get("country"), "stats": ch["statistics"],
+                                 "branding": ch.get("brandingSettings", {})}, ensure_ascii=False))
+    vids = my_videos()
+    st = stats([v["id"] for v in vids]) if vids else {}
+    for v in vids:
+        print("VIDEO", json.dumps({**v, **st.get(v["id"], {})}, ensure_ascii=False))
+    end = date.today(); start = end - timedelta(days=10)
+    print("ANALYTICS", json.dumps(analytics(start.isoformat(), end.isoformat())))
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "url":
@@ -71,6 +103,8 @@ if __name__ == "__main__":
         raw = sys.argv[2]
         code = urllib.parse.parse_qs(urllib.parse.urlparse(raw).query).get("code", [raw])[0]
         print(exchange_code(os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"], code))
+    elif cmd == "report":
+        report()
     elif cmd == "channel":
         ch = my_channel(); print(ch["snippet"]["title"], ch["statistics"])
         for v in my_videos(): print(v)
