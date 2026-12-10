@@ -3,7 +3,8 @@
   "voice": "am_onyx",
   "post_to": [
     "youtube",
-    "instagram"
+    "instagram",
+    "youtube_long"
   ],
   "pause": false,
   "slots": {
@@ -17,6 +18,9 @@
     "22": [
       "youtube",
       "instagram"
+    ],
+    "0": [
+      "youtube_long"
     ]
   },
   "min_gap_hours": 2.5
