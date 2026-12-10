@@ -1,0 +1,642 @@
+{
+ "id": "L-001",
+ "style": "long",
+ "series": "BECOMING UNSTOPPABLE",
+ "voice": "am_onyx",
+ "music_seed": 3,
+ "scenes": [
+  {
+   "lines": [
+    "In 1915, twenty-eight men were stuck",
+    "at the bottom of the world."
+   ],
+   "image_prompt": "old wooden three-masted sailing ship frozen in endless Antarctic sea ice, 1915, tiny men beside it, wide shot"
+  },
+  {
+   "lines": [
+    "No radio that could reach anyone.",
+    "No rescue coming.",
+    "Nobody even knew they were *alive*."
+   ],
+   "footage": "antarctica ice"
+  },
+  {
+   "lines": [
+    "Their ship was gone.",
+    "Their food was running out.",
+    "And the nearest people were *eight hundred* miles away,",
+    "across the worst ocean on Earth."
+   ],
+   "footage": "ocean storm waves"
+  },
+  {
+   "lines": [
+    "This is how every single one of them came home."
+   ],
+   "card": {
+    "big": "28 MEN",
+    "small": "0 rescue coming",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "And the moment that saved them",
+    "was thirty-six hours with *no* sleep,",
+    "over mountains nobody had ever crossed."
+   ],
+   "footage": "snow mountain"
+  },
+  {
+   "lines": [
+    "The man in charge was Ernest Shackleton.",
+    "He had already tried to reach the South Pole once,",
+    "and turned back ninety-seven miles short."
+   ],
+   "image_prompt": "portrait of an early 1900s polar explorer in fur coat, black and white photograph style",
+   "chapter": "The Plan"
+  },
+  {
+   "lines": [
+    "Most people would call that a failure.",
+    "He called it unfinished."
+   ],
+   "footage": "antarctica ice"
+  },
+  {
+   "lines": [
+    "In 1914, he set out with a new plan.",
+    "Cross the whole of Antarctica on foot.",
+    "Coast to coast. Something no one had *ever* done."
+   ],
+   "card": {
+    "big": "1,800 MILES",
+    "small": "across Antarctica on foot"
+   }
+  },
+  {
+   "lines": [
+    "His ship was called Endurance.",
+    "A wooden ship, built to be strong in ice."
+   ],
+   "image_prompt": "old wooden three-masted sailing ship named Endurance sailing between icebergs, 1914"
+  },
+  {
+   "lines": [
+    "On December fifth, 1914,",
+    "Endurance left the island of South Georgia,",
+    "the last place with people on it."
+   ],
+   "footage": "iceberg ocean"
+  },
+  {
+   "lines": [
+    "The plan was simple.",
+    "Sail south, land on the ice,",
+    "and start walking."
+   ],
+   "footage": "ship sea"
+  },
+  {
+   "lines": [
+    "But the sea that year",
+    "was full of ice like no one had seen."
+   ],
+   "footage": "sea ice",
+   "chapter": "The Ice"
+  },
+  {
+   "lines": [
+    "Every day the ship pushed slower.",
+    "Then, in January 1915,",
+    "just one day's sail from land,",
+    "the ice closed around the ship.",
+    "And it didn't let go."
+   ],
+   "image_prompt": "old wooden three-masted sailing ship locked solid in pack ice, grey sky, no open water"
+  },
+  {
+   "lines": [
+    "They were not sailing anymore.",
+    "They were drifting,",
+    "frozen inside a sheet of ice",
+    "the size of a country."
+   ],
+   "footage": "antarctica ice"
+  },
+  {
+   "lines": [
+    "Imagine that.",
+    "The thing you planned for years,",
+    "gone in a single day.",
+    "And nothing you can do but *wait*."
+   ],
+   "footage": "snow storm"
+  },
+  {
+   "lines": [
+    "Winter came.",
+    "In Antarctica, that means the sun",
+    "disappears for months."
+   ],
+   "footage": "aurora night sky"
+  },
+  {
+   "lines": [
+    "Twenty-eight men,",
+    "in the dark,",
+    "on a ship that couldn't move."
+   ],
+   "image_prompt": "dark cabin inside an old wooden ship lit by oil lamps, men in wool sweaters playing cards, 1915"
+  },
+  {
+   "lines": [
+    "Shackleton knew the biggest danger wasn't the cold.",
+    "It was the *mind*.",
+    "Men who give up in their heads",
+    "die long before their bodies do."
+   ],
+   "footage": "candle dark"
+  },
+  {
+   "lines": [
+    "So he kept them busy.",
+    "Fixed routines.",
+    "Football games on the ice.",
+    "Songs at night.",
+    "Nobody was allowed to sit and sink."
+   ],
+   "image_prompt": "men in 1915 clothes playing football on flat sea ice next to a frozen wooden ship"
+  },
+  {
+   "lines": [
+    "Remember that.",
+    "When everything stops,",
+    "routine is what keeps you alive."
+   ],
+   "card": {
+    "big": "ROUTINE",
+    "small": "is what keeps you alive"
+   }
+  },
+  {
+   "lines": [
+    "Then the ice started to move.",
+    "Huge plates pushing against each other,",
+    "with the ship caught in the middle."
+   ],
+   "footage": "ice crack",
+   "chapter": "The Sinking"
+  },
+  {
+   "lines": [
+    "The men could hear it.",
+    "The wood groaning.",
+    "The beams cracking like gunshots."
+   ],
+   "image_prompt": "old wooden three-masted sailing ship being crushed by huge ice blocks, hull bending, dramatic"
+  },
+  {
+   "lines": [
+    "In October 1915,",
+    "water started pouring in.",
+    "Shackleton gave the order.",
+    "Abandon ship."
+   ],
+   "footage": "water flood"
+  },
+  {
+   "lines": [
+    "They pulled out what they could.",
+    "Three small lifeboats.",
+    "Tents. Some food.",
+    "And they moved onto the ice."
+   ],
+   "image_prompt": "men dragging a wooden lifeboat across Antarctic ice, 1915, tents in background"
+  },
+  {
+   "lines": [
+    "Each man could keep just two pounds",
+    "of personal things.",
+    "Shackleton threw his gold watch",
+    "into the snow, to show them.",
+    "Only what keeps you alive."
+   ],
+   "card": {
+    "big": "2 POUNDS",
+    "small": "all you can keep"
+   }
+  },
+  {
+   "lines": [
+    "Then on November twenty-first,",
+    "they watched Endurance",
+    "slip under the ice,",
+    "and disappear."
+   ],
+   "image_prompt": "stern of old wooden three-masted sailing ship sinking into black water between ice floes, men watching from far away"
+  },
+  {
+   "lines": [
+    "Shackleton said only one thing.",
+    "She's gone, boys."
+   ],
+   "footage": "ice ocean"
+  },
+  {
+   "lines": [
+    "Now they had nothing.",
+    "No ship.",
+    "Floating on ice that was slowly melting",
+    "under their feet."
+   ],
+   "card": {
+    "big": "NO SHIP",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "For five more months,",
+    "they lived on the drifting ice."
+   ],
+   "footage": "ice floe",
+   "chapter": "Elephant Island"
+  },
+  {
+   "lines": [
+    "Food ran low.",
+    "They ate seals.",
+    "They ate penguins.",
+    "When there was nothing else,",
+    "they had to give up the dogs."
+   ],
+   "footage": "penguin"
+  },
+  {
+   "lines": [
+    "Then, in April 1916,",
+    "the ice began to break apart.",
+    "It was time to get in the boats."
+   ],
+   "footage": "sea ice"
+  },
+  {
+   "lines": [
+    "Seven days in open boats.",
+    "Freezing spray.",
+    "Men so thirsty",
+    "they chewed raw seal meat for the blood."
+   ],
+   "image_prompt": "three small wooden lifeboats in rough icy sea, men rowing, grey storm, 1916"
+  },
+  {
+   "lines": [
+    "And then they saw it.",
+    "Land.",
+    "A rock called Elephant Island."
+   ],
+   "image_prompt": "bleak rocky island with glaciers rising from a stormy sea, men in small boats approaching"
+  },
+  {
+   "lines": [
+    "For the first time in *four hundred ninety-seven* days,",
+    "they stood on solid ground."
+   ],
+   "card": {
+    "big": "497 DAYS",
+    "small": "without touching land",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Some of them cried.",
+    "Some just lay on the rocks",
+    "and held the stones in their hands."
+   ],
+   "footage": "rocky beach"
+  },
+  {
+   "lines": [
+    "But there was a problem.",
+    "Nobody ever came to Elephant Island.",
+    "No ships passed it.",
+    "If they stayed there,",
+    "they would die there."
+   ],
+   "footage": "stormy coast"
+  },
+  {
+   "lines": [
+    "So Shackleton made a decision",
+    "that sounds insane."
+   ],
+   "footage": "ocean storm waves",
+   "chapter": "The Boat"
+  },
+  {
+   "lines": [
+    "He would take the strongest lifeboat,",
+    "the James Caird.",
+    "Under seven meters long.",
+    "And sail it back to South Georgia."
+   ],
+   "image_prompt": "small open wooden lifeboat with a tiny sail on huge dark ocean waves, 1916"
+  },
+  {
+   "lines": [
+    "Eight hundred miles.",
+    "Across the Southern Ocean.",
+    "Where waves can be as tall as buildings."
+   ],
+   "card": {
+    "big": "800 MILES",
+    "small": "in an open boat"
+   }
+  },
+  {
+   "lines": [
+    "He picked five men to go with him.",
+    "Twenty-two would stay behind,",
+    "living under two upside-down boats,",
+    "waiting."
+   ],
+   "image_prompt": "two overturned wooden boats used as a shelter on a frozen rocky beach, smoke, men huddled"
+  },
+  {
+   "lines": [
+    "The navigator was Frank Worsley.",
+    "To find a tiny island in a giant ocean,",
+    "he had to measure the sun.",
+    "In sixteen days, he saw it",
+    "only *four* times."
+   ],
+   "footage": "sun clouds"
+  },
+  {
+   "lines": [
+    "Every few hours,",
+    "ice built up on the boat",
+    "until it nearly tipped over.",
+    "The men had to crawl out",
+    "and chip it off with axes."
+   ],
+   "footage": "ice"
+  },
+  {
+   "lines": [
+    "One night, Shackleton saw a line of white",
+    "and thought the sky was clearing.",
+    "It was the top of a giant wave."
+   ],
+   "footage": "ocean storm waves"
+  },
+  {
+   "lines": [
+    "They bailed for their lives.",
+    "Soaked. Frozen.",
+    "Sleeping in turns in wet reindeer bags."
+   ],
+   "image_prompt": "exhausted men soaked in a tiny lifeboat bailing water with tins in a storm, night"
+  },
+  {
+   "lines": [
+    "And after sixteen days,",
+    "they saw South Georgia."
+   ],
+   "card": {
+    "big": "16 DAYS",
+    "small": "800 miles. Open boat."
+   }
+  },
+  {
+   "lines": [
+    "But they had landed",
+    "on the wrong side of the island."
+   ],
+   "footage": "snow mountain",
+   "chapter": "The Mountains"
+  },
+  {
+   "lines": [
+    "The whaling station, the only people,",
+    "was on the other side.",
+    "Between them, a wall of mountains and glaciers",
+    "that no one had ever crossed."
+   ],
+   "footage": "glacier"
+  },
+  {
+   "lines": [
+    "The boat was too broken to sail around.",
+    "So three men went on foot.",
+    "Shackleton, Worsley and Tom Crean."
+   ],
+   "image_prompt": "three men in 1916 polar clothes walking in a line across a vast snowy mountain range"
+  },
+  {
+   "lines": [
+    "No tent. No sleeping bags.",
+    "Screws from the boat pushed into their boots",
+    "so they wouldn't slip."
+   ],
+   "footage": "snow walk"
+  },
+  {
+   "lines": [
+    "Night came on a mountain ridge.",
+    "Staying meant freezing to death.",
+    "So they sat on a coiled rope",
+    "and *slid* down the mountain in the dark."
+   ],
+   "image_prompt": "three men sliding down a steep snowy slope at night under moonlight"
+  },
+  {
+   "lines": [
+    "They walked for thirty-six hours.",
+    "No rest.",
+    "At one point, the other two fell asleep.",
+    "Shackleton let them sleep five minutes,",
+    "then woke them and said",
+    "they had slept half an hour."
+   ],
+   "card": {
+    "big": "36 HOURS",
+    "small": "no sleep",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Then, at seven in the morning,",
+    "they heard it.",
+    "The steam whistle of the whaling station."
+   ],
+   "footage": "mountain sunrise"
+  },
+  {
+   "lines": [
+    "On May twentieth, 1916,",
+    "three men walked into Stromness.",
+    "Their faces black.",
+    "Their clothes in rags."
+   ],
+   "image_prompt": "three ragged bearded men walking into a 1916 whaling station with wooden buildings, workers staring"
+  },
+  {
+   "lines": [
+    "The station manager knew Shackleton.",
+    "He didn't recognise him."
+   ],
+   "footage": "old man"
+  },
+  {
+   "lines": [
+    "But it wasn't over.",
+    "Twenty-two men were still on Elephant Island."
+   ],
+   "footage": "stormy coast",
+   "chapter": "The Promise"
+  },
+  {
+   "lines": [
+    "Shackleton tried to reach them.",
+    "The ice stopped him.",
+    "He tried again.",
+    "Stopped again.",
+    "And a third time."
+   ],
+   "footage": "iceberg ocean"
+  },
+  {
+   "lines": [
+    "Back on the island,",
+    "the men kept a habit.",
+    "Every morning, their leader Frank Wild",
+    "rolled up his sleeping bag and said,",
+    "Get your things ready, boys.",
+    "The boss may come today."
+   ],
+   "image_prompt": "bearded men on a frozen beach looking out to the sea at dawn, hopeful"
+  },
+  {
+   "lines": [
+    "On August thirtieth, 1916,",
+    "on his fourth try,",
+    "a ship came through the fog."
+   ],
+   "image_prompt": "small steamship emerging from fog near a rocky icy island, 1916"
+  },
+  {
+   "lines": [
+    "Shackleton stood in the boat,",
+    "counting the men on the beach."
+   ],
+   "footage": "ocean fog"
+  },
+  {
+   "lines": [
+    "Twenty-two.",
+    "Every one of them alive."
+   ],
+   "card": {
+    "big": "28 / 28",
+    "small": "every man came home",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Here's what I can't stop thinking about."
+   ],
+   "footage": "sunrise",
+   "chapter": "The Lesson"
+  },
+  {
+   "lines": [
+    "Shackleton failed.",
+    "He never crossed Antarctica.",
+    "The mission was a complete loss."
+   ],
+   "footage": "antarctica ice"
+  },
+  {
+   "lines": [
+    "And yet it's the most famous story",
+    "in the history of exploration.",
+    "Because when the plan died,",
+    "he made a *new* goal.",
+    "Bring everyone home."
+   ],
+   "footage": "mountain sunrise"
+  },
+  {
+   "lines": [
+    "Your plan will break too.",
+    "The job, the exam, the relationship,",
+    "the year you thought you'd have."
+   ],
+   "footage": "city night"
+  },
+  {
+   "lines": [
+    "When it does,",
+    "don't ask why it broke.",
+    "Ask, what's the goal *now*?",
+    "Then do the next small thing.",
+    "Bail the water.",
+    "Chip the ice.",
+    "Take one more step."
+   ],
+   "card": {
+    "big": "NEXT STEP",
+    "small": "what's the goal now?"
+   }
+  },
+  {
+   "lines": [
+    "Twenty-eight men survived",
+    "because nobody was allowed to quit in their head."
+   ],
+   "footage": "sunrise"
+  },
+  {
+   "lines": [
+    "So today,",
+    "get your things ready.",
+    "The boss may come today."
+   ],
+   "card": {
+    "big": "GET READY",
+    "small": "Becoming Unstoppable",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "If this hit you,",
+    "subscribe.",
+    "Every day, another true story",
+    "of people who refused to quit."
+   ],
+   "footage": "sunset"
+  }
+ ],
+ "youtube": {
+  "title": "28 Men Were Trapped in Antarctica. Nobody Was Coming.",
+  "ai_realistic": true,
+  "description": "In 1915, Ernest Shackleton's ship Endurance was crushed by Antarctic ice. 28 men, no radio, no rescue. This is the true story of how every one of them came home, and what it teaches about not quitting when your plan breaks.\n\n{chapters}\n\nSome historical scenes are AI-generated illustrations.\n\n#motivation #truestory #shackleton #discipline #mindset",
+  "tags": [
+   "shackleton",
+   "endurance",
+   "true story",
+   "motivation",
+   "survival story",
+   "antarctica",
+   "discipline",
+   "mindset",
+   "history documentary"
+  ]
+ }
+}

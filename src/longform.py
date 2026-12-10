@@ -1,0 +1,91 @@
+"""Build one long (8-12 minute) 16:9 documentary video from a script in scripts/long/.
+
+Script shape: {"id", "style": "long", "series", "youtube": {title, description, tags},
+  "scenes": [{"lines": [...], "footage": "stock search", "image_prompt": "...", "chapter": "Title",
+              "card": {"big": "400,000", "small": "people", "red": true}}]}
+A scene with "chapter" opens a new chapter (title card + whoosh, and the music starts a new build).
+A scene with "card" shows a big text card instead of footage. Keep scenes to 1-3 lines (about 4-10 s)."""
+import json, shutil, subprocess, sys, time
+from pathlib import Path
+import numpy as np
+import soundfile as sf
+import audio, visuals
+from build import ROOT, EDITOR, BROWSER, loudness, load_script
+
+
+def _clip_len(path):
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                             capture_output=True, text=True).stdout.strip()
+        return float(out)
+    except Exception:
+        return 0.0
+
+
+def build_long(script_path):
+    t0 = time.time()
+    sc = load_script(script_path); vid = sc["id"]
+    job = ROOT / "out" / "jobs" / vid
+    shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
+
+    voice, words, scene_times, line_starts = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"),
+                                                               speed=sc.get("speed", 1.0), lead=0.3, scene_gap=0.15)
+    duration = len(voice) / audio.SR + 2.0
+    print(f"[{vid}] voice ready: {duration/60:.1f} min ({time.time()-t0:.0f}s)")
+
+    # music: one build per chapter, so the energy rises and resets with the story
+    starts = [0.0] + [scene_times[i][0] for i, s in enumerate(sc["scenes"]) if s.get("chapter") and i > 0] + [duration]
+    parts = []
+    for k, (a, b) in enumerate(zip(starts, starts[1:])):
+        parts.append(audio.music(max(4.0, b - a), seed=sc.get("music_seed", 0) + k))
+    music = np.concatenate(parts)[: int(duration * audio.SR)] * 0.8
+    sfx = [(audio.boom(), 0.0, 0.5)]
+    for i, s in enumerate(sc["scenes"]):
+        if s.get("chapter") or s.get("card"):
+            sfx.append((audio.whoosh(), scene_times[i][0] - 0.3, 0.35))
+        if s.get("card", {}).get("red"):
+            sfx.append((audio.boom(), scene_times[i][0], 0.35))
+    mix = audio.mixdown(voice, music, sfx, duration)
+    sf.write(job / "mix.wav", mix, audio.SR)
+
+    scenes, used, n_ch = [], set(), 0
+    for i, s in enumerate(sc["scenes"]):
+        st = 0.0 if i == 0 else scene_times[i][0]
+        en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
+        bg = {"kind": "none"}
+        if not s.get("card"):
+            got, _ = visuals.scene_background(s, i, job, used, wide=True)
+            if got:
+                bg = {"kind": got["kind"], "src": Path(got["src"]).name}
+                if got["kind"] == "video":  # slow a short clip down so it fills the scene instead of freezing
+                    L = _clip_len(got["src"])
+                    if L: bg["rate"] = round(max(0.5, min(1.0, L / max(0.1, en - st))), 3)
+        print(f"  scene {i + 1}: {bg['kind']}")
+        row = {"s": round(st, 3), "e": round(en, 3), "bg": bg}
+        if s.get("chapter"):
+            n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
+        if s.get("card"):
+            row["card"] = s["card"]
+        scenes.append(row)
+
+    props = {"durationSec": round(duration, 3), "series": sc.get("series", ""), "voice": "mix.wav", "words": words, "scenes": scenes}
+    (job / "props.json").write_text(json.dumps(props))
+    out = ROOT / "out" / f"{vid}.mp4"
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Long", str(out), f"--props={job/'props.json'}",
+           f"--public-dir={job}", "--codec=h264", "--crf=21", "--concurrency=100%", "--log=error",
+           "--offthreadvideo-cache-size-in-bytes=1000000000"]
+    if BROWSER:
+        cmd.append(f"--browser-executable={BROWSER}")
+    subprocess.run(cmd, cwd=EDITOR, check=True)
+    loudness(out)
+    # chapter timestamps for the description (YouTube turns these into chapters; first must be 0:00)
+    chapters = [(0.0, sc["scenes"][0].get("chapter") or "Intro")] + [
+        (r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
+    (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
+    print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
+    return out
+
+
+if __name__ == "__main__":
+    for p in sys.argv[1:]:
+        build_long(p)

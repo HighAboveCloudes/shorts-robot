@@ -150,7 +150,9 @@ def mixdown(voice, music_track, sfx, duration):
     # duck music under the voice
     env = np.abs(np.pad(v, (0, n - len(v))))
     k = int(0.25 * SR)
-    env = np.convolve(env, np.ones(k) / k, mode="same")
+    c = np.concatenate([[0.0], np.cumsum(env, dtype=np.float64)])  # moving average, fast even for 10-minute videos
+    lo = np.clip(np.arange(n) - k // 2, 0, n); hi = np.clip(np.arange(n) + k - k // 2, 0, n)
+    env = ((c[hi] - c[lo]) / k).astype(np.float32)
     duck = 1 - 0.55 * np.clip(env / (env.max() + 1e-9) * 4, 0, 1)
     m = music_track[:n]
     out[:len(m)] += m * 0.32 * duck[:len(m)]
