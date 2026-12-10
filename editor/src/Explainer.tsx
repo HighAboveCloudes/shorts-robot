@@ -10,7 +10,7 @@ const FPS = 30;
 
 export type Visual =
   | {type: 'figure'; pose?: 'stand' | 'walk' | 'sit' | 'lie' | 'climb' | 'fall'}
-  | {type: 'number'; value: number; prefix?: string; suffix?: string; label?: string; plain?: boolean}
+  | {type: 'number'; value: number; prefix?: string; suffix?: string; label?: string; plain?: boolean; from?: number}
   | {type: 'grid'; total?: number; red: number; label?: string}
   | {type: 'bar'; value: number; label?: string}
   | {type: 'arrows'; dir?: 'up' | 'down'}
@@ -108,7 +108,7 @@ const Figure: React.FC<{pose: string}> = ({pose}) => {
 // ---------- graphics ----------
 const NumberViz: React.FC<{v: Extract<Visual, {type: 'number'}>}> = ({v}) => {
   const f = useCurrentFrame();
-  const n = Math.round(interpolate(f, [0, 24], [Math.floor(v.value * 0.8), v.value], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const n = Math.round(interpolate(f, [0, 24], [v.from ?? Math.floor(v.value * 0.8), v.value], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
   const pop = spring({frame: f - 24, fps: FPS, config: {damping: 9, stiffness: 200}});
   return (
     <div style={{position: 'absolute', top: 900, width: '100%', textAlign: 'center'}}>
