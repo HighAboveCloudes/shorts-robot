@@ -1,0 +1,86 @@
+{
+  "id": "x-003",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 4,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "You think the gym is *hard*?"
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Hard is watching your parents",
+        "still work at their age,",
+        "so you can have a *chance*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "They gave up their dreams",
+        "so you could chase *yours*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "And you're still waiting",
+        "for *Monday*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "lie"
+      }
+    },
+    {
+      "lines": [
+        "Lock in.",
+        "Not for likes. For *them*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "So one day,",
+        "they can finally *rest*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Lock In For Your Parents #shorts",
+    "description": "They worked so you could have a chance. Lock in.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "lock in",
+      "parents",
+      "discipline",
+      "hard work"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Lock in motivation: your parents are still working so you can have a chance. Make it count. 🤍\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

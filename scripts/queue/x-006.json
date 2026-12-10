@@ -1,0 +1,94 @@
+{
+  "id": "x-006",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "If you spend four hours a day on your phone,"
+      ],
+      "visual": {
+        "type": "number",
+        "value": 4,
+        "suffix": "h",
+        "label": "a day on your phone",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "that's *sixty* full days a year."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 60,
+        "suffix": "",
+        "label": "full days every year",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "Two months.",
+        "Gone. Every year."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 12,
+        "red": 2,
+        "label": "*2* of 12 months"
+      }
+    },
+    {
+      "lines": [
+        "Imagine what you could build",
+        "with two *extra* months."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "You don't need more time.",
+        "You need to *take it back*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Put the phone down."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "down"
+      },
+      "text": [
+        "Put the phone *down*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "4 Hours On Your Phone = 60 Days A Year #shorts",
+    "description": "4 hours a day is 1,460 hours a year. That's about 60 full days.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "screen time",
+      "phone addiction",
+      "discipline",
+      "focus"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Screen time reality check: 4 hours a day = 60 full days a year. Take it back. 📵\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "x-010",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "In five years,",
+        "you'll be *five years* older anyway."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 5,
+        "suffix": "",
+        "label": "years from now",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "The only question is,",
+        "*who* will you be?"
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "Five years of excuses,"
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "down"
+      },
+      "text": [
+        "Five years of *excuses*..."
+      ]
+    },
+    {
+      "lines": [
+        "or five years of showing up."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      },
+      "text": [
+        "...or five years of",
+        "*showing up*."
+      ]
+    },
+    {
+      "lines": [
+        "That's over *eighteen hundred* chances",
+        "to become someone new."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 1826,
+        "suffix": "",
+        "label": "days to become someone new",
+        "plain": true
+      }
+    },
+    {
+      "lines": [
+        "Start counting today."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      },
+      "text": [
+        "Start counting *today*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "In 5 Years You'll Be 5 Years Older Anyway #shorts",
+    "description": "Five years pass either way. Make them count.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "future self",
+      "discipline",
+      "self improvement",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Future self motivation: in 5 years you'll be 5 years older anyway. Who will you be? ⌛\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

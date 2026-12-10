@@ -1,0 +1,91 @@
+{
+  "id": "x-005",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "You get *104* weekend days every year."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 104,
+        "suffix": "",
+        "label": "weekend days a year",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "That's almost *thirty percent* of your year."
+      ],
+      "visual": {
+        "type": "bar",
+        "value": 28,
+        "label": "of every year"
+      }
+    },
+    {
+      "lines": [
+        "Most people spend them",
+        "recovering from the week."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "lie"
+      }
+    },
+    {
+      "lines": [
+        "Use just one hour of each.",
+        "That's *104* hours a year."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 104,
+        "suffix": "h",
+        "label": "hours of real progress",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "Enough to learn a skill.",
+        "Start a business.",
+        "Change your *body*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Your weekend is a *weapon*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "You Get 104 Weekend Days A Year #shorts",
+    "description": "52 weekends, 104 days. One hour from each is 104 hours a year.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "weekend",
+      "productivity",
+      "discipline",
+      "self improvement"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Weekend motivation: 104 weekend days a year. One hour from each = 104 hours of progress. ⚔️\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

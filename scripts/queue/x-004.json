@@ -1,0 +1,100 @@
+{
+  "id": "x-004",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 4,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "They told you",
+        "it takes *21 days* to build a habit."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 21,
+        "suffix": "",
+        "label": "days?",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "A study at University College London",
+        "found it took *66* on average."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 66,
+        "suffix": "",
+        "label": "days on average",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "For some people,",
+        "more than *two hundred*."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 254,
+        "suffix": "",
+        "label": "days for some people",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "So if day twenty-two still feels hard,",
+        "you're not *failing*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "You're right on schedule."
+      ],
+      "visual": {
+        "type": "bar",
+        "value": 33,
+        "label": "of the way there"
+      },
+      "text": [
+        "You're right on *schedule*."
+      ]
+    },
+    {
+      "lines": [
+        "Keep going."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      },
+      "text": [
+        "Keep *going*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The 21 Day Habit Rule Is A Lie #shorts",
+    "description": "Research from UCL found new habits took 66 days on average to become automatic, and up to 254 for some people.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "habits",
+      "21 days",
+      "discipline",
+      "self improvement"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "How long does it take to build a habit? Not 21 days. A UCL study found 66 on average. If it still feels hard, you're on schedule. ⏳\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "t-1212",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 0,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "It's Saturday.",
+        "Most people are still in *bed*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "lie"
+      }
+    },
+    {
+      "lines": [
+        "That's not a problem.",
+        "That's your *advantage*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "While they rest,",
+        "you get one quiet hour *ahead*."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 1,
+        "suffix": "h",
+        "label": "ahead of everyone",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "Train. Read. Build.",
+        "Whatever moves you forward."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Weekends decide",
+        "who wins *Monday*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "So what's your hour today?"
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      },
+      "text": [
+        "What's your *hour* today?"
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "It's Saturday. Use This Hour. #shorts",
+    "description": "While everyone rests, take one quiet hour for your goal.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "saturday motivation",
+      "weekend",
+      "discipline",
+      "productivity"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Saturday motivation: one quiet hour while everyone rests. What's yours today? ☀️\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  },
+  "post_on": "2026-12-12"
+}

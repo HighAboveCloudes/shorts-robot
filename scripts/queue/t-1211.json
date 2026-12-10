@@ -1,0 +1,91 @@
+{
+  "id": "t-1211",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 5,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "Today is",
+        "*International Mountain Day*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "Everyone who ever stood on top of Everest",
+        "got there the same way."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 8849,
+        "suffix": "m",
+        "label": "metres. Mount Everest",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "One step.",
+        "Then *another*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "Not one giant leap.",
+        "Thousands of small, boring steps."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 20,
+        "red": 20,
+        "label": "small *steps*"
+      }
+    },
+    {
+      "lines": [
+        "Your goal is your mountain.",
+        "You don't need to see the top."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Just take the *next* step."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Today Is International Mountain Day #shorts",
+    "description": "December 11 is International Mountain Day. Every summit is climbed one step at a time.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "international mountain day",
+      "everest",
+      "discipline",
+      "goals"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "International Mountain Day motivation: every summit is one step, then another. ⛰️\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  },
+  "post_on": "2026-12-11"
+}

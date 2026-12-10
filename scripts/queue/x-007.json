@@ -1,0 +1,91 @@
+{
+  "id": "x-007",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 2,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "Nobody cares",
+        "about your *grind*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "Not your friends.",
+        "Not your followers."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 20,
+        "red": 0,
+        "label": "nobody's watching"
+      }
+    },
+    {
+      "lines": [
+        "And that's the *best* part."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "Nobody's watching you fail.",
+        "So fail. Learn. *Repeat*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "They'll only notice",
+        "when it *works*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "So keep going",
+        "while nobody cares."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      },
+      "text": [
+        "Keep going while",
+        "*nobody* cares."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Nobody Cares About Your Grind (Good) #shorts",
+    "description": "Nobody is watching you fail. Use it.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "grind",
+      "discipline",
+      "hard work",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Grind motivation: nobody cares until it works. That's your freedom. Keep going. 🔒\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

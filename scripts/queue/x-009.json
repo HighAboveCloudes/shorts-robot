@@ -1,0 +1,89 @@
+{
+  "id": "x-009",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "Your muscles don't grow",
+        "in the *gym*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "In the gym, you *break* them.",
+        "Tiny tears."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "down"
+      }
+    },
+    {
+      "lines": [
+        "They grow when you recover,",
+        "*stronger* than before."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "Life works the same way.",
+        "The hard days are the *tears*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "Don't run from them.",
+        "That's where you *grow*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "So, today's pain?"
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      },
+      "text": [
+        "Today's pain is",
+        "tomorrow's *strength*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Your Muscles Don't Grow In The Gym #shorts",
+    "description": "Training breaks the muscle down. Recovery builds it back stronger. Hard days work the same way.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "gym motivation",
+      "growth",
+      "discipline",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Gym motivation: muscles grow after the hard part, not during it. Same with life. 💪\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

@@ -36,6 +36,35 @@ def load_script(script_path, now=None):
     values = {"days_left": (nxt - now.date()).days, "year": now.year, "next_year": now.year + 1}
     return _fill(json.loads(Path(script_path).read_text()), values)
 
+def _render_explainer(sc, job, vid, duration, scene_times, line_starts, t0):
+    """Black-stage animated style: no downloads, the headline is the caption."""
+    scenes, k = [], 0
+    for i, (s, _) in enumerate(scene_times):
+        e = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
+        spoken = sc["scenes"][i]["lines"]
+        starts = line_starts[k:k + len(spoken)]; k += len(spoken)
+        shown = sc["scenes"][i].get("text")
+        if shown:  # on-screen words differ from the spoken ones: show them line by line across the scene
+            shown = [shown] if isinstance(shown, str) else shown
+            lines = [{"text": x, "s": round(starts[min(j, len(starts) - 1)], 3)} for j, x in enumerate(shown)]
+        else:
+            lines = [{"text": x, "s": round(st, 3)} for x, st in zip(spoken, starts)]
+        if i == 0:
+            lines = [{**l, "s": min(l["s"], 0.0)} if j == 0 else l for j, l in enumerate(lines)]
+        scenes.append({"s": round(s if i else 0, 3), "e": round(e, 3), "lines": lines, "visual": sc["scenes"][i].get("visual")})
+    props = {"durationSec": round(duration, 3), "series": sc["series"], "voice": "mix.wav", "scenes": scenes}
+    (job / "props.json").write_text(json.dumps(props))
+    print(f"[{vid}] explainer audio ready: {duration:.1f}s, {len(scenes)} scenes ({time.time()-t0:.0f}s)")
+    out = ROOT / "out" / f"{vid}.mp4"
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Explainer", str(out), f"--props={job/'props.json'}",
+           f"--public-dir={job}", "--codec=h264", "--crf=20", f"--concurrency={os.cpu_count() or 2}", "--log=error"]
+    if BROWSER:
+        cmd.append(f"--browser-executable={BROWSER}")
+    subprocess.run(cmd, cwd=EDITOR, check=True)
+    loudness(out)
+    print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
+    return out
+
 def build(script_path):
     t0 = time.time()
     sc = load_script(script_path)
@@ -59,6 +88,9 @@ def build(script_path):
             sfx.append((audio.hit(), w["s"] - 0.02, 0.45)); busy.append(w["s"])
     mix = audio.mixdown(voice, music, sfx, duration)
     sf.write(job / "mix.wav", mix, audio.SR)
+
+    if sc.get("style") == "explainer":
+        return _render_explainer(sc, job, vid, duration, scene_times, line_starts, t0)
 
     scenes, used = [], set()
     for i, (s, e) in enumerate(scene_times):

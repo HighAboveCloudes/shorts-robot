@@ -1,0 +1,96 @@
+{
+  "id": "x-002",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "If you get *one percent* better every day,"
+      ],
+      "visual": {
+        "type": "number",
+        "value": 1,
+        "suffix": "%",
+        "label": "better every day",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "in one year,",
+        "you're *thirty-seven* times better."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 37,
+        "suffix": "x",
+        "label": "after one year",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "One percent worse every day?",
+        "You end up near *zero*."
+      ],
+      "visual": {
+        "type": "bar",
+        "value": 3,
+        "label": "of you is left"
+      }
+    },
+    {
+      "lines": [
+        "Nobody notices one percent.",
+        "Not even you."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "That's why most people *quit*.",
+        "They can't see it working yet."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "fall"
+      }
+    },
+    {
+      "lines": [
+        "So stack your one percent.",
+        "Today."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      },
+      "text": [
+        "Stack your *1%*.",
+        "Today."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "1% Better Every Day = 37x Better In A Year #shorts",
+    "description": "1.01 to the power of 365 is about 37. Small daily gains compound.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "1 percent better",
+      "compound effect",
+      "habits",
+      "discipline"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Self improvement math: 1% better every day = 37x better in a year. 1% worse = almost zero. 📈\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

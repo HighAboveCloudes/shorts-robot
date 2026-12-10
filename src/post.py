@@ -25,10 +25,17 @@ def main():
         platforms = [p for p in cfg["post_to"] if not only or p in only]
     print(f"Posting to: {platforms or 'nothing due'}")
 
-    queue = sorted((ROOT / "scripts" / "queue").glob("*.json"))
+    # scripts/queue first (a script with "post_on": "YYYY-MM-DD" only goes out on that day, ahead of the rest),
+    # then scripts/backlog as a fallback
+    queue = sorted((ROOT / "scripts" / "queue").glob("*.json")) + sorted((ROOT / "scripts" / "backlog").glob("*.json"))
+    today = datetime.now(timezone.utc).date().isoformat()
+    dated = {q: json.loads(q.read_text()).get("post_on") for q in queue}
+    def pick(p):
+        free = [q for q in queue if not posted.get(q.stem, {}).get(p)]
+        return next((q for q in free if dated[q] == today), None) or next((q for q in free if not dated[q]), None)
     plan = {}  # script path -> platforms to post it to
     for p in platforms:
-        nxt = next((q for q in queue if not posted.get(q.stem, {}).get(p)), None)
+        nxt = pick(p)
         if nxt is None:
             print(f"QUEUE EMPTY for {p}: no script waiting. Add more to scripts/queue.")
             continue

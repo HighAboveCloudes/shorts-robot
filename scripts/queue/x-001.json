@@ -1,0 +1,101 @@
+{
+  "id": "x-001",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "At ninety-nine degrees,",
+        "water is just *hot* water."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 99,
+        "suffix": "°C",
+        "label": "just hot water"
+      },
+      "text": [
+        "At 99°C, water is",
+        "just *hot* water."
+      ]
+    },
+    {
+      "lines": [
+        "At one hundred, it *boils*.",
+        "And steam is strong enough to move a train."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 100,
+        "suffix": "°C",
+        "label": "strong enough to move a train"
+      }
+    },
+    {
+      "lines": [
+        "One extra degree.",
+        "That's the whole difference."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      },
+      "text": [
+        "One extra degree.",
+        "That's the *whole* difference."
+      ]
+    },
+    {
+      "lines": [
+        "Most people quit at ninety-nine.",
+        "One more rep. One more day.",
+        "One more *try*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      }
+    },
+    {
+      "lines": [
+        "You never know which degree",
+        "is the one that *changes* everything."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "So don't stop at ninety-nine."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      },
+      "text": [
+        "Don't stop at *99*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Don't Stop At 99 Degrees #shorts",
+    "description": "Water doesn't boil at 99°C. It boils at 100. One more degree changes everything.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "discipline",
+      "dont give up",
+      "one more",
+      "mindset"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Motivation to keep going: at 99°C water is just hot. At 100°C it moves trains. Don't quit at 99. 🔥\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}

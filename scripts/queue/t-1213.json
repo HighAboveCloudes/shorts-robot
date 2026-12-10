@@ -1,0 +1,92 @@
+{
+  "id": "t-1213",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 1,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "It's Sunday.",
+        "Your week is *decided* tonight."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "Not on Monday morning.",
+        "*Tonight*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "Write down the three things",
+        "that *must* happen this week."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 3,
+        "red": 3,
+        "label": "*3* must-dos"
+      }
+    },
+    {
+      "lines": [
+        "Put them on your calendar.",
+        "Times, not *wishes*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "People who plan the week",
+        "don't have to *find* motivation."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "Ten minutes tonight.",
+        "Do it."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      },
+      "text": [
+        "*10* minutes tonight."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Your Week Is Decided Tonight #shorts",
+    "description": "Sunday night: write your 3 must-dos and put them on the calendar.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "sunday motivation",
+      "planning",
+      "productivity",
+      "discipline"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Sunday motivation: your week is decided tonight. Write your 3 must-dos. 🗓️\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  },
+  "post_on": "2026-12-13"
+}

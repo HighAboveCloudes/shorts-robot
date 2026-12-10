@@ -1,0 +1,96 @@
+{
+  "id": "t-1215",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 3,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "In three weeks,",
+        "every gym will be *packed*."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 20,
+        "red": 20,
+        "label": "*January*"
+      }
+    },
+    {
+      "lines": [
+        "By February,",
+        "most of them will be *gone*."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 20,
+        "red": 4,
+        "label": "*February*"
+      }
+    },
+    {
+      "lines": [
+        "Don't be a January person."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      },
+      "text": [
+        "Don't be a",
+        "*January* person."
+      ]
+    },
+    {
+      "lines": [
+        "Start now, in the quiet weeks,",
+        "when nobody's watching."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "So when they show up,",
+        "you're already *ahead*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    },
+    {
+      "lines": [
+        "Start today."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "climb"
+      },
+      "text": [
+        "Start *today*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Don't Be A January Person #shorts",
+    "description": "Gyms fill up in January and empty by February. Start in December.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "new year",
+      "gym motivation",
+      "new year resolution",
+      "discipline"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "New year motivation: in 3 weeks the gyms are packed. By February they're empty. Start now. 🏋️\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  },
+  "post_on": "2026-12-15"
+}

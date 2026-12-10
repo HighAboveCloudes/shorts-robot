@@ -1,0 +1,93 @@
+{
+  "id": "t-1214",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "On this day in 1972,",
+        "the last *Apollo* astronauts left the Moon."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 1972,
+        "suffix": "",
+        "label": "December 14",
+        "plain": true
+      }
+    },
+    {
+      "lines": [
+        "Getting there took",
+        "around *four hundred thousand* people."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 400000,
+        "suffix": "",
+        "label": "people behind the program",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "Engineers. Seamstresses. Cooks.",
+        "Most names, you'll never know."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 20,
+        "red": 20,
+        "label": "*400,000* people"
+      }
+    },
+    {
+      "lines": [
+        "Big moments are built",
+        "by thousands of *quiet hours*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "sit"
+      }
+    },
+    {
+      "lines": [
+        "Hours nobody claps for."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Put in your *quiet hours*."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "On This Day, The Last Apollo Crew Left The Moon #shorts",
+    "description": "December 14, 1972: Apollo 17 left the Moon. Around 400,000 people worked on Apollo.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "apollo 17",
+      "moon",
+      "on this day",
+      "hard work"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "On this day in 1972 the last Apollo crew left the Moon. It took ~400,000 people's quiet hours. 🌕\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  },
+  "post_on": "2026-12-14"
+}

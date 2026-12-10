@@ -1,0 +1,92 @@
+{
+  "id": "x-008",
+  "style": "explainer",
+  "series": "BECOMING UNSTOPPABLE",
+  "voice": "am_onyx",
+  "music_seed": 2,
+  "turn_scene": 3,
+  "lead": 0.1,
+  "scenes": [
+    {
+      "lines": [
+        "Missing one day",
+        "doesn't *ruin* you."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "lie"
+      }
+    },
+    {
+      "lines": [
+        "Missing *two* does."
+      ],
+      "visual": {
+        "type": "number",
+        "value": 2,
+        "suffix": "",
+        "label": "days in a row",
+        "plain": false
+      }
+    },
+    {
+      "lines": [
+        "One miss is an accident.",
+        "Two is the start of a new *habit*."
+      ],
+      "visual": {
+        "type": "grid",
+        "total": 10,
+        "red": 2,
+        "label": "*2* missed days"
+      }
+    },
+    {
+      "lines": [
+        "So here's the rule.",
+        "Never miss *twice*."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "stand"
+      }
+    },
+    {
+      "lines": [
+        "Bad day? Do the smallest version.",
+        "Five push-ups. One page."
+      ],
+      "visual": {
+        "type": "figure",
+        "pose": "walk"
+      }
+    },
+    {
+      "lines": [
+        "Just don't miss twice."
+      ],
+      "visual": {
+        "type": "arrows",
+        "dir": "up"
+      },
+      "text": [
+        "Never miss *twice*."
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "The Rule That Saves Every Habit #shorts",
+    "description": "Missing once is an accident. Missing twice starts a new habit. Never miss twice.\n\nComment \"I'm in\" if you're with me.\n\nNew Shorts every day.\nInstagram: @unstoppable.dayone\n\n#motivation #discipline #mindset #shorts",
+    "tags": [
+      "motivation",
+      "habits",
+      "never miss twice",
+      "discipline",
+      "consistency"
+    ],
+    "ai_realistic": false
+  },
+  "instagram": {
+    "caption": "Habit rule that works: never miss twice. One bad day is fine. Two is a pattern. ✅\n\nSend this to someone who needs it today. 📩\n\n#motivation #discipline #mindset #selfimprovement"
+  }
+}
