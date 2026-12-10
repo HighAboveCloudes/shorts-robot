@@ -1,0 +1,481 @@
+{
+ "id": "L-002",
+ "style": "long",
+ "series": "BECOMING UNSTOPPABLE",
+ "voice": "am_onyx",
+ "music_seed": 11,
+ "scenes": [
+  {
+   "lines": [
+    "In April 1970, three men were two hundred thousand miles from home",
+    "when their spaceship blew up."
+   ],
+   "image_prompt": "Apollo command and service module spacecraft in deep space, a side panel blown open, gas venting, the Moon in the distance, realistic"
+  },
+  {
+   "lines": [
+    "They were losing oxygen.",
+    "Losing power.",
+    "And heading *away* from Earth."
+   ],
+   "footage": "space earth"
+  },
+  {
+   "lines": [
+    "The plan to save them",
+    "was built from tape, plastic bags",
+    "and the cover of a flight manual."
+   ],
+   "card": {
+    "big": "TAPE. BAGS. CARDBOARD.",
+    "small": "to save three lives"
+   }
+  },
+  {
+   "lines": [
+    "This is the story of Apollo 13.",
+    "And what it teaches about the worst day of your life."
+   ],
+   "footage": "moon"
+  },
+  {
+   "lines": [
+    "Apollo 13 was supposed to be the third moon landing.",
+    "By 1970, most people had stopped paying attention."
+   ],
+   "footage": "rocket launch",
+   "chapter": "Routine"
+  },
+  {
+   "lines": [
+    "The crew was Jim Lovell, Fred Haise,",
+    "and Jack Swigert."
+   ],
+   "image_prompt": "three 1970 NASA astronauts in white spacesuits walking to a launch pad, realistic photo"
+  },
+  {
+   "lines": [
+    "Swigert wasn't even supposed to be there.",
+    "Three days before launch,",
+    "the original pilot, Ken Mattingly,",
+    "was exposed to measles.",
+    "He was pulled off the flight."
+   ],
+   "card": {
+    "big": "3 DAYS",
+    "small": "before launch, the crew changed"
+   }
+  },
+  {
+   "lines": [
+    "Mattingly never got sick.",
+    "Remember his name.",
+    "He comes back in this story."
+   ],
+   "footage": "man silhouette"
+  },
+  {
+   "lines": [
+    "On April eleventh, the rocket launched.",
+    "For two days, everything was normal.",
+    "So normal that the TV networks",
+    "didn't even air the crew's broadcast."
+   ],
+   "footage": "rocket launch"
+  },
+  {
+   "lines": [
+    "Fifty-five hours in,",
+    "Mission Control asked for a simple task.",
+    "Stir the oxygen tanks."
+   ],
+   "image_prompt": "1970 NASA mission control room with rows of consoles and men in white shirts, realistic",
+   "chapter": "The Bang"
+  },
+  {
+   "lines": [
+    "Swigert flipped the switch.",
+    "Then they heard a bang.",
+    "The whole ship shook."
+   ],
+   "card": {
+    "big": "BANG",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Warning lights everywhere.",
+    "Swigert called it in.",
+    "Then Lovell repeated the words",
+    "that became famous.",
+    "Houston, we've had a problem."
+   ],
+   "image_prompt": "cramped Apollo capsule interior with warning lights glowing, astronaut at controls, realistic"
+  },
+  {
+   "lines": [
+    "Lovell looked out the window",
+    "and saw gas venting into space.",
+    "That was their oxygen.",
+    "Leaking away."
+   ],
+   "image_prompt": "Apollo command and service module spacecraft in deep space, white gas cloud venting into black space, seen from a small window"
+  },
+  {
+   "lines": [
+    "One oxygen tank had exploded.",
+    "It damaged the other one.",
+    "Within hours, the command module,",
+    "their main ship,",
+    "would be dead."
+   ],
+   "footage": "space"
+  },
+  {
+   "lines": [
+    "The Moon landing was over.",
+    "Now there was only one mission.",
+    "Get them home *alive*."
+   ],
+   "card": {
+    "big": "NEW MISSION",
+    "small": "get them home alive",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "There was one place to hide.",
+    "The lunar module, Aquarius.",
+    "The little lander meant to touch the Moon."
+   ],
+   "image_prompt": "Apollo lunar module lander docked to the command module in space, realistic",
+   "chapter": "The Lifeboat"
+  },
+  {
+   "lines": [
+    "It was built for two men,",
+    "for two days.",
+    "Now it had to keep three men alive",
+    "for four."
+   ],
+   "card": {
+    "big": "2 MEN · 2 DAYS",
+    "small": "now: 3 men, 4 days"
+   }
+  },
+  {
+   "lines": [
+    "To save power,",
+    "they shut down almost everything.",
+    "Heat. Lights. Computers."
+   ],
+   "footage": "dark"
+  },
+  {
+   "lines": [
+    "The cabin dropped to just above freezing.",
+    "Water dripped down the cold walls.",
+    "They had almost nothing to drink.",
+    "Haise got a kidney infection",
+    "and a fever."
+   ],
+   "image_prompt": "three tired astronauts in a dark cold spacecraft cabin, frost on the windows, breath visible"
+  },
+  {
+   "lines": [
+    "And they still weren't pointed home.",
+    "To get back, they had to swing",
+    "around the far side of the Moon,",
+    "and fire the engine at exactly the right moment."
+   ],
+   "footage": "moon"
+  },
+  {
+   "lines": [
+    "Then a new problem.",
+    "Every breath they let out",
+    "was slowly poisoning them."
+   ],
+   "footage": "smoke",
+   "chapter": "The Air"
+  },
+  {
+   "lines": [
+    "Carbon dioxide was building up.",
+    "The lander's air filters were full.",
+    "The command module had spare filters.",
+    "But they were square.",
+    "And the lander needed *round* ones."
+   ],
+   "card": {
+    "big": "SQUARE vs ROUND",
+    "small": "the filters didn't fit",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "A square peg in a round hole.",
+    "Literally.",
+    "With lives on the line."
+   ],
+   "footage": "space earth"
+  },
+  {
+   "lines": [
+    "On the ground, engineers dumped on a table",
+    "everything the crew had on board.",
+    "Hoses. Bags. Duct tape.",
+    "The cover of a flight manual."
+   ],
+   "image_prompt": "1970 NASA engineers around a table covered with duct tape, plastic bags, hoses and cardboard, building a device"
+  },
+  {
+   "lines": [
+    "They had hours to invent a fix",
+    "using only those things.",
+    "And then read it to the crew,",
+    "step by step, over the radio."
+   ],
+   "footage": "radio"
+  },
+  {
+   "lines": [
+    "The astronauts built it.",
+    "An ugly box of tape and plastic.",
+    "They called it the mailbox."
+   ],
+   "image_prompt": "improvised square box made of duct tape, plastic bag and cardboard attached to a hose inside an Apollo spacecraft"
+  },
+  {
+   "lines": [
+    "They switched it on.",
+    "And the poison level started to drop."
+   ],
+   "card": {
+    "big": "IT WORKED",
+    "red": false
+   }
+  },
+  {
+   "lines": [
+    "They swung behind the Moon.",
+    "Then fired the engine to speed up for home."
+   ],
+   "footage": "moon",
+   "chapter": "The Burn"
+  },
+  {
+   "lines": [
+    "But they kept drifting off course.",
+    "They needed one more burn.",
+    "And the computer that should aim it",
+    "was switched off to save power."
+   ],
+   "footage": "space"
+  },
+  {
+   "lines": [
+    "So they did it by hand.",
+    "Lovell kept the edge of the Earth",
+    "lined up in the window.",
+    "Fourteen seconds of fire,",
+    "steered by eye."
+   ],
+   "card": {
+    "big": "14 SECONDS",
+    "small": "steered by hand, by eye"
+   }
+  },
+  {
+   "lines": [
+    "It worked.",
+    "They were coming home.",
+    "But the hardest part was still ahead."
+   ],
+   "footage": "space earth"
+  },
+  {
+   "lines": [
+    "To land, they had to wake up",
+    "the frozen command module.",
+    "No one had ever restarted one in space."
+   ],
+   "image_prompt": "Apollo command and service module spacecraft in deep space drifting in darkness, cold and lifeless, Earth far away",
+   "chapter": "The Restart"
+  },
+  {
+   "lines": [
+    "The batteries were nearly empty.",
+    "If they turned on the wrong thing,",
+    "in the wrong order,",
+    "there wouldn't be enough power to land."
+   ],
+   "footage": "battery"
+  },
+  {
+   "lines": [
+    "On the ground, one man worked for days",
+    "to find a sequence that would fit.",
+    "Ken Mattingly."
+   ],
+   "image_prompt": "man in 1970 shirt working alone inside a spacecraft simulator at night, realistic"
+  },
+  {
+   "lines": [
+    "The astronaut who got bumped from the flight.",
+    "He didn't sulk.",
+    "He sat in the simulator",
+    "and found the answer."
+   ],
+   "card": {
+    "big": "HE DIDN'T SULK",
+    "small": "he found the answer",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Think about that.",
+    "Bad luck took his dream away.",
+    "And he used it to save the friends",
+    "who got to go."
+   ],
+   "footage": "sunrise"
+  },
+  {
+   "lines": [
+    "On April seventeenth,",
+    "they let go of Aquarius,",
+    "the lifeboat that kept them alive."
+   ],
+   "image_prompt": "Apollo lunar module drifting away into space, seen from a capsule window",
+   "chapter": "Splashdown"
+  },
+  {
+   "lines": [
+    "Then they hit the atmosphere.",
+    "Radio silence was normal for a few minutes.",
+    "Four minutes passed.",
+    "Nothing."
+   ],
+   "footage": "fire"
+  },
+  {
+   "lines": [
+    "Mission Control sat in silence.",
+    "Nobody knew if the heat shield",
+    "had been damaged by the explosion."
+   ],
+   "image_prompt": "silent 1970 mission control room, men staring at screens, tense"
+  },
+  {
+   "lines": [
+    "Then, after the longest wait of the mission,",
+    "a voice.",
+    "Okay, Joe."
+   ],
+   "card": {
+    "big": "OKAY, JOE.",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Three parachutes over the Pacific.",
+    "The whole room exploded.",
+    "They were home."
+   ],
+   "image_prompt": "Apollo capsule descending under three orange and white parachutes over the Pacific ocean, realistic"
+  },
+  {
+   "lines": [
+    "Here's the part people get wrong.",
+    "The famous line, failure is not an option,",
+    "was never said during the mission.",
+    "It was written for the movie, years later."
+   ],
+   "footage": "cinema",
+   "chapter": "The Lesson"
+  },
+  {
+   "lines": [
+    "What really happened was quieter.",
+    "Nobody gave a speech.",
+    "They just kept asking,",
+    "what do we have,",
+    "and what can we do with it?"
+   ],
+   "footage": "desk"
+  },
+  {
+   "lines": [
+    "Tape. Plastic bags.",
+    "A man who got left behind.",
+    "Fourteen seconds by hand."
+   ],
+   "card": {
+    "big": "WHAT DO WE HAVE?",
+    "small": "and what can we do with it?"
+   }
+  },
+  {
+   "lines": [
+    "Your problem today",
+    "probably feels bigger than a box of tape.",
+    "But you have more than they did.",
+    "You have time. You have help.",
+    "You have the next small step."
+   ],
+   "footage": "city sunrise"
+  },
+  {
+   "lines": [
+    "Apollo 13 never landed on the Moon.",
+    "NASA calls it a successful failure.",
+    "Because the mission changed,",
+    "and they won the new one."
+   ],
+   "footage": "moon"
+  },
+  {
+   "lines": [
+    "So when your plan explodes,",
+    "don't waste the oxygen on panic.",
+    "Ask what you have.",
+    "And build the mailbox."
+   ],
+   "card": {
+    "big": "BUILD THE MAILBOX",
+    "small": "Becoming Unstoppable",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "If this hit you, subscribe.",
+    "Every day, another true story",
+    "of people who refused to quit."
+   ],
+   "footage": "sunset"
+  }
+ ],
+ "youtube": {
+  "title": "Their Spaceship Exploded 200,000 Miles From Earth. Here's How They Got Home.",
+  "ai_realistic": true,
+  "description": "April 1970. An oxygen tank exploded on Apollo 13, and three astronauts had to survive with a lifeboat built for two, a filter made from duct tape, and a 14-second burn steered by hand. The true story, and what it teaches about the day your plan blows up.\n\n{chapters}\n\nSome scenes are AI-generated illustrations.\n\n#motivation #truestory #apollo13 #nasa #mindset",
+  "tags": [
+   "apollo 13",
+   "nasa",
+   "true story",
+   "motivation",
+   "space history",
+   "survival story",
+   "mindset",
+   "discipline",
+   "history documentary"
+  ]
+ }
+}
