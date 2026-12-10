@@ -18,6 +18,10 @@ on:
         description: "Real runs only: post to just these platforms, e.g. youtube (empty = all)"
         required: false
         default: ""
+      auto:
+        description: "Act like the timer: post only what config.json slots say is due (used by outside wake-ups)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -31,12 +35,12 @@ jobs:
         with: {ref: main}
       - id: check
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python3 src/slots.py >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python3 src/slots.py >> "$GITHUB_OUTPUT"; fi
   post:
     needs: gate
     if: needs.gate.outputs.due == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 150
     concurrency: {group: post, cancel-in-progress: false}
     steps:
       - uses: actions/checkout@v4
@@ -72,6 +76,7 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
           SCRIPT: ${{ inputs.script }}
           ONLY: ${{ inputs.only }}
+          AUTO: ${{ inputs.auto && 'true' || 'false' }}
         run: python src/post.py
       - name: Preview frames (test runs only)
         if: inputs.dry_run

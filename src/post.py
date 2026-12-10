@@ -17,7 +17,7 @@ def main():
     if cfg.get("pause") and not dry:
         print("Paused in config.json, nothing posted."); return 0
     posted = json.loads(LOG.read_text()) if LOG.exists() else {}
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not dry:
+    if (os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("AUTO") == "true") and not dry:
         import slots
         platforms = slots.due_platforms(cfg, posted)  # re-checked here: another run may have just posted
     else:  # manual runs post everywhere, or only where the "only" input says
