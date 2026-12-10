@@ -20,8 +20,9 @@ def main():
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not dry:
         import slots
         platforms = slots.due_platforms(cfg, posted)  # re-checked here: another run may have just posted
-    else:
-        platforms = list(cfg["post_to"])  # manual runs post everywhere
+    else:  # manual runs post everywhere, or only where the "only" input says
+        only = [x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
+        platforms = [p for p in cfg["post_to"] if not only or p in only]
     print(f"Posting to: {platforms or 'nothing due'}")
 
     queue = sorted((ROOT / "scripts" / "queue").glob("*.json"))

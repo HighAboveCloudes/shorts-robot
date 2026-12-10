@@ -14,6 +14,10 @@ on:
         description: "Test runs only: which script to build, e.g. day-012 (empty = next in line)"
         required: false
         default: ""
+      only:
+        description: "Real runs only: post to just these platforms, e.g. youtube (empty = all)"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -67,6 +71,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
           SCRIPT: ${{ inputs.script }}
+          ONLY: ${{ inputs.only }}
         run: python src/post.py
       - name: Preview frames (test runs only)
         if: inputs.dry_run
