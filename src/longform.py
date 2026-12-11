@@ -37,14 +37,16 @@ def _ai_clips(vid, job):
     got = {}
     for a in assets:
         name = a["name"]
-        if name.startswith("clip-") and name.endswith(".mp4"):
+        kind = "clip" if name.startswith("clip-") and name.endswith(".mp4") else \
+               "img" if name.startswith("img-") and name.endswith((".jpg", ".png")) else None
+        if kind:
             try:
-                idx = int(name[5:-4]); dest = job / name
+                idx = int(name.split("-", 1)[1].rsplit(".", 1)[0]); dest = job / name
                 urllib.request.urlretrieve(a["browser_download_url"], dest)
-                got[idx] = name
+                got.setdefault(kind, {})[idx] = name
             except Exception as e:
                 print("clip download error:", name, e)
-    print(f"[{vid}] AI clips: {len(got)}")
+    print(f"[{vid}] laptop clips: {len(got.get('clip', {}))}, images: {len(got.get('img', {}))}")
     return got
 
 
@@ -80,11 +82,17 @@ def build_long(script_path):
         st = 0.0 if i == 0 else scene_times[i][0]
         en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
         bg = {"kind": "none"}
-        if not s.get("card") and i in clips and (s.get("clip_prompt") or s.get("use_clip")):
-            L = _clip_len(job / clips[i])
-            bg = {"kind": "video", "src": clips[i], "rate": round(max(0.5, min(1.0, L / max(0.1, en - st))), 3) if L else 1}
+        cl, im = clips.get("clip", {}), clips.get("img", {})
+        if not s.get("card") and i in cl and (s.get("clip_prompt") or s.get("use_clip") or s.get("animate")):
+            L = _clip_len(job / cl[i])
+            bg = {"kind": "video", "src": cl[i], "rate": round(max(0.5, min(1.0, L / max(0.1, en - st))), 3) if L else 1}
+        elif not s.get("card") and i in im:
+            bg = {"kind": "image", "src": im[i]}
         elif not s.get("card"):
-            got, _ = visuals.scene_background(s, i, job, used, wide=True)
+            sp = dict(s)
+            if sc.get("look") and sp.get("image_prompt"):
+                sp["image_prompt"] = f"{sc['look']}, {sp['image_prompt']}"
+            got, _ = visuals.scene_background(sp, i, job, used, wide=True)
             if got:
                 bg = {"kind": got["kind"], "src": Path(got["src"]).name}
                 if got["kind"] == "video":  # slow a short clip down so it fills the scene instead of freezing
