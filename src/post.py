@@ -45,7 +45,7 @@ def main():
         pick = os.environ.get("SCRIPT", "").strip()
         if pick:
             name = pick.removesuffix('.json')
-            plan = {ROOT / "scripts" / ("long" if name.startswith("L-") else "queue") / f"{name}.json": []}
+            plan = {ROOT / "scripts" / ("long" if name.startswith(("L-", "S-")) else "queue") / f"{name}.json": []}
         else:
             plan = dict(list(plan.items())[:1]) or ({queue[-1]: []} if queue else {})
     if not plan:
