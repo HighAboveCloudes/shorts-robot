@@ -1,0 +1,520 @@
+{
+ "id": "S-002",
+ "style": "long",
+ "series": "BECOMING UNSTOPPABLE",
+ "voice": "am_onyx",
+ "music_seed": 41,
+ "post_on": "2026-12-15",
+ "voices": {
+  "F": "bm_george",
+  "B": "am_puck",
+  "L": "af_bella",
+  "R": "am_eric",
+  "O": "am_adam"
+ },
+ "thumb": {
+  "shot": 0,
+  "text": "TOO OLD FOR THIS GYM?",
+  "accent": "OLD"
+ },
+ "look": "photorealistic cinematic film still, 35mm, shallow depth of field, natural skin texture, dramatic lighting, no text, no watermark",
+ "scenes": [
+  {
+   "lines": [
+    "The gym threw him out for being too old and too slow."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt holding open a glass gym door, pointing outside, Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit walking out with a small gym bag, people watching",
+   "animate": true
+  },
+  {
+   "lines": [
+    "Three months later, the whole city was asking who he was."
+   ],
+   "image_prompt": "a crowded city running track stadium at sunset, spectators standing and cheering"
+  },
+  {
+   "lines": [
+    "Because the girl he trained in secret, in a public park, at five in the morning,"
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt sprinting alone on a park path at dawn, mist, Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit watching with a stopwatch",
+   "animate": true
+  },
+  {
+   "lines": [
+    "was about to beat the gym's star runner. In front of everyone."
+   ],
+   "image_prompt": "two young runners neck and neck on a red track, crowd blurred behind, dramatic"
+  },
+  {
+   "lines": [
+    "And the old man in the faded tracksuit had a secret nobody at that gym ever bothered to ask about."
+   ],
+   "image_prompt": "close up of Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit's weathered hands holding an old silver stopwatch"
+  },
+  {
+   "lines": [
+    "Frank came to Summit Fitness every morning at six. Same faded tracksuit. Same slow walk on the treadmill."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit walking slowly on a treadmill in a bright luxury fitness gym with glass walls, mirrors and neon accents, early morning",
+   "chapter": "The Old Man"
+  },
+  {
+   "lines": [
+    "He never bothered anyone. He just watched the runners."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit on a treadmill, watching young athletes running on the indoor track with sharp eyes"
+  },
+  {
+   "lines": [
+    "Sometimes he'd mumble to himself. Shoulders too high. Landing on the heel."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit's face in profile, quietly observing, slight frown, gym lights"
+  },
+  {
+   "lines": [
+    "The trainers thought he was strange."
+   ],
+   "image_prompt": "two trainers whispering and smirking while looking toward the treadmills"
+  },
+  {
+   "lines": [
+    "Brad thought he was a joke."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo leaning on a weight rack, smirking, arms crossed"
+  },
+  {
+   "lines": [
+    "B: Hey grandpa, the treadmill has a speed button. You know that, right?"
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo laughing at Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit on the treadmill, other members chuckling"
+  },
+  {
+   "lines": [
+    "Frank just smiled. And kept walking."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit smiling calmly, still walking slowly"
+  },
+  {
+   "lines": [
+    "Only one person ever said good morning to him."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt behind a gym reception desk, smiling shyly, early morning"
+  },
+  {
+   "lines": [
+    "Lena. Seventeen. She worked the front desk before school, to help her mom pay rent."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt wiping the reception desk, school backpack under the counter, tired eyes"
+  },
+  {
+   "lines": [
+    "And every day after her shift, she ran. Alone. Ten laps of the parking lot."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt running alone around an empty parking lot at dusk, streetlights coming on",
+   "animate": true
+  },
+  {
+   "lines": [
+    "She wanted to run in college. But nobody had ever coached her."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt looking at a college track team poster on her phone, sitting on a curb"
+  },
+  {
+   "lines": [
+    "One morning, Brad was filming a promo video for the gym."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo posing in front of a camera on a tripod in a bright luxury fitness gym with glass walls, mirrors and neon accents",
+   "chapter": "Too Slow"
+  },
+  {
+   "lines": [
+    "And there, in the background, was Frank. Walking slowly. Ruining the shot."
+   ],
+   "image_prompt": "a camera monitor showing a fit trainer in front and an old man on a treadmill in the background"
+  },
+  {
+   "lines": [
+    "B: Rick, can we do something about him? He's bad for the brand."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo talking to Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt in the gym office, gesturing toward the window"
+  },
+  {
+   "lines": [
+    "Rick walked over to the treadmill."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt walking toward Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit on the treadmill, serious face"
+  },
+  {
+   "lines": [
+    "R: Frank, we're cancelling your membership. This gym is for people who train. We'll refund the month."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt talking to Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit beside the treadmill, members watching"
+  },
+  {
+   "lines": [
+    "Frank stepped off the treadmill. Slowly. And said only one thing."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit stepping off the treadmill, calm and dignified"
+  },
+  {
+   "lines": [
+    "F: You're going to lose a good runner if nobody fixes that girl's arms."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit nodding toward the front desk where Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt stands, Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt confused"
+  },
+  {
+   "lines": [
+    "Then he walked out. People laughed."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit walking out of the glass doors with his bag, members laughing behind him",
+   "animate": true
+  },
+  {
+   "lines": [
+    "Lena didn't."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt watching Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit leave through the glass, concerned"
+  },
+  {
+   "lines": [
+    "That evening, she found him on a bench by the park track."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit sitting on a park bench next to an old dirt running track at sunset",
+   "chapter": "Five AM"
+  },
+  {
+   "lines": [
+    "L: What did you mean about my arms?"
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt standing in front of Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit's bench, curious, a little nervous"
+  },
+  {
+   "lines": [
+    "He took out an old silver stopwatch."
+   ],
+   "image_prompt": "close up of an old silver stopwatch in an old man's palm, golden light"
+  },
+  {
+   "lines": [
+    "F: Run one lap. Don't try to be fast. Just run."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit holding up the stopwatch, Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt getting ready to run"
+  },
+  {
+   "lines": [
+    "She ran. He watched every step."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt running a lap of the park track, Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit watching intently"
+  },
+  {
+   "lines": [
+    "F: You're fighting your own body. Your arms cross your chest. Your shoulders steal your breath."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit demonstrating arm motion to Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt, both standing on the track"
+  },
+  {
+   "lines": [
+    "F: Fix that, and you'll find three seconds a lap you didn't know you had."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit pointing at the stopwatch, Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt listening, determined"
+  },
+  {
+   "lines": [
+    "L: Will you coach me?"
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt asking Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit on the track, hopeful face, sunset"
+  },
+  {
+   "lines": [
+    "F: Five AM. Every day. Don't be late."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit smiling for the first time, walking away into the sunset"
+  },
+  {
+   "lines": [
+    "And she wasn't. Not once."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt arriving at a dark park track at 5 AM, breath visible, streetlights still on",
+   "animate": true
+  },
+  {
+   "lines": [
+    "Hill sprints in the rain."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt sprinting up a steep grassy hill in the rain at dawn"
+  },
+  {
+   "lines": [
+    "Arm drills in front of a shop window."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt practicing running arm swings in front of a dark shop window reflection, early morning"
+  },
+  {
+   "lines": [
+    "Breathing. Pacing. Patience."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit timing Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt on the park track, clipboard in hand, dawn"
+  },
+  {
+   "lines": [
+    "Week by week, the stopwatch started telling a new story."
+   ],
+   "image_prompt": "close up of the old stopwatch showing a faster time, a notebook of times beside it"
+  },
+  {
+   "lines": [
+    "Then the city announced the Spring Classic. The biggest youth race of the year. College scouts in the stands."
+   ],
+   "image_prompt": "a poster for a city youth track championship taped to a lamppost",
+   "chapter": "The Race"
+  },
+  {
+   "lines": [
+    "Summit Fitness entered their star athlete. Brad's client, Chloe. Sponsored shoes. A sports drink deal."
+   ],
+   "image_prompt": "a confident teenage runner in expensive sponsored gear posing for photos with Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo"
+  },
+  {
+   "lines": [
+    "Brad posted about it. Summit is about to win the city."
+   ],
+   "image_prompt": "a social media post on a phone showing a trainer and an athlete with a gym logo"
+  },
+  {
+   "lines": [
+    "Lena signed up too. In old shoes. As an unattached runner."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt filling out a race entry form at a folding table, worn running shoes"
+  },
+  {
+   "lines": [
+    "When Brad saw her name, he laughed."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo reading the start list on his phone and laughing"
+  },
+  {
+   "lines": [
+    "B: The receptionist? Coached by the treadmill guy? This should be fun."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo talking to Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt in the gym, both laughing"
+  },
+  {
+   "lines": [
+    "Race day. Fifteen hundred meters. Three and three quarter laps."
+   ],
+   "image_prompt": "the starting line of a girls' 1500m race in a stadium, runners crouching",
+   "animate": true
+  },
+  {
+   "lines": [
+    "Frank stood at the fence, stopwatch in hand."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit at the stadium fence holding his stopwatch, calm"
+  },
+  {
+   "lines": [
+    "The gun went off."
+   ],
+   "image_prompt": "a starter pistol fired into the air, smoke, stadium"
+  },
+  {
+   "lines": [
+    "Chloe went straight to the front. Fast. Too fast."
+   ],
+   "image_prompt": "a runner in sponsored gear sprinting to the front of a pack on a track"
+  },
+  {
+   "lines": [
+    "Lena stayed back, exactly where Frank told her to."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt running in the middle of the pack, relaxed, focused"
+  },
+  {
+   "lines": [
+    "Two laps in, Chloe was still leading. Brad was already celebrating."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo cheering and pumping his fist in the stands"
+  },
+  {
+   "lines": [
+    "Then the bell rang for the last lap."
+   ],
+   "image_prompt": "a race official ringing a brass bell trackside, runners passing",
+   "animate": true
+  },
+  {
+   "lines": [
+    "And Lena did exactly what they had practised four hundred times in the dark."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt accelerating around the bend, arms driving perfectly, eyes fixed ahead",
+   "animate": true
+  },
+  {
+   "lines": [
+    "She passed one runner. Then another. Then she was on Chloe's shoulder."
+   ],
+   "image_prompt": "two runners side by side on the final straight, faces straining"
+  },
+  {
+   "lines": [
+    "The whole stadium stood up."
+   ],
+   "image_prompt": "a stadium crowd rising to their feet, cheering wildly"
+  },
+  {
+   "lines": [
+    "Fifty meters. Twenty. Ten."
+   ],
+   "image_prompt": "runners sprinting toward a finish line tape, motion blur"
+  },
+  {
+   "lines": [
+    "Lena crossed the line first."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt breaking the finish tape with arms raised, crying with joy",
+   "animate": true
+  },
+  {
+   "lines": [
+    "A new city youth record."
+   ],
+   "image_prompt": "a stadium scoreboard showing a new record time"
+  },
+  {
+   "lines": [
+    "Brad's face went white."
+   ],
+   "image_prompt": "Brad, a muscular tanned personal trainer in his 30s with a buzz cut and a tight black gym polo in the stands, stunned, phone lowered",
+   "chapter": "The Secret"
+  },
+  {
+   "lines": [
+    "But the real shock came a minute later."
+   ],
+   "image_prompt": "a grey-haired race official walking quickly across the infield toward the fence"
+  },
+  {
+   "lines": [
+    "The head race official, a man in his sixties, walked straight past the winner. To the old man at the fence."
+   ],
+   "image_prompt": "an older race official in a blazer shaking hands with Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit at the fence, emotional"
+  },
+  {
+   "lines": [
+    "O: Coach Frank Miller? From the national team? I ran for you in 1984."
+   ],
+   "image_prompt": "the race official holding Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit's hand with both hands, amazed, people turning to look"
+  },
+  {
+   "lines": [
+    "Phones came out. People started searching his name."
+   ],
+   "image_prompt": "spectators looking at their phones, one screen showing an old newspaper photo of a coach with athletes"
+  },
+  {
+   "lines": [
+    "Frank Miller. Forty years of coaching. Three Olympians. Retired after his wife passed away."
+   ],
+   "image_prompt": "an old framed photo of a younger coach with a team of runners and a woman beside him"
+  },
+  {
+   "lines": [
+    "He'd been going to that gym every morning because it was the only place left where he could still watch people run."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit sitting alone in a small apartment, looking at old team photos, morning light"
+  },
+  {
+   "lines": [
+    "Rick was in the stands. He'd heard every word."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt in the stands, embarrassed, looking down"
+  },
+  {
+   "lines": [
+    "The next morning, Rick was waiting on the park bench at five AM."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt sitting awkwardly on the park bench at dawn holding two coffees",
+   "chapter": "The Offer"
+  },
+  {
+   "lines": [
+    "R: Frank, I was wrong. Come back. Free membership for life. We'll make you head coach."
+   ],
+   "image_prompt": "Rick, the gym owner, a heavy-set bald man in his 50s in a blazer over a polo shirt offering a coffee to Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit, apologetic, dawn light"
+  },
+  {
+   "lines": [
+    "Frank took the coffee. He thought about it for a long time."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit holding a coffee, looking out at the park track, thinking"
+  },
+  {
+   "lines": [
+    "F: No thank you. I've got a better gym now."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit gesturing toward the old park track where several kids are stretching"
+  },
+  {
+   "lines": [
+    "Because behind him, there wasn't just one runner anymore."
+   ],
+   "image_prompt": "a group of kids and teenagers stretching on the old park track at dawn, Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt leading them"
+  },
+  {
+   "lines": [
+    "Word had spread. Every morning, more kids showed up. No fees. No sponsors. Just a stopwatch."
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit timing a group of young runners on the park track, sunrise, joyful",
+   "animate": true
+  },
+  {
+   "lines": [
+    "And Lena? Three college scholarship offers. She picked the one with the best coach."
+   ],
+   "image_prompt": "Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt holding a college scholarship letter and hugging her mother in a small kitchen"
+  },
+  {
+   "lines": [
+    "Brad's promo video got deleted. The new one went viral instead."
+   ],
+   "image_prompt": "a phone screen showing a viral video of an old coach and kids running at dawn"
+  },
+  {
+   "lines": [
+    "Here's the lesson.",
+    "The people the world calls too old, too slow, too small,",
+    "are often the ones who know the most.",
+    "And the people who stop to say good morning",
+    "are the ones who get to learn it."
+   ],
+   "card": {
+    "big": "SAY GOOD MORNING",
+    "small": "to the old man on the treadmill",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "If this story hit you, subscribe.",
+    "And tell me in the comments:",
+    "who believed in you before anyone else did?"
+   ],
+   "image_prompt": "Frank, a thin white man in his mid 70s with white hair, a grey moustache and an old faded blue tracksuit and Lena, a shy 17-year-old Latina girl with a dark ponytail, wearing a gym staff t-shirt walking side by side on the park track at sunrise, seen from behind"
+  }
+ ],
+ "youtube": {
+  "title": "The Gym Kicked Out the Old Man for Being Too Slow. They Had No Idea Who He Was.",
+  "ai_realistic": true,
+  "description": "A luxury gym cancelled an old man's membership because he was bad for their image. Only the shy girl at the front desk was kind to him. So he trained her in secret, at 5 AM in a public park. Then came race day.\n\nA fictional story with a real lesson.\n\n{chapters}\n\nThis is a fictional story. Images are AI-generated.\n\n#story #motivation #karma #underdog #running",
+  "tags": [
+   "motivational story",
+   "karma story",
+   "underdog",
+   "old man story",
+   "drama story",
+   "running",
+   "never give up",
+   "inspirational story"
+  ]
+ }
+}
