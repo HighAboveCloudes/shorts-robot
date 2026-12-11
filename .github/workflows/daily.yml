@@ -83,7 +83,7 @@ jobs:
         run: |
           f=$(ls out/*.mp4 | head -1)
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
-          ffmpeg -loglevel error -y -i "$f" -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 /tmp/preview.png
+          ffmpeg -loglevel error -y -i "$f" -vf "fps=48/$d,scale=320:-1,tile=6x8" -frames:v 1 /tmp/preview.png
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
           git checkout --orphan previews && git rm -rfq . && cp /tmp/preview.png preview.png
           git add preview.png && git commit -qm "Preview $(date -u +%F)" && git push -f origin previews

@@ -10,7 +10,7 @@
     "In April 1970, three men were two hundred thousand miles from home",
     "when their spaceship blew up."
    ],
-   "image_prompt": "Apollo command and service module spacecraft in deep space, a side panel blown open, gas venting, the Moon in the distance, realistic"
+   "image_prompt": "a small silver cylindrical 1970s space capsule with a cone nose drifting in black space, white gas bursting from one side, the Moon far behind"
   },
   {
    "lines": [
@@ -18,7 +18,7 @@
     "Losing power.",
     "And heading *away* from Earth."
    ],
-   "footage": "space earth"
+   "image_prompt": "planet Earth small and blue in the black void of space, photograph"
   },
   {
    "lines": [
@@ -36,22 +36,22 @@
     "This is the story of Apollo 13.",
     "And what it teaches about the worst day of your life."
    ],
-   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
+   "image_prompt": "the grey cratered Moon filling the frame against a black starry sky, photograph"
   },
   {
    "lines": [
     "Apollo 13 was supposed to be the third moon landing.",
     "By 1970, most people had stopped paying attention."
    ],
-   "footage": "rocket launch",
-   "chapter": "Routine"
+   "chapter": "Routine",
+   "image_prompt": "a tall white 1960s moon rocket standing on its launch pad at dawn, photograph"
   },
   {
    "lines": [
     "The crew was Jim Lovell, Fred Haise,",
     "and Jack Swigert."
    ],
-   "image_prompt": "three 1970 NASA astronauts in white spacesuits walking to a launch pad, realistic photo"
+   "image_prompt": "three astronauts in white spacesuits seen from behind walking toward a distant rocket, 1970 film photograph"
   },
   {
    "lines": [
@@ -72,7 +72,7 @@
     "Remember his name.",
     "He comes back in this story."
    ],
-   "footage": "man silhouette"
+   "image_prompt": "silhouette of one man seen from behind watching a distant rocket launch at dawn"
   },
   {
    "lines": [
@@ -81,7 +81,7 @@
     "So normal that the TV networks",
     "didn't even air the crew's broadcast."
    ],
-   "footage": "rocket launch"
+   "image_prompt": "a tall white moon rocket lifting off with huge orange flames and smoke, 1970 film photograph"
   },
   {
    "lines": [
@@ -89,7 +89,7 @@
     "Mission Control asked for a simple task.",
     "Stir the oxygen tanks."
    ],
-   "image_prompt": "1970 NASA mission control room with rows of consoles and men in white shirts, realistic",
+   "image_prompt": "wide shot from behind of men in white shirts with headsets at 1960s consoles with small round green CRT screens, vintage 1970 film photograph",
    "chapter": "The Bang"
   },
   {
@@ -111,7 +111,7 @@
     "that became famous.",
     "Houston, we've had a problem."
    ],
-   "image_prompt": "cramped Apollo capsule interior with warning lights glowing, astronaut at controls, realistic"
+   "image_prompt": "close up of a vintage spacecraft control panel with glowing red and amber warning lamps and toggle switches"
   },
   {
    "lines": [
@@ -120,7 +120,7 @@
     "That was their oxygen.",
     "Leaking away."
    ],
-   "image_prompt": "Apollo command and service module spacecraft in deep space, white gas cloud venting into black space, seen from a small window"
+   "image_prompt": "a round spacecraft window with a cloud of white gas venting into black space outside"
   },
   {
    "lines": [
@@ -130,7 +130,7 @@
     "their main ship,",
     "would be dead."
    ],
-   "footage": "space"
+   "image_prompt": "a small silver cylindrical 1970s space capsule with a cone nose drifting in black space, torn dark panel, debris floating"
   },
   {
    "lines": [
@@ -150,7 +150,7 @@
     "The lunar module, Aquarius.",
     "The little lander meant to touch the Moon."
    ],
-   "image_prompt": "Apollo lunar module lander docked to the command module in space, realistic",
+   "image_prompt": "a gold foil covered lunar lander with four thin legs floating in black space",
    "chapter": "The Lifeboat"
   },
   {
@@ -181,7 +181,7 @@
     "Haise got a kidney infection",
     "and a fever."
    ],
-   "image_prompt": "three tired astronauts in a dark cold spacecraft cabin, frost on the windows, breath visible"
+   "image_prompt": "frost covered small round spacecraft window in a dark cold cabin, blue light"
   },
   {
    "lines": [
@@ -190,7 +190,7 @@
     "around the far side of the Moon,",
     "and fire the engine at exactly the right moment."
    ],
-   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
+   "image_prompt": "the grey cratered Moon filling the frame against a black starry sky, photograph"
   },
   {
    "lines": [
@@ -198,8 +198,8 @@
     "Every breath they let out",
     "was slowly poisoning them."
    ],
-   "footage": "smoke",
-   "chapter": "The Air"
+   "chapter": "The Air",
+   "image_prompt": "visible warm breath vapour in a dark cold cramped metal cabin"
   },
   {
    "lines": [
@@ -221,7 +221,7 @@
     "Literally.",
     "With lives on the line."
    ],
-   "footage": "space earth"
+   "image_prompt": "a square metal canister next to a round hole in a metal panel, macro photograph"
   },
   {
    "lines": [
@@ -230,8 +230,7 @@
     "Hoses. Bags. Duct tape.",
     "The cover of a flight manual."
    ],
-   "image_prompt": "1970 NASA engineers around a table covered with duct tape, plastic bags, hoses and cardboard, building a device",
-   "use_clip": true
+   "image_prompt": "top view of a wooden table with grey hoses, plastic bags, rolls of silver duct tape and cardboard, 1970 film photograph"
   },
   {
    "lines": [
@@ -240,7 +239,7 @@
     "And then read it to the crew,",
     "step by step, over the radio."
    ],
-   "footage": "radio"
+   "image_prompt": "a vintage 1960s desk radio microphone and headset beside handwritten notes, warm lamp light"
   },
   {
    "lines": [
@@ -248,7 +247,7 @@
     "An ugly box of tape and plastic.",
     "They called it the mailbox."
    ],
-   "image_prompt": "improvised square box made of duct tape, plastic bag and cardboard attached to a hose inside an Apollo spacecraft"
+   "image_prompt": "hands wrapping silver duct tape around a square box, plastic bag and grey hose, close up"
   },
   {
    "lines": [
@@ -266,7 +265,7 @@
     "Then fired the engine to speed up for home."
    ],
    "chapter": "The Burn",
-   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
+   "image_prompt": "the grey cratered Moon filling the frame against a black starry sky, photograph"
   },
   {
    "lines": [
@@ -275,7 +274,7 @@
     "And the computer that should aim it",
     "was switched off to save power."
    ],
-   "footage": "space"
+   "image_prompt": "planet Earth small and blue in the black void of space, photograph"
   },
   {
    "lines": [
@@ -296,7 +295,7 @@
     "They were coming home.",
     "But the hardest part was still ahead."
    ],
-   "footage": "space earth"
+   "image_prompt": "planet Earth small and blue in the black void of space, photograph"
   },
   {
    "lines": [
@@ -304,7 +303,7 @@
     "the frozen command module.",
     "No one had ever restarted one in space."
    ],
-   "image_prompt": "Apollo command and service module spacecraft in deep space drifting in darkness, cold and lifeless, Earth far away",
+   "image_prompt": "a small silver cylindrical 1970s space capsule with a cone nose drifting in black space, completely dark and covered in frost",
    "chapter": "The Restart"
   },
   {
@@ -314,7 +313,7 @@
     "in the wrong order,",
     "there wouldn't be enough power to land."
    ],
-   "footage": "battery"
+   "image_prompt": "close up of a vintage analog voltmeter with the needle near zero, dim red light"
   },
   {
    "lines": [
@@ -322,8 +321,7 @@
     "to find a sequence that would fit.",
     "Ken Mattingly."
    ],
-   "image_prompt": "man in 1970 shirt working alone inside a spacecraft simulator at night, realistic",
-   "use_clip": true
+   "image_prompt": "hands flipping toggle switches on a dim vintage cockpit panel late at night, coffee cup nearby"
   },
   {
    "lines": [
@@ -345,7 +343,7 @@
     "And he used it to save the friends",
     "who got to go."
    ],
-   "footage": "sunrise"
+   "image_prompt": "golden sunrise over calm clouds, photograph"
   },
   {
    "lines": [
@@ -353,7 +351,7 @@
     "they let go of Aquarius,",
     "the lifeboat that kept them alive."
    ],
-   "image_prompt": "Apollo lunar module drifting away into space, seen from a capsule window",
+   "image_prompt": "a gold foil covered lunar lander drifting away into black space, growing small",
    "chapter": "Splashdown"
   },
   {
@@ -363,7 +361,7 @@
     "Four minutes passed.",
     "Nothing."
    ],
-   "footage": "fire"
+   "image_prompt": "a cone shaped space capsule falling through the atmosphere wrapped in bright orange fire"
   },
   {
    "lines": [
@@ -371,8 +369,7 @@
     "Nobody knew if the heat shield",
     "had been damaged by the explosion."
    ],
-   "image_prompt": "silent 1970 mission control room, men staring at screens, tense",
-   "use_clip": true
+   "image_prompt": "old headset resting on a 1970s console in a dim quiet room, glowing round green screen"
   },
   {
    "lines": [
@@ -391,7 +388,7 @@
     "The whole room exploded.",
     "They were home."
    ],
-   "image_prompt": "Apollo capsule descending under three orange and white parachutes over the Pacific ocean, realistic"
+   "image_prompt": "a small cone shaped space capsule hanging under three large round orange and white striped parachutes high above the open blue ocean"
   },
   {
    "lines": [
@@ -400,8 +397,8 @@
     "was never said during the mission.",
     "It was written for the movie, years later."
    ],
-   "footage": "cinema",
-   "chapter": "The Lesson"
+   "chapter": "The Lesson",
+   "image_prompt": "an empty vintage cinema with a bright projector beam"
   },
   {
    "lines": [
@@ -411,7 +408,7 @@
     "what do we have,",
     "and what can we do with it?"
    ],
-   "footage": "desk"
+   "image_prompt": "a pencil, notebook and roll of tape on a desk under a single lamp"
   },
   {
    "lines": [
@@ -432,7 +429,7 @@
     "You have time. You have help.",
     "You have the next small step."
    ],
-   "footage": "city sunrise"
+   "image_prompt": "city skyline at sunrise, golden light, photograph"
   },
   {
    "lines": [
@@ -441,7 +438,7 @@
     "Because the mission changed,",
     "and they won the new one."
    ],
-   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
+   "image_prompt": "the grey cratered Moon filling the frame against a black starry sky, photograph"
   },
   {
    "lines": [
@@ -462,7 +459,7 @@
     "Every day, another true story",
     "of people who refused to quit."
    ],
-   "footage": "sunset"
+   "image_prompt": "a lone person seen from behind standing on a hilltop at sunset"
   }
  ],
  "youtube": {
