@@ -71,6 +71,12 @@ def main():
                     chap = ROOT / "out" / "jobs" / vid / "chapters.txt"
                     desc = y["description"].replace("{chapters}", chap.read_text() if chap.exists() else "")
                     rec[p] = youtube.upload(str(video), y["title"], desc, y.get("tags", []), y.get("ai_realistic", False))
+                    thumb = ROOT / "out" / f"{vid}.jpg"
+                    if thumb.exists():
+                        try:
+                            youtube.set_thumbnail(rec[p], thumb); print("thumbnail set")
+                        except Exception as e:
+                            print("thumbnail not set (is the channel phone-verified?):", e)
                 elif p == "instagram":
                     import instagram
                     rec["instagram"] = instagram.publish_reel(str(video), sc["instagram"]["caption"])

@@ -41,6 +41,12 @@ def upload(video_path, title, description, tags, ai_realistic=False, privacy="pu
     r = request("PUT", loc, data=Path(video_path).read_bytes(), headers={"Content-Type": "video/mp4"}, timeout=1800)
     return r["id"]
 
+def set_thumbnail(video_id, image_path):
+    """Custom thumbnails need a phone-verified channel (youtube.com/verify); fails with 403 otherwise."""
+    return request("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                   params={"videoId": video_id}, data=Path(image_path).read_bytes(),
+                   headers={**_auth(), "Content-Type": "image/jpeg"})
+
 def my_channel():
     r = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(),
                 params={"part": "snippet,statistics,contentDetails", "mine": "true"})

@@ -19,7 +19,9 @@ def _trim(x, thr=0.01, pad=0.03, sr=SR):
     a = max(0, idx[0] - int(pad * sr)); b = min(len(x), idx[-1] + int(pad * sr))
     return x[a:b]
 
-def voice_track(scenes, voice="am_onyx", speed=1.0, line_gap=0.16, sentence_gap=0.3, scene_gap=0.08, lead=0.1):
+SPEAKER = re.compile(r"^([A-Z]{1,3}):\s+")
+
+def voice_track(scenes, voice="am_onyx", speed=1.0, line_gap=0.16, sentence_gap=0.3, scene_gap=0.08, lead=0.1, voices=None):
     """Speak each line separately so we know exactly where every line starts and ends.
     Inside a line, word times are spread by word length (good enough for 1-3 word captions).
     Gaps are kept short on purpose: dead air is where viewers swipe away."""
@@ -29,8 +31,13 @@ def voice_track(scenes, voice="am_onyx", speed=1.0, line_gap=0.16, sentence_gap=
     for sc in scenes:
         sc_start = t
         for li, line in enumerate(sc["lines"]):
+            # "D: line" is spoken by character D with voices["D"] (drama stories); other lines by the narrator
+            who = voice
+            m = SPEAKER.match(line)
+            if m and voices and m.group(1) in voices:
+                who = voices[m.group(1)]; line = line[m.end():]
             spoken = line.replace("*", "")
-            audio, sr = kokoro().create(spoken, voice=voice, speed=speed, lang="en-us")
+            audio, sr = kokoro().create(spoken, voice=who, speed=speed, lang="en-us")
             a = _trim(_resample(audio, sr))
             dur = len(a) / SR
             line_starts.append(round(t, 3))

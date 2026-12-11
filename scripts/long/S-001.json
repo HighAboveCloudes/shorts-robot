@@ -4,6 +4,14 @@
  "series": "BECOMING UNSTOPPABLE",
  "voice": "am_onyx",
  "music_seed": 31,
+ "voices": {
+  "D": "am_michael",
+  "K": "am_puck",
+  "H": "bf_emma",
+  "M": "af_sky",
+  "B": "am_echo"
+ },
+ "post_on": "2026-12-13",
  "look": "photorealistic cinematic film still, 35mm, shallow depth of field, natural skin texture, dramatic moody lighting, no text, no watermark",
  "scenes": [
   {
@@ -102,7 +110,7 @@
   },
   {
    "lines": [
-    "Daddy's going to finish school. Like you."
+    "D: Daddy's going to finish school. I promise."
    ],
    "image_prompt": "Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch kneeling to eye level with Maya, a 10-year-old Black girl with braids and a yellow backpack, both smiling, kitchen of a small apartment"
   },
@@ -146,7 +154,7 @@
   },
   {
    "lines": [
-    "What is this? Is the janitor doing homework?"
+    "K: What is this? Is the janitor doing homework?"
    ],
    "image_prompt": "Kyle, a smug white man in his late 20s with slicked-back blond hair, wearing a fitted white shirt and an expensive watch picking up the notebook mockingly while Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch looks up, embarrassed"
   },
@@ -165,7 +173,7 @@
   },
   {
    "lines": [
-    "Guys, our janitor thinks he's an engineer."
+    "K: Guys, our janitor thinks he's an engineer."
    ],
    "image_prompt": "close up of a phone screen recording a video of a janitor at a table, a laughing emoji caption"
   },
@@ -208,7 +216,7 @@
   },
   {
    "lines": [
-    "Is your dad the janitor who thinks he's smart?"
+    "B: Is your dad the janitor who thinks he's smart?"
    ],
    "image_prompt": "a boy pointing at Maya, a 10-year-old Black girl with braids and a yellow backpack in a school playground, other kids laughing"
   },
@@ -245,7 +253,8 @@
   },
   {
    "lines": [
-    "And she said, You told me people only laugh at you until you win."
+    "And she said,",
+    "M: You told me people only laugh at you until you win."
    ],
    "image_prompt": "Maya, a 10-year-old Black girl with braids and a yellow backpack looking up at Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch with teary but determined eyes, warm kitchen light",
    "animate": true
@@ -420,7 +429,7 @@
   },
   {
    "lines": [
-    "Who fixed this?"
+    "H: Who fixed this?"
    ],
    "image_prompt": "Ms. Hart, a sharp Asian woman in her 50s with a silver bob haircut, wearing a black blazer and glasses turning to a group of arriving employees in the lobby, asking a question"
   },
@@ -432,7 +441,7 @@
   },
   {
    "lines": [
-    "I handled it remotely last night."
+    "K: I handled it remotely last night."
    ],
    "image_prompt": "Kyle, a smug white man in his late 20s with slicked-back blond hair, wearing a fitted white shirt and an expensive watch speaking to Ms. Hart, a sharp Asian woman in her 50s with a silver bob haircut, wearing a black blazer and glasses, hand on his chest, confident lie"
   },
@@ -482,7 +491,7 @@
   },
   {
    "lines": [
-    "Did you do this?"
+    "H: Did you do this?"
    ],
    "image_prompt": "Ms. Hart, a sharp Asian woman in her 50s with a silver bob haircut, wearing a black blazer and glasses standing in the server room doorway facing Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch"
   },
@@ -500,7 +509,8 @@
   },
   {
    "lines": [
-    "Then she said, Our engineers couldn't be reached. You could."
+    "Then she said,",
+    "H: Our engineers couldn't be reached. You could."
    ],
    "image_prompt": "Ms. Hart, a sharp Asian woman in her 50s with a silver bob haircut, wearing a black blazer and glasses looking up at Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch, a small respectful smile"
   },
@@ -583,5 +593,10 @@
    "inspirational story"
   ]
  },
- "post_on": "2026-12-13"
+ "thumb": {
+  "shot": 21,
+  "text": "THEY LAUGHED AT HIM",
+  "accent": "LAUGHED",
+  "side": "left"
+ }
 }

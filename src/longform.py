@@ -50,6 +50,33 @@ def _ai_clips(vid, job):
     return got
 
 
+def _thumbnail(sc, scenes, job, vid):
+    """out/<id>.jpg from the script's "thumb": {"shot": scene index, "text": "2-4 WORDS", "accent": "WORD", "side": "left"}."""
+    th = sc.get("thumb")
+    if not th:
+        return None
+    try:
+        bg = scenes[th.get("shot", 0)]["bg"]
+        src = ""
+        if bg.get("kind") == "image":
+            src = bg["src"]
+        elif bg.get("kind") == "video":
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.5", "-i", str(job / bg["src"]), "-frames:v", "1", str(job / "thumb_bg.jpg")], check=True)
+            src = "thumb_bg.jpg"
+        props = {"bg": src, "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left")}
+        (job / "thumb.json").write_text(json.dumps(props))
+        png = job / "thumb.png"; out = ROOT / "out" / f"{vid}.jpg"
+        cmd = ["npx", "remotion", "still", "src/index.ts", "Thumb", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}", "--log=error"]
+        if BROWSER: cmd.append(f"--browser-executable={BROWSER}")
+        subprocess.run(cmd, cwd=EDITOR, check=True)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
+        print(f"[{vid}] thumbnail -> {out}")
+        return out
+    except Exception as e:
+        print(f"[{vid}] thumbnail failed: {e}")
+        return None
+
+
 def build_long(script_path):
     t0 = time.time()
     sc = load_script(script_path); vid = sc["id"]
@@ -57,7 +84,8 @@ def build_long(script_path):
     shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
 
     voice, words, scene_times, line_starts = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"),
-                                                               speed=sc.get("speed", 1.0), lead=0.3, scene_gap=0.15)
+                                                               speed=sc.get("speed", 1.0), lead=0.3, scene_gap=0.15,
+                                                               voices=sc.get("voices"))
     duration = len(voice) / audio.SR + 2.0
     print(f"[{vid}] voice ready: {duration/60:.1f} min ({time.time()-t0:.0f}s)")
 
@@ -116,6 +144,7 @@ def build_long(script_path):
         cmd.append(f"--browser-executable={BROWSER}")
     subprocess.run(cmd, cwd=EDITOR, check=True)
     loudness(out)
+    _thumbnail(sc, scenes, job, vid)
     # chapter timestamps for the description (YouTube turns these into chapters; first must be 0:00)
     chapters = [(0.0, sc["scenes"][0].get("chapter") or "Intro")] + [
         (r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
