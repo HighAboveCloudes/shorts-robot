@@ -5,7 +5,7 @@ Script shape: {"id", "style": "long", "series", "youtube": {title, description, 
               "card": {"big": "400,000", "small": "people", "red": true}}]}
 A scene with "chapter" opens a new chapter (title card + whoosh, and the music starts a new build).
 A scene with "card" shows a big text card instead of footage. Keep scenes to 1-3 lines (about 4-10 s)."""
-import json, shutil, subprocess, sys, time
+import json, os, shutil, subprocess, sys, time
 from pathlib import Path
 import numpy as np
 import soundfile as sf
@@ -20,6 +20,30 @@ def _clip_len(path):
         return float(out)
     except Exception:
         return 0.0
+
+
+def _ai_clips(vid, job):
+    """Realistic AI clips made on the owner's laptop (ComfyUI + LTX-Video) are uploaded to the GitHub
+    release "clips-<id>" as clip-<scene index>.mp4. Use them when they exist; otherwise fall back to stock/AI stills."""
+    import urllib.request
+    repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
+    try:
+        with urllib.request.urlopen(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}", timeout=30) as r:
+            assets = json.loads(r.read()).get("assets", [])
+    except Exception as e:
+        print(f"[{vid}] no AI clips release ({e})"); return {}
+    got = {}
+    for a in assets:
+        name = a["name"]
+        if name.startswith("clip-") and name.endswith(".mp4"):
+            try:
+                idx = int(name[5:-4]); dest = job / name
+                urllib.request.urlretrieve(a["browser_download_url"], dest)
+                got[idx] = name
+            except Exception as e:
+                print("clip download error:", name, e)
+    print(f"[{vid}] AI clips: {len(got)}")
+    return got
 
 
 def build_long(script_path):
@@ -48,12 +72,16 @@ def build_long(script_path):
     mix = audio.mixdown(voice, music, sfx, duration)
     sf.write(job / "mix.wav", mix, audio.SR)
 
+    clips = _ai_clips(vid, job)
     scenes, used, n_ch = [], set(), 0
     for i, s in enumerate(sc["scenes"]):
         st = 0.0 if i == 0 else scene_times[i][0]
         en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
         bg = {"kind": "none"}
-        if not s.get("card"):
+        if not s.get("card") and i in clips:
+            L = _clip_len(job / clips[i])
+            bg = {"kind": "video", "src": clips[i], "rate": round(max(0.5, min(1.0, L / max(0.1, en - st))), 3) if L else 1}
+        elif not s.get("card"):
             got, _ = visuals.scene_background(s, i, job, used, wide=True)
             if got:
                 bg = {"kind": got["kind"], "src": Path(got["src"]).name}
