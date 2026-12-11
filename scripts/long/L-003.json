@@ -18,7 +18,7 @@
     "Sixteen years later,",
     "she was the fastest woman on the planet."
    ],
-   "footage": "running track"
+   "image_prompt": "a young Black woman sprinter in a 1960 white athletic uniform racing on a cinder track, motion blur, crowd behind"
   },
   {
    "lines": [
@@ -36,7 +36,7 @@
     "This is the story of Wilma Rudolph.",
     "And of the people who refused to let her stay down."
    ],
-   "footage": "stadium lights"
+   "image_prompt": "old 1960 stadium at night with bright floodlights and a cinder track, empty"
   },
   {
    "lines": [
@@ -64,7 +64,7 @@
     "And she was sick all the time.",
     "Pneumonia. Scarlet fever."
    ],
-   "footage": "rain window"
+   "image_prompt": "rain running down the window of a poor 1940s wooden house, grey light, a small bed behind"
   },
   {
    "lines": [
@@ -85,7 +85,7 @@
     "the hospital near her home",
     "would not treat a Black child."
    ],
-   "footage": "old road"
+   "image_prompt": "an empty dusty country road through cotton fields in 1940s Tennessee, long shadows"
   },
   {
    "lines": [
@@ -123,7 +123,7 @@
     "A whole family deciding",
     "you are not going to stay broken."
    ],
-   "footage": "family"
+   "image_prompt": "a large poor Black family of many children crowded around a little girl on a bed in a 1940s wooden house, caring"
   },
   {
    "lines": [
@@ -151,7 +151,7 @@
     "The girl who couldn't walk",
     "was walking."
    ],
-   "footage": "church"
+   "image_prompt": "inside a small 1940s wooden church with a Black congregation in Sunday clothes and hats turning around in their pews to stare, sunlight through windows"
   },
   {
    "lines": [
@@ -177,7 +177,7 @@
     "So fast that a college coach noticed her.",
     "Ed Temple, from Tennessee State."
    ],
-   "footage": "basketball"
+   "image_prompt": "a tall young Black girl in a 1950s high school basketball uniform jumping for a shot in an old wooden gym"
   },
   {
    "lines": [
@@ -185,7 +185,7 @@
     "Not a basketball player.",
     "A sprinter."
    ],
-   "footage": "running track"
+   "image_prompt": "an older Black man coach in a 1950s hat and jacket with a stopwatch watching from the side of a cinder track"
   },
   {
    "lines": [
@@ -202,7 +202,7 @@
     "She didn't make the final",
     "in the two hundred meters."
    ],
-   "footage": "running track"
+   "image_prompt": "women sprinters in plain white and blue vests racing on a cinder track, packed stadium stands behind, 1956, plain walls"
   },
   {
    "lines": [
@@ -264,14 +264,14 @@
     "The girl whose whole life",
     "was about a leg that didn't work."
    ],
-   "footage": "injury"
+   "image_prompt": "close up of a swollen ankle being held in someone's hands in a 1960 locker room, dim light"
   },
   {
    "lines": [
     "She taped it.",
     "She lined up anyway."
    ],
-   "footage": "running track"
+   "image_prompt": "close up of a young Black woman's ankle being wrapped in white athletic tape by a trainer's hands, 1960 locker room"
   },
   {
    "lines": [
@@ -323,15 +323,15 @@
     "The press called her the fastest woman in the world.",
     "The girl in the leg brace."
    ],
-   "footage": "stadium crowd"
+   "image_prompt": "huge cheering 1960 stadium crowd standing and waving, flashbulbs, Rome, summer evening"
   },
   {
    "lines": [
     "But the part I love most",
     "happened back home."
    ],
-   "footage": "small town street",
-   "chapter": "Coming Home"
+   "chapter": "Coming Home",
+   "image_prompt": "a quiet small town main street in 1960 Tennessee with old shops and parked 1950s cars"
   },
   {
    "lines": [
@@ -339,7 +339,7 @@
     "wanted to throw her a parade.",
     "But the town was segregated."
    ],
-   "footage": "small town street"
+   "image_prompt": "a small 1960 Tennessee main street decorated with red white and blue bunting draped on old shop fronts, people gathering"
   },
   {
    "lines": [
@@ -365,14 +365,14 @@
     "She used her biggest moment",
     "to open a door for everyone else."
    ],
-   "footage": "sunrise"
+   "image_prompt": "golden sunrise over green Tennessee hills and farmland, mist"
   },
   {
    "lines": [
     "Here's what Wilma's story actually shows."
    ],
-   "footage": "running track",
-   "chapter": "The Lesson"
+   "chapter": "The Lesson",
+   "image_prompt": "an empty cinder running track at dawn with mist, starting lines, wide shot"
   },
   {
    "lines": [
@@ -382,7 +382,7 @@
     "It was siblings rubbing a leg,",
     "four times a day."
    ],
-   "footage": "bus"
+   "image_prompt": "an old 1940s bus driving away down a long country road, dust behind it"
   },
   {
    "lines": [
@@ -401,7 +401,7 @@
     "Not the medal.",
     "The thousand quiet reps before it."
    ],
-   "footage": "running"
+   "image_prompt": "a young Black woman in 1960s training clothes running alone up a country road at dawn, determined"
   },
   {
    "lines": [
@@ -429,7 +429,7 @@
     "Every day, another true story",
     "of people who refused to quit."
    ],
-   "footage": "sunset"
+   "image_prompt": "silhouette of a young woman standing on an empty running track at sunset, wide shot"
   }
  ],
  "youtube": {
