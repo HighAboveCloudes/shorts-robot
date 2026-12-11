@@ -1,0 +1,451 @@
+{
+ "id": "L-003",
+ "style": "long",
+ "series": "BECOMING UNSTOPPABLE",
+ "voice": "am_onyx",
+ "music_seed": 21,
+ "scenes": [
+  {
+   "lines": [
+    "Doctors told her mother",
+    "she would never walk normally again."
+   ],
+   "clip_prompt": "small girl's legs in a heavy metal leg brace taking a slow step on a wooden porch, 1940s, warm light",
+   "image_prompt": "small girl's legs in a heavy metal leg brace taking a slow step on a wooden porch, 1940s, warm light"
+  },
+  {
+   "lines": [
+    "Sixteen years later,",
+    "she was the fastest woman on the planet."
+   ],
+   "footage": "running track"
+  },
+  {
+   "lines": [
+    "Three Olympic gold medals.",
+    "In front of the whole world."
+   ],
+   "card": {
+    "big": "3 GOLD",
+    "small": "from a leg brace",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "This is the story of Wilma Rudolph.",
+    "And of the people who refused to let her stay down."
+   ],
+   "footage": "stadium lights"
+  },
+  {
+   "lines": [
+    "Wilma was born in 1940, in Tennessee.",
+    "Two months early.",
+    "Around four and a half pounds."
+   ],
+   "clip_prompt": "tiny newborn baby wrapped in a blanket in a dim 1940s wooden house, soft lamp light",
+   "chapter": "The Brace",
+   "image_prompt": "tiny newborn baby wrapped in a blanket in a dim 1940s wooden house, soft lamp light"
+  },
+  {
+   "lines": [
+    "She was the twentieth",
+    "of twenty-two children.",
+    "Her family was poor.",
+    "Her father worked as a porter.",
+    "Her mother cleaned houses."
+   ],
+   "clip_prompt": "large poor family at a long wooden dinner table in a 1940s rural home, warm evening light",
+   "image_prompt": "large poor family at a long wooden dinner table in a 1940s rural home, warm evening light"
+  },
+  {
+   "lines": [
+    "And she was sick all the time.",
+    "Pneumonia. Scarlet fever."
+   ],
+   "footage": "rain window"
+  },
+  {
+   "lines": [
+    "Then, when she was about four,",
+    "polio.",
+    "Her left leg twisted inward.",
+    "It stopped working the way it should."
+   ],
+   "card": {
+    "big": "POLIO",
+    "small": "age 4",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "In those days, in the segregated South,",
+    "the hospital near her home",
+    "would not treat a Black child."
+   ],
+   "footage": "old road"
+  },
+  {
+   "lines": [
+    "The closest one that would",
+    "was in Nashville.",
+    "About fifty miles away."
+   ],
+   "card": {
+    "big": "50 MILES",
+    "small": "each way"
+   }
+  },
+  {
+   "lines": [
+    "So her mother took her.",
+    "Twice a week.",
+    "For two years.",
+    "On the bus."
+   ],
+   "clip_prompt": "mother and little girl sitting in the back of an old 1940s bus looking out the window at the countryside",
+   "image_prompt": "mother and little girl sitting in the back of an old 1940s bus looking out the window at the countryside"
+  },
+  {
+   "lines": [
+    "And at home, her brothers and sisters",
+    "took turns rubbing her leg.",
+    "Four times a day."
+   ],
+   "clip_prompt": "children gently massaging a little girl's leg on a bed in a simple 1940s home, soft window light",
+   "image_prompt": "children gently massaging a little girl's leg on a bed in a simple 1940s home, soft window light"
+  },
+  {
+   "lines": [
+    "Think about that.",
+    "A whole family deciding",
+    "you are not going to stay broken."
+   ],
+   "footage": "family"
+  },
+  {
+   "lines": [
+    "She wore a metal brace on her leg for years.",
+    "Other kids played.",
+    "She watched."
+   ],
+   "clip_prompt": "little girl in a leg brace sitting on steps watching other children play in a dusty yard, 1940s",
+   "image_prompt": "little girl in a leg brace sitting on steps watching other children play in a dusty yard, 1940s"
+  },
+  {
+   "lines": [
+    "Then one Sunday,",
+    "when she was about nine,",
+    "she walked into church",
+    "without the brace."
+   ],
+   "clip_prompt": "young girl walking alone down the aisle of a small wooden church, sunlight through windows, people turning to look",
+   "chapter": "The First Steps",
+   "image_prompt": "young girl walking alone down the aisle of a small wooden church, sunlight through windows, people turning to look"
+  },
+  {
+   "lines": [
+    "People turned around and stared.",
+    "The girl who couldn't walk",
+    "was walking."
+   ],
+   "footage": "church"
+  },
+  {
+   "lines": [
+    "Not long after,",
+    "her mother packed the brace in a box",
+    "and sent it back."
+   ],
+   "clip_prompt": "hands closing a cardboard box with a metal leg brace inside, 1940s kitchen table",
+   "image_prompt": "hands closing a cardboard box with a metal leg brace inside, 1940s kitchen table"
+  },
+  {
+   "lines": [
+    "And Wilma didn't just walk.",
+    "She ran.",
+    "Like she was making up for every year she'd lost."
+   ],
+   "clip_prompt": "young girl running barefoot down a dirt road at sunset, dust rising, joyful",
+   "image_prompt": "young girl running barefoot down a dirt road at sunset, dust rising, joyful"
+  },
+  {
+   "lines": [
+    "In high school, she became a basketball star.",
+    "So fast that a college coach noticed her.",
+    "Ed Temple, from Tennessee State."
+   ],
+   "footage": "basketball"
+  },
+  {
+   "lines": [
+    "He saw what nobody else had.",
+    "Not a basketball player.",
+    "A sprinter."
+   ],
+   "footage": "running track"
+  },
+  {
+   "lines": [
+    "In 1956, at just sixteen,",
+    "she made the Olympic team.",
+    "Melbourne, Australia."
+   ],
+   "clip_prompt": "teenage girl athlete in a 1950s tracksuit stepping off a plane onto the runway, nervous",
+   "chapter": "The First Olympics",
+   "image_prompt": "teenage girl athlete in a 1950s tracksuit stepping off a plane onto the runway, nervous"
+  },
+  {
+   "lines": [
+    "She didn't make the final",
+    "in the two hundred meters."
+   ],
+   "footage": "running track"
+  },
+  {
+   "lines": [
+    "But in the relay,",
+    "she won a bronze medal."
+   ],
+   "card": {
+    "big": "BRONZE",
+    "small": "age 16"
+   }
+  },
+  {
+   "lines": [
+    "Most people would have been happy.",
+    "She wasn't.",
+    "She went home and decided",
+    "next time would be different."
+   ],
+   "clip_prompt": "young woman sitting alone on empty stadium bleachers at dusk, thinking",
+   "image_prompt": "young woman sitting alone on empty stadium bleachers at dusk, thinking"
+  },
+  {
+   "lines": [
+    "Four more years of training.",
+    "Early mornings.",
+    "Endless laps.",
+    "Being told girls' track didn't matter."
+   ],
+   "clip_prompt": "young woman sprinting on an empty cinder track at dawn, breath visible, 1950s",
+   "image_prompt": "young woman sprinting on an empty cinder track at dawn, breath visible, 1950s"
+  },
+  {
+   "lines": [
+    "Four years",
+    "that nobody filmed,",
+    "and nobody clapped for."
+   ],
+   "card": {
+    "big": "4 YEARS",
+    "small": "nobody clapped",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Rome, 1960.",
+    "The day before her first race,",
+    "she stepped in a hole during practice",
+    "and twisted her ankle."
+   ],
+   "clip_prompt": "athlete's ankle being wrapped with tape by a trainer in a 1960 locker room, close up of hands",
+   "chapter": "Rome",
+   "image_prompt": "athlete's ankle being wrapped with tape by a trainer in a 1960 locker room, close up of hands"
+  },
+  {
+   "lines": [
+    "It swelled up.",
+    "Of course it did.",
+    "The girl whose whole life",
+    "was about a leg that didn't work."
+   ],
+   "footage": "injury"
+  },
+  {
+   "lines": [
+    "She taped it.",
+    "She lined up anyway."
+   ],
+   "footage": "running track"
+  },
+  {
+   "lines": [
+    "One hundred meters.",
+    "Gold."
+   ],
+   "card": {
+    "big": "GOLD",
+    "small": "100 meters",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Two hundred meters.",
+    "Gold."
+   ],
+   "card": {
+    "big": "GOLD",
+    "small": "200 meters",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "Then the relay.",
+    "On the last leg, the baton pass was bad.",
+    "She almost lost it.",
+    "And she ran them down anyway."
+   ],
+   "clip_prompt": "women's relay race in a crowded 1960 stadium, a runner receiving a baton and sprinting, motion blur",
+   "image_prompt": "women's relay race in a crowded 1960 stadium, a runner receiving a baton and sprinting, motion blur"
+  },
+  {
+   "lines": [
+    "Gold.",
+    "Three gold medals at one Olympics.",
+    "The first American woman to do it",
+    "in track and field."
+   ],
+   "card": {
+    "big": "3 GOLD",
+    "small": "Rome, 1960",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "The press called her the fastest woman in the world.",
+    "The girl in the leg brace."
+   ],
+   "footage": "stadium crowd"
+  },
+  {
+   "lines": [
+    "But the part I love most",
+    "happened back home."
+   ],
+   "footage": "small town street",
+   "chapter": "Coming Home"
+  },
+  {
+   "lines": [
+    "Her town, Clarksville,",
+    "wanted to throw her a parade.",
+    "But the town was segregated."
+   ],
+   "footage": "small town street"
+  },
+  {
+   "lines": [
+    "Wilma said she would not come",
+    "unless everyone could be there together."
+   ],
+   "clip_prompt": "crowd of Black and white people together lining a small town street, 1960, waving, celebration",
+   "image_prompt": "crowd of Black and white people together lining a small town street, 1960, waving, celebration"
+  },
+  {
+   "lines": [
+    "So the parade and the banquet",
+    "became the first integrated events",
+    "in her town's history."
+   ],
+   "card": {
+    "big": "TOGETHER",
+    "small": "or not at all"
+   }
+  },
+  {
+   "lines": [
+    "She used her biggest moment",
+    "to open a door for everyone else."
+   ],
+   "footage": "sunrise"
+  },
+  {
+   "lines": [
+    "Here's what Wilma's story actually shows."
+   ],
+   "footage": "running track",
+   "chapter": "The Lesson"
+  },
+  {
+   "lines": [
+    "Her comeback wasn't one moment.",
+    "It was a bus ride, twice a week.",
+    "For two years.",
+    "It was siblings rubbing a leg,",
+    "four times a day."
+   ],
+   "footage": "bus"
+  },
+  {
+   "lines": [
+    "Boring.",
+    "Repetitive.",
+    "Unseen."
+   ],
+   "card": {
+    "big": "BORING",
+    "small": "is how it's built"
+   }
+  },
+  {
+   "lines": [
+    "That's what every comeback really looks like.",
+    "Not the medal.",
+    "The thousand quiet reps before it."
+   ],
+   "footage": "running"
+  },
+  {
+   "lines": [
+    "So if you're in the brace right now,",
+    "if you're the one watching everyone else play,",
+    "don't measure today by how far you can run."
+   ],
+   "clip_prompt": "young woman tying her running shoes on a doorstep at dawn, determined, cinematic",
+   "image_prompt": "young woman tying her running shoes on a doorstep at dawn, determined, cinematic"
+  },
+  {
+   "lines": [
+    "Measure it by whether you did",
+    "today's rep."
+   ],
+   "card": {
+    "big": "TODAY'S REP",
+    "small": "Becoming Unstoppable",
+    "red": true
+   }
+  },
+  {
+   "lines": [
+    "If this hit you, subscribe.",
+    "Every day, another true story",
+    "of people who refused to quit."
+   ],
+   "footage": "sunset"
+  }
+ ],
+ "youtube": {
+  "title": "Doctors Said She'd Never Walk. She Became the Fastest Woman on Earth.",
+  "ai_realistic": true,
+  "description": "Wilma Rudolph had polio at four and wore a leg brace for years. In 1960 in Rome she won three Olympic gold medals. The true story of the family that refused to let her stay broken, and what it teaches about the quiet reps nobody sees.\n\n{chapters}\n\nSome scenes are AI-generated illustrations.\n\n#motivation #truestory #wilmarudolph #olympics #mindset",
+  "tags": [
+   "wilma rudolph",
+   "olympics",
+   "true story",
+   "motivation",
+   "comeback story",
+   "polio",
+   "mindset",
+   "discipline",
+   "history documentary"
+  ]
+ }
+}
