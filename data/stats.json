@@ -104,6 +104,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "1638",
+        "likeCount": "56",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -180,6 +188,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "956",
+        "likeCount": "33",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -240,6 +256,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "535",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -284,6 +308,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "625",
+        "likeCount": "4",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -320,6 +352,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "996",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -348,6 +388,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "1109",
+        "likeCount": "5",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -355,6 +403,26 @@
     "youtube": [
       {
         "at": "2026-12-11T13:30+00:00",
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "at": "2026-12-11T17:54+00:00",
+        "viewCount": "233",
+        "likeCount": "3",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ]
+  },
+  "x-003": {
+    "youtube": [
+      {
+        "at": "2026-12-11T17:54+00:00",
         "viewCount": "0",
         "likeCount": "0",
         "dislikeCount": "0",
