@@ -36,7 +36,7 @@
     "This is the story of Apollo 13.",
     "And what it teaches about the worst day of your life."
    ],
-   "footage": "moon"
+   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
   },
   {
    "lines": [
@@ -190,7 +190,7 @@
     "around the far side of the Moon,",
     "and fire the engine at exactly the right moment."
    ],
-   "footage": "moon"
+   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
   },
   {
    "lines": [
@@ -230,7 +230,8 @@
     "Hoses. Bags. Duct tape.",
     "The cover of a flight manual."
    ],
-   "image_prompt": "1970 NASA engineers around a table covered with duct tape, plastic bags, hoses and cardboard, building a device"
+   "image_prompt": "1970 NASA engineers around a table covered with duct tape, plastic bags, hoses and cardboard, building a device",
+   "use_clip": true
   },
   {
    "lines": [
@@ -264,8 +265,8 @@
     "They swung behind the Moon.",
     "Then fired the engine to speed up for home."
    ],
-   "footage": "moon",
-   "chapter": "The Burn"
+   "chapter": "The Burn",
+   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
   },
   {
    "lines": [
@@ -321,7 +322,8 @@
     "to find a sequence that would fit.",
     "Ken Mattingly."
    ],
-   "image_prompt": "man in 1970 shirt working alone inside a spacecraft simulator at night, realistic"
+   "image_prompt": "man in 1970 shirt working alone inside a spacecraft simulator at night, realistic",
+   "use_clip": true
   },
   {
    "lines": [
@@ -369,7 +371,8 @@
     "Nobody knew if the heat shield",
     "had been damaged by the explosion."
    ],
-   "image_prompt": "silent 1970 mission control room, men staring at screens, tense"
+   "image_prompt": "silent 1970 mission control room, men staring at screens, tense",
+   "use_clip": true
   },
   {
    "lines": [
@@ -438,7 +441,7 @@
     "Because the mission changed,",
     "and they won the new one."
    ],
-   "footage": "moon"
+   "image_prompt": "the Moon seen from deep space, grey craters, black sky, realistic NASA style photo"
   },
   {
    "lines": [

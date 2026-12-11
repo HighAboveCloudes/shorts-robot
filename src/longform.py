@@ -23,7 +23,9 @@ def _clip_len(path):
 
 
 def _ai_clips(vid, job):
-    """Realistic AI clips made on the owner's laptop (ComfyUI + LTX-Video) are uploaded to the GitHub
+    """Only scenes with "clip_prompt" (or "use_clip": true) use them: the laptop model is good at people,
+    weather and nature, but garbles logos, text and machines, so the script decides where a clip fits.
+    Realistic AI clips made on the owner's laptop (ComfyUI + LTX-Video) are uploaded to the GitHub
     release "clips-<id>" as clip-<scene index>.mp4. Use them when they exist; otherwise fall back to stock/AI stills."""
     import urllib.request
     repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
@@ -78,7 +80,7 @@ def build_long(script_path):
         st = 0.0 if i == 0 else scene_times[i][0]
         en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
         bg = {"kind": "none"}
-        if not s.get("card") and i in clips:
+        if not s.get("card") and i in clips and (s.get("clip_prompt") or s.get("use_clip")):
             L = _clip_len(job / clips[i])
             bg = {"kind": "video", "src": clips[i], "rate": round(max(0.5, min(1.0, L / max(0.1, en - st))), 3) if L else 1}
         elif not s.get("card"):
