@@ -100,7 +100,7 @@
    "lines": [
     "He never went back."
    ],
-   "image_prompt": "an old cardboard box with dusty engineering textbooks in a small apartment closet"
+   "image_prompt": "an old cardboard box of dusty thick textbooks with plain blank spines in a dark apartment closet"
   },
   {
    "lines": [
@@ -175,7 +175,7 @@
    "lines": [
     "K: Guys, our janitor thinks he's an engineer."
    ],
-   "image_prompt": "close up of a phone screen recording a video of a janitor at a table, a laughing emoji caption"
+   "image_prompt": "over the shoulder of Kyle, a smug white man in his late 20s with slicked-back blond hair, wearing a fitted white shirt filming a janitor at a table with his phone held up, phone screen facing away from camera"
   },
   {
    "lines": [
@@ -187,13 +187,13 @@
    "lines": [
     "By morning, it had forty thousand views."
    ],
-   "image_prompt": "a phone screen showing a viral social media video with comments and 40K views"
+   "image_prompt": "Kyle, a smug white man in his late 20s with slicked-back blond hair, wearing a fitted white shirt grinning down at his phone in a bright office in the morning, screen facing away"
   },
   {
    "lines": [
     "The comments were worse than the video."
    ],
-   "image_prompt": "a scrolling phone screen full of mocking comments, blurred, harsh blue light"
+   "image_prompt": "Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch sitting on the edge of a bed at night, face lit by harsh blue phone light, hurt expression"
   },
   {
    "lines": [
@@ -275,15 +275,16 @@
    "lines": [
     "He passed his first online engineering exams. Then the next ones."
    ],
-   "image_prompt": "a laptop screen showing an exam result PASSED, Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch's hands clenched in quiet celebration"
+   "image_prompt": "Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch with hands clenched in quiet celebration, seen from behind a laptop whose screen faces away, small kitchen at night"
   },
   {
    "lines": [
     "Then came the night of the storm."
    ],
-   "image_prompt": "lightning over a city skyline at night, heavy rain, dramatic",
+   "image_prompt": "lightning striking over a city skyline at night, heavy rain, wide establishing shot",
    "animate": true,
-   "chapter": "The Storm"
+   "chapter": "The Storm",
+   "look": false
   },
   {
    "lines": [
@@ -325,7 +326,8 @@
    "lines": [
     "The servers were overheating. In twenty minutes, they'd shut down. Maybe for good."
    ],
-   "image_prompt": "a monitor showing server temperature climbing in red numbers, 87 degrees, warning"
+   "image_prompt": "empty hot server room glowing red, red warning lamps flashing on black server racks, haze",
+   "look": false
   },
   {
    "lines": [
@@ -337,7 +339,7 @@
    "lines": [
     "He called the next one. Voicemail."
    ],
-   "image_prompt": "close up of a phone screen showing a call failed, emergency contacts list"
+   "image_prompt": "Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch holding a phone to his ear in a dark server room lit by red warning lights, eyes closed, waiting"
   },
   {
    "lines": [
@@ -455,13 +457,13 @@
    "lines": [
     "2:09 AM. The janitor, alone, with a flashlight, fixing the panel."
    ],
-   "image_prompt": "a security camera still of a man with a flashlight working at an electrical panel, timestamp 02:09"
+   "image_prompt": "grainy black and white security camera view from a high ceiling corner, Daniel, a tired Black man in his early 40s with short greying hair and a trimmed beard, wearing a navy janitor uniform with a name patch alone with a flashlight working at an open electrical panel"
   },
   {
    "lines": [
     "Kyle's phone log showed three missed calls. From Daniel."
    ],
-   "image_prompt": "a phone call log on a screen showing three missed calls at 2 AM"
+   "image_prompt": "Kyle, a smug white man in his late 20s with slicked-back blond hair, wearing a fitted white shirt staring at his phone in shock in dim morning light, phone screen facing away"
   },
   {
    "lines": [
