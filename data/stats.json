@@ -144,6 +144,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1695",
+        "likeCount": "56",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -260,6 +268,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "962",
+        "likeCount": "34",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -360,6 +376,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "545",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -444,6 +468,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1068",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -520,6 +552,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1055",
+        "likeCount": "12",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -588,6 +628,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1241",
+        "likeCount": "6",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -640,6 +688,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "428",
+        "likeCount": "8",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -684,6 +740,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1118",
+        "likeCount": "16",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -720,6 +784,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1080",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -740,6 +812,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "1104",
+        "likeCount": "17",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "3"
       }
     ]
   },
@@ -747,6 +827,26 @@
     "youtube": [
       {
         "at": "2026-12-12T17:05+00:00",
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "at": "2026-12-12T22:04+00:00",
+        "viewCount": "827",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ]
+  },
+  "x-006": {
+    "youtube": [
+      {
+        "at": "2026-12-12T22:04+00:00",
         "viewCount": "0",
         "likeCount": "0",
         "dislikeCount": "0",
