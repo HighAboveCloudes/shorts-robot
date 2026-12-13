@@ -1,0 +1,2042 @@
+{
+ "id": "L-007",
+ "style": "long",
+ "render": "toon",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "sentence_gap": 0.7,
+ "scene_gap": 1.0,
+ "music": "warm",
+ "sfx": "soft",
+ "music_seed": 74,
+ "first_chapter": "Cold open",
+ "fade_in": 1.2,
+ "post_on": "2026-12-20",
+ "youtube": {
+  "next": "L-006",
+  "title": "Four Men Died on This Arctic Island. One Woman Survived Alone.",
+  "title_tests": [
+   "She Was Left Alone on a Frozen Island With a Rifle and a Cat",
+   "Nobody Expected Her to Survive the Arctic. She Was the Only One Who Did."
+  ],
+  "description": "1921. Ada Blackjack, a young Iñupiat mother, joins an expedition to Wrangel Island in the Arctic to pay for her sick son's care. Two years later, the four men are gone and she is alone, with a rifle, a diary and a cat. This is her true story. #truestory #survivalstory #arctic\n\nNext story, 133 days alone on a raft: {next}\n\n{chapters}",
+  "tags": [
+   "ada blackjack",
+   "wrangel island",
+   "survival story",
+   "true story",
+   "arctic survival",
+   "female robinson crusoe",
+   "history",
+   "never give up"
+  ],
+  "comment": "Who do you know who never gave up for their family? 👇"
+ },
+ "thumb": {
+  "scene": {
+   "bg": "sea_ice",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 560,
+     "y": 1060,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle",
+     "size": 1.4
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "none"
+  },
+  "text": "LAST ONE ALIVE",
+  "side": "right"
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Summer 1923. On a frozen island in the Arctic Ocean, a young woman is alone."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "sad",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cat": {
+    "x": 1060,
+    "y": 1040
+   },
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "music": "cut",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Five people came to this island.",
+    "Four men, and her."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Now the men are gone.",
+    "The ship that was supposed to save them never came."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "And out on the ice, there are polar bears."
+   ],
+   "bg": "ice_bear",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "scared",
+     "parka": true,
+     "hold": "rifle",
+     "size": 0.8
+    }
+   ],
+   "cam": "slow",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "She had never fired a rifle before she came here.",
+    "She couldn't build a shelter. She didn't know how to hunt."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Nobody expected her to survive."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "in",
+   "amb": "polar",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "This is the true story of Ada Blackjack.",
+    "The woman who was left alone at the top of the world, and refused to die there."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 900,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "slow",
+   "music": "on",
+   "chapter": "A mother's reason"
+  },
+  {
+   "lines": [
+    "Ada Blackjack was born in 1898 in Alaska.",
+    "She was Iñupiat, from one of the native peoples of the far north."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "right",
+   "card": {
+    "big": "NOME, ALASKA",
+    "small": "1921"
+   }
+  },
+  {
+   "lines": [
+    "But she grew up mostly in a mission school, and she didn't learn the hunting and survival skills of her people."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 800,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She learned to sew, to cook, and to read the Bible."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "happy",
+     "hold": "book"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "She married young. Her husband treated her badly, and then he left.",
+    "Two of her children died."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "By 1921 she was twenty three years old, alone in the town of Nome, with one little boy who was very sick."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "sad"
+    },
+    {
+     "who": "boy",
+     "pose": "stand",
+     "x": 1000,
+     "y": 1040,
+     "face": "sad",
+     "size": 0.6
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "He had tuberculosis.",
+    "And she had no money to pay for his treatment."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 800,
+     "y": 1040,
+     "face": "cry"
+    },
+    {
+     "who": "boy",
+     "pose": "stand",
+     "x": 1000,
+     "y": 1040,
+     "face": "sad",
+     "size": 0.6
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "So when she heard about a job that paid fifty dollars a month, she listened."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "The job was on an expedition.",
+    "Four young men were going to live on a remote Arctic island called Wrangel."
+   ],
+   "bg": "nome_beach",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 560,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "knight",
+     "pose": "stand",
+     "x": 800,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "maurer",
+     "pose": "stand",
+     "x": 1040,
+     "y": 1040,
+     "face": "neutral"
+    },
+    {
+     "who": "galle",
+     "pose": "stand",
+     "x": 1280,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "slow",
+   "chapter": "Wrangel Island"
+  },
+  {
+   "lines": [
+    "The man behind the plan was a famous explorer named Vilhjalmur Stefansson.",
+    "He didn't go himself. He stayed at home and organized it."
+   ],
+   "bg": "newsroom",
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "He had just written a book called The Friendly Arctic.",
+    "His big idea was that the Arctic wasn't really dangerous, if you knew how to live off the land."
+   ],
+   "bg": "newsroom",
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Wrangel Island was about to test that idea."
+   ],
+   "bg": "newsroom",
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "They wanted to claim the island for the British Empire.",
+    "They needed someone to sew their fur clothes, the kind of clothes that keep you alive in the Arctic."
+   ],
+   "bg": "nome_beach",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "point",
+     "x": 700,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 1200,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Ada was scared.",
+    "She was told there would be other native families on the island, and that it would be safe."
+   ],
+   "bg": "nome_beach",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "scared"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Neither of those things was true."
+   ],
+   "bg": "nome_beach",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "slow",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "But she needed the money for her son.",
+    "So she left him in a children's home in Nome, and she got on the ship."
+   ],
+   "bg": "nome_beach",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "cam": "right",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "The leader, Allan Crawford, was just twenty years old."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "suffix": " YEARS OLD",
+    "label": "the age of the expedition leader"
+   }
+  },
+  {
+   "lines": [
+    "In September 1921, the ship dropped all five of them off on Wrangel Island, with enough supplies for about six months."
+   ],
+   "bg": "ship_ice",
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Oh, and one more member of the team.",
+    "A cat named Vic."
+   ],
+   "bg": "ship_ice",
+   "cat": {
+    "x": 960,
+    "y": 1040
+   },
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Ada looked around at her new home.",
+    "No trees. No houses. No other people. Just gravel, driftwood, low hills, and the grey sea."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "scared",
+     "parka": true
+    }
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "She wanted to go back on the ship.",
+    "But the ship was already sailing away."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "The plan was simple.",
+    "Hunt for food, live off the land, and wait for a supply ship to come back the next summer."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 560,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "knight",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 1100,
+     "y": 1040,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cat": {
+    "x": 1300,
+    "y": 1040
+   },
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Wrangel Island sits in the Arctic Ocean, north of Siberia.",
+    "In winter, the sea around it freezes solid, and the sun doesn't rise for weeks."
+   ],
+   "bg": "sea_ice",
+   "cam": "slow",
+   "card": {
+    "big": "WRANGEL ISLAND",
+    "small": "Arctic Ocean, north of Siberia"
+   }
+  },
+  {
+   "lines": [
+    "Winter temperatures there fall far below minus thirty degrees.",
+    "Wind storms can last for days, so strong you can't stand up outside."
+   ],
+   "bg": "polar_night",
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "The first year went fairly well.",
+    "The men hunted. Ada sewed and cooked and kept the camp going."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "walk",
+     "x": 600,
+     "y": 1040,
+     "face": "happy",
+     "hold": "rifle"
+    },
+    {
+     "who": "ada",
+     "pose": "sitground",
+     "x": 1100,
+     "y": 1030,
+     "face": "happy",
+     "parka": true
+    }
+   ],
+   "cam": "slow",
+   "chapter": "The ship that never came"
+  },
+  {
+   "lines": [
+    "She was lonely, and often afraid.",
+    "She was the only woman, the only native person, a long way from her son."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Some days she cried, and the men didn't understand why."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "cry",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "But slowly, she found her place.",
+    "The fur clothes she sewed kept the men warm through the first long winter."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "Without her, none of them would have made it that far."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "happy",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "In the summer of 1922 they all watched the sea, waiting for the supply ship."
+   ],
+   "bg": "lookout",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "neutral",
+     "glasses": true
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 1100,
+     "y": 1040,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "But that year, the ice around the island never broke up.",
+    "The ship tried, and couldn't get through."
+   ],
+   "bg": "sea_ice",
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Nobody came."
+   ],
+   "bg": "lookout",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "sad",
+     "glasses": true
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 1100,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Now they faced a second Arctic winter.",
+    "With most of their food gone."
+   ],
+   "bg": "polar_night",
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "They cut the meals smaller.",
+    "Then smaller again."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "sit",
+     "x": 700,
+     "y": 1030,
+     "face": "sad",
+     "glasses": true
+    },
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 1200,
+     "y": 1030,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "The animals they hunted grew hard to find.",
+    "The men came back with nothing, day after day."
+   ],
+   "bg": "blizzard",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "walk",
+     "x": 900,
+     "y": 1040,
+     "face": "sad",
+     "hold": "rifle"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "And then Lorne Knight, the strongest man on the team, got sick."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 760,
+     "y": 960,
+     "face": "pain"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "His gums bled. His legs swelled. He was too weak to stand.",
+    "It was scurvy, a disease that comes from going too long without fresh food."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 760,
+     "y": 960,
+     "face": "pain"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "In January 1923, the other three men made a desperate decision."
+   ],
+   "bg": "sea_ice",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "determined",
+     "glasses": true
+    },
+    {
+     "who": "maurer",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined"
+    },
+    {
+     "who": "galle",
+     "pose": "stand",
+     "x": 1220,
+     "y": 1040,
+     "face": "determined"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "chapter": "Alone",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "They would walk across the frozen sea to Siberia, and from there try to reach Alaska and get help."
+   ],
+   "bg": "sea_ice",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "walk",
+     "x": 700,
+     "y": 1040,
+     "face": "determined",
+     "glasses": true,
+     "pack": true
+    },
+    {
+     "who": "maurer",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "pack": true
+    },
+    {
+     "who": "galle",
+     "pose": "walk",
+     "x": 1220,
+     "y": 1040,
+     "face": "determined",
+     "pack": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Knight was too sick to go.",
+    "Ada stayed behind to take care of him."
+   ],
+   "bg": "sea_ice",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She watched the three men walk out onto the ice until they were tiny dots."
+   ],
+   "bg": "sea_ice",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    },
+    {
+     "who": "crawford",
+     "pose": "walk",
+     "x": 1500,
+     "y": 900,
+     "face": "neutral",
+     "size": 0.25
+    },
+    {
+     "who": "maurer",
+     "pose": "walk",
+     "x": 1560,
+     "y": 900,
+     "face": "neutral",
+     "size": 0.25
+    },
+    {
+     "who": "galle",
+     "pose": "walk",
+     "x": 1620,
+     "y": 900,
+     "face": "neutral",
+     "size": 0.25
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Nobody ever saw them again."
+   ],
+   "bg": "sea_ice",
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "silence": true
+  },
+  {
+   "lines": [
+    "To this day, no one knows exactly what happened to them out there on the ice."
+   ],
+   "bg": "sea_ice",
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "silence": true
+  },
+  {
+   "lines": [
+    "Now it was just Ada, a dying man, and a cat."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 1100,
+     "y": 1030,
+     "face": "sad",
+     "parka": true
+    },
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 560,
+     "y": 960,
+     "face": "pain"
+    }
+   ],
+   "cat": {
+    "x": 1400,
+    "y": 1040
+   },
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Every day she went out into the cold to collect wood, to set traps, and to look for anything to eat."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 1100,
+     "y": 1030,
+     "face": "determined",
+     "parka": true
+    },
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 560,
+     "y": 960,
+     "face": "sleep"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Every day she came back and fed him, cleaned him, and talked to him."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Knight was not always kind to her.",
+    "He was sick, and scared, and sometimes he blamed her for everything."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 560,
+     "y": 960,
+     "face": "pain"
+    },
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 1100,
+     "y": 1030,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "She kept caring for him anyway."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "knight",
+     "pose": "lie",
+     "x": 560,
+     "y": 960,
+     "face": "sleep"
+    },
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 1100,
+     "y": 1030,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Spring came slowly. Food was so short that both of them were getting weaker.",
+    "Ada was starting to feel the first signs of scurvy herself."
+   ],
+   "bg": "blizzard",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 900,
+     "y": 1040,
+     "face": "pain",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "On the twenty third of June, 1923, Lorne Knight died."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 1100,
+     "y": 1030,
+     "face": "cry",
+     "parka": true
+    }
+   ],
+   "cam": "slow",
+   "silence": true
+  },
+  {
+   "lines": [
+    "Ada didn't have the strength to bury him.",
+    "So she left him in his sleeping bag and built a wall of boxes around him, to keep the animals away."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 1100,
+     "y": 1030,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "She was alone on Wrangel Island."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "cam": "out",
+   "music": "stop",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Put yourself there for a moment.",
+    "You are twenty five years old. You can't hunt. The nearest town is across a frozen ocean."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Everyone who knew how to survive here is gone.",
+    "And no one in the world knows you're still alive."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Most people would have given up.",
+    "Ada thought about her son."
+   ],
+   "bg": "camp_winter",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "Ice and sea in every direction.",
+    "No radio. No idea if anyone would ever come."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad",
+     "parka": true,
+     "size": 0.8
+    }
+   ],
+   "cam": "slow",
+   "chapter": "She learned",
+   "amb": "polar"
+  },
+  {
+   "lines": [
+    "And here is where Ada Blackjack did something incredible."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "She taught herself to survive."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She practiced with the rifle until she could hit what she aimed at.",
+    "She started shooting birds for food."
+   ],
+   "bg": "tundra",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "point",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "At first she was so afraid of the gun that her hands shook.",
+    "She kept going out anyway."
+   ],
+   "bg": "tundra",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "scared",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She set traps and caught Arctic foxes, for food and for their fur."
+   ],
+   "bg": "tundra",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She climbed down the cliffs to collect bird eggs."
+   ],
+   "bg": "cliffs",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "climb",
+     "x": 960,
+     "y": 900,
+     "face": "scared",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "She built herself a small boat frame out of driftwood and canvas, so she could hunt seals on the water."
+   ],
+   "bg": "spring",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "kneel",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She sewed. She cooked. She kept the fire going.",
+    "Every skill she had learned in that mission school, she now used to stay alive."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sitground",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cat": {
+    "x": 1200,
+    "y": 1040
+   },
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And she started keeping a diary.",
+    "Some of it she typed on the expedition's typewriter."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral",
+     "parka": true,
+     "hold": "paper"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She wrote about her son. She wrote her prayers.",
+    "She wrote down every day she was still alive."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "sad",
+     "parka": true,
+     "hold": "paper"
+    }
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "At night, the wind screamed against the tent, and she lay awake listening for footsteps.",
+    "Because in the Arctic, the footsteps outside your tent might belong to a bear."
+   ],
+   "bg": "tent_inside",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "lie",
+     "x": 760,
+     "y": 960,
+     "face": "scared",
+     "parka": true
+    }
+   ],
+   "fx": [
+    "dark"
+   ],
+   "cam": "slow",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Then, one day, she saw them.",
+    "A polar bear, and its cub, coming across the ice."
+   ],
+   "bg": "ice_bear",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "shock",
+     "parka": true,
+     "size": 0.8
+    }
+   ],
+   "cam": "in",
+   "chapter": "The bear",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "A polar bear is the biggest land predator on Earth.",
+    "And this one was hungry, close, and getting closer."
+   ],
+   "bg": "ice_bear",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "scared",
+     "parka": true,
+     "hold": "rifle",
+     "size": 0.8
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Ada fired a shot, to scare it away."
+   ],
+   "bg": "ice_bear",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "point",
+     "x": 600,
+     "y": 1040,
+     "face": "scared",
+     "parka": true,
+     "hold": "rifle",
+     "size": 0.8
+    }
+   ],
+   "cam": "shake",
+   "hit": "boom"
+  },
+  {
+   "lines": [
+    "The bears turned, and went back out onto the ice."
+   ],
+   "bg": "ice_bear",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "neutral",
+     "parka": true,
+     "hold": "rifle",
+     "size": 0.8
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "After that, she built a lookout platform up high, so she could watch for bears coming.",
+    "And she kept the rifle next to her, always."
+   ],
+   "bg": "lookout",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 900,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Day after day after day.",
+    "Alone, except for Vic the cat."
+   ],
+   "bg": "spring",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "sitground",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cat": {
+    "x": 1200,
+    "y": 1040
+   },
+   "cam": "slow",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "Then, on a morning in August 1923, Ada looked out to sea."
+   ],
+   "bg": "lookout",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 900,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cam": "slow",
+   "chapter": "The ship",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "And there was a ship.",
+    "Pushing through the ice, toward her island."
+   ],
+   "bg": "ship_rescue",
+   "cam": "in",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "It was a rescue ship, sent to find the expedition.",
+    "When the crew came ashore, they expected to find five people."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "noice",
+     "pose": "walk",
+     "x": 1300,
+     "y": 1040,
+     "face": "neutral"
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "cry",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "They found one."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "cry",
+     "parka": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "The rescuers could hardly believe what they saw.",
+    "Her camp was clean and organized. She had food stored. Fox skins drying."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "noice",
+     "pose": "stand",
+     "x": 1300,
+     "y": 1040,
+     "face": "shock"
+    },
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "neutral",
+     "parka": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Ada Blackjack. Alone. Alive.",
+    "With her rifle, her diary, and a cat."
+   ],
+   "bg": "shore",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cat": {
+    "x": 1200,
+    "y": 1040
+   },
+   "cam": "slow",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "She had survived almost two years on Wrangel Island, the last two months completely alone."
+   ],
+   "visual": {
+    "type": "grid",
+    "total": 5,
+    "red": 4,
+    "label": "five went to the island, one came back"
+   }
+  },
+  {
+   "lines": [
+    "When she got back, the newspapers went wild.",
+    "They called her the female Robinson Crusoe."
+   ],
+   "bg": "newsroom",
+   "cam": "slow",
+   "chapter": "The story they told about her"
+  },
+  {
+   "lines": [
+    "But then something ugly happened.",
+    "Some people started saying she had let Lorne Knight die. That she had not cared for him."
+   ],
+   "bg": "newsroom",
+   "cam": "in",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "It wasn't true.",
+    "The diaries from those months showed how hard she had worked to keep him alive."
+   ],
+   "bg": "newsroom",
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Ada didn't fight back in the newspapers.",
+    "She didn't want fame. She just wanted to go home."
+   ],
+   "bg": "nome",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "With the money she earned, she did the thing she had gone to the Arctic for in the first place."
+   ],
+   "bg": "seattle",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 760,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "boy",
+     "pose": "walk",
+     "x": 1000,
+     "y": 1040,
+     "face": "happy",
+     "size": 0.6
+    }
+   ],
+   "cam": "right",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "She took her son to Seattle, to get his tuberculosis treated."
+   ],
+   "bg": "seattle",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 760,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "boy",
+     "pose": "stand",
+     "x": 1000,
+     "y": 1040,
+     "face": "happy",
+     "size": 0.6
+    }
+   ],
+   "cam": "in",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "Ada Blackjack lived to be eighty five years old.",
+    "She died in Alaska in 1983, and for most of her life, almost nobody knew her name."
+   ],
+   "bg": "alaska_home",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "old": true
+    }
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Think about who was supposed to survive on that island.",
+    "Four young men, explorers, hunters, with rifles and plans."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "crawford",
+     "pose": "stand",
+     "x": 560,
+     "y": 1040,
+     "face": "neutral",
+     "glasses": true
+    },
+    {
+     "who": "knight",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral"
+    },
+    {
+     "who": "maurer",
+     "pose": "stand",
+     "x": 1080,
+     "y": 1040,
+     "face": "neutral"
+    },
+    {
+     "who": "galle",
+     "pose": "stand",
+     "x": 1340,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "fx": [
+    "dark"
+   ],
+   "cam": "slow",
+   "chapter": "Why she survived"
+  },
+  {
+   "lines": [
+    "And who did.",
+    "A scared young mother who had never hunted, never fired a gun."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "She wasn't the strongest. She wasn't the toughest.",
+    "But she had a reason to come home."
+   ],
+   "bg": "camp",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "in",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "And when she didn't know how to do something, she didn't wait for someone to save her.",
+    "She learned it."
+   ],
+   "bg": "spring",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "point",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true,
+     "hold": "rifle"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "So if you feel like you're not ready, not strong enough, not the kind of person who wins.",
+    "Remember Ada."
+   ],
+   "bg": "spring",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "parka": true
+    }
+   ],
+   "cat": {
+    "x": 1200,
+    "y": 1040
+   },
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Find your reason.",
+    "Then learn the rest on the way."
+   ],
+   "bg": "spring",
+   "figs": [
+    {
+     "who": "ada",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "parka": true
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "If you liked this story, watch the next one.",
+    "A sailor survives one hundred and thirty three days alone on a tiny raft in the middle of the ocean."
+   ],
+   "bg": "sea_day",
+   "cam": "slow",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "It's linked on the screen, and in the description."
+   ],
+   "bg": "sea_day",
+   "cam": "in"
+  }
+ ]
+}

@@ -13,9 +13,11 @@ const FPS = 30;
 const RED = '#FF3348';
 const INK = '#1e1a17';
 
-export type MapSpec = {stage: 'home' | 'flight' | 'crash' | 'route'; progress?: number; from?: number};
+export type MapSpec = {stage?: 'home' | 'flight' | 'crash' | 'route'; progress?: number; from?: number;
+  pins?: [number, number, string][]; path?: [number, number][]; bg?: string};
 export type TScene = {s: number; e: number; bg?: string; figs?: ToonFig[]; fx?: string[]; cam?: string; day?: number; map?: MapSpec;
-  visual?: SVisual; chapter?: {n: number; title: string}; card?: {big: string; small?: string; red?: boolean}; seats?: {x: number; y: number; size?: number; rot?: number}[]; canoe?: {x: number; y: number; size?: number}};
+  visual?: SVisual; chapter?: {n: number; title: string}; card?: {big: string; small?: string; red?: boolean}; seats?: {x: number; y: number; size?: number; rot?: number}[]; canoe?: {x: number; y: number; size?: number};
+  rope?: [number, number, number, number][]; raft?: {x: number; y: number; size?: number}; cat?: {x: number; y: number; size?: number}};
 export type LongToonProps = {durationSec: number; voice: string; words: Word[]; scenes: TScene[]; fadeIn?: number; subs?: boolean};
 
 // ---------- weather / light ----------
@@ -42,6 +44,12 @@ const Fx: React.FC<{fx: string[]}> = ({fx}) => {
         return <rect key={i} x={x} y={y} width={18 + 30 * random(`dw${i}`)} height={10 + 14 * random(`dh${i}`)} fill={i % 3 ? '#e9e6df' : '#9aa0a6'} stroke={INK} strokeWidth={3}
           transform={`rotate(${f * (5 + i)} ${x} ${y})`} />;
       })}</svg>}
+      {has('snow') && <svg width={1920} height={1080} style={{position: 'absolute'}}>
+        {new Array(140).fill(0).map((_, i) => {
+          const sp = 3 + 5 * random(`sv${i}`), x = (random(`sx${i}`) * 2100 + f * (6 + 4 * random(`sw${i}`)) + 30 * Math.sin(t * 1.5 + i)) % 2100 - 90;
+          const y = ((random(`sy${i}`) * 1200 + f * sp) % 1200) - 60;
+          return <circle key={i} cx={x} cy={y} r={2 + 3.5 * random(`sr${i}`)} fill="#fff" opacity={0.75} />;
+        })}</svg>}
       {has('fireflies') && <svg width={1920} height={1080} style={{position: 'absolute'}}>{new Array(26).fill(0).map((_, i) =>
         <circle key={i} cx={random(`fx${i}`) * 1920 + 30 * Math.sin(t + i)} cy={300 + random(`fy${i}`) * 600 + 20 * Math.cos(t * 0.7 + i)} r={4}
           fill="#f6f2a0" opacity={0.4 + 0.4 * Math.sin(t * 3 + i)} />)}</svg>}
@@ -113,8 +121,67 @@ const DayBadge: React.FC<{day: number}> = ({day}) => (
   </div>
 );
 
+// generic story map: a painted (text-free) map background + pins with labels + an animated route
+const CustomMap: React.FC<{m: MapSpec; bg?: string; len: number}> = ({m, bg, len}) => {
+  const f = useCurrentFrame();
+  const path = m.path || [];
+  const d = path.map((p, i) => `${i ? 'L' : 'M'} ${p[0]} ${p[1]}`).join(' ');
+  const pr = interpolate(f, [10, Math.max(11, len - 10)], [m.from ?? 0, m.progress ?? 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const lab = (x: number, y: number, s: string) => <text x={x} y={y} fontFamily="Inter" fontWeight={800} fontSize={40} fill={INK} stroke="#f4ead2" strokeWidth={9} paintOrder="stroke" letterSpacing={3} textAnchor="middle">{s}</text>;
+  return (
+    <AbsoluteFill style={{background: '#d9c9a0'}}>
+      {bg && <Img src={staticFile(bg)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
+      <svg width={1920} height={1080} style={{position: 'absolute'}}>
+        {d && <path d={d} fill="none" stroke={INK} strokeWidth={6} strokeDasharray="16 14" opacity={0.45} />}
+        {d && <path d={d} fill="none" stroke={RED} strokeWidth={9} pathLength={1} strokeDasharray={`${pr} 1`} strokeLinecap="round" />}
+        {(m.pins || []).map(([x, y, s], i) => {
+          const p = spring({frame: f - 6 - i * 12, fps: FPS, config: {damping: 12}});
+          return <g key={i} transform={`translate(${x} ${y}) scale(${p})`}><circle r={16} fill={RED} stroke={INK} strokeWidth={5} />{lab(0, -34, s)}</g>;
+        })}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+const Rope: React.FC<{r: [number, number, number, number]}> = ({r}) => {
+  const f = useCurrentFrame();
+  const [x1, y1, x2, y2] = r, sag = 10 * Math.sin(f / 20), mx = (x1 + x2) / 2 + sag, my = (y1 + y2) / 2 + Math.abs(x2 - x1) * 0.06;
+  const dd = `M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`;
+  return <g fill="none" strokeLinecap="round"><path d={dd} stroke={INK} strokeWidth={13} /><path d={dd} stroke="#e0a23a" strokeWidth={7} /><path d={dd} stroke="#a8641e" strokeWidth={7} strokeDasharray="6 10" /></g>;
+};
+
+const Raft: React.FC<{x: number; y: number; size?: number}> = ({x, y, size = 1}) => {
+  const f = useCurrentFrame();
+  const by = 6 * Math.sin(f / 18), rot = 2 * Math.sin(f / 25);
+  return (
+    <g transform={`translate(${x} ${y + by}) rotate(${rot}) scale(${size})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
+      <path d="M -300 0 L 300 0 L 280 40 L -280 40 Z" fill="#8a6a44" />
+      {[-240, -160, -80, 0, 80, 160, 240].map((px) => <path key={px} d={`M ${px} 0 L ${px - 6} 40`} strokeWidth={3} />)}
+      <path d="M -300 0 L 300 0" stroke="#b08a5a" strokeWidth={10} />
+      <path d={`M -360 40 q 40 -14 80 0 t 80 0 t 80 0 M 200 44 q 40 -14 80 0 t 80 0 t 80 0`} fill="none" stroke="#e8f2f8" strokeWidth={5} opacity={0.8} />
+    </g>
+  );
+};
+
+const Cat: React.FC<{x: number; y: number; size?: number}> = ({x, y, size = 1}) => {
+  const f = useCurrentFrame();
+  const tail = 12 * Math.sin(f / 9);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${size * 1.2})`} stroke={INK} strokeWidth={4} strokeLinejoin="round" strokeLinecap="round">
+      <path d={`M 40 -30 Q 70 ${-50 + tail} 66 ${-80 + tail}`} fill="none" stroke="#e9e1d2" strokeWidth={12} /><path d={`M 40 -30 Q 70 ${-50 + tail} 66 ${-80 + tail}`} fill="none" strokeWidth={3} />
+      <ellipse cx={10} cy={-30} rx={44} ry={30} fill="#e9e1d2" />
+      <circle cx={-34} cy={-62} r={26} fill="#e9e1d2" />
+      <path d="M -54 -80 L -52 -104 L -36 -86 M -26 -86 L -14 -104 L -12 -80" fill="#e9e1d2" />
+      <circle cx={-42} cy={-64} r={3.5} fill={INK} /><circle cx={-26} cy={-64} r={3.5} fill={INK} />
+      <path d="M -36 -54 l 2 3 l 2 -3" fill="none" strokeWidth={2.5} />
+      <path d="M -20 -2 L -20 0 M 30 -2 L 30 0" strokeWidth={10} stroke="#e9e1d2" />
+    </g>
+  );
+};
+
 const SceneView: React.FC<{sc: TScene; len: number; idx: number}> = ({sc, len, idx}) => {
   const f = useCurrentFrame();
+  if (sc.map && (sc.map.pins || sc.map.path)) return <CustomMap m={sc.map} bg={sc.bg} len={len} />;
   if (sc.map) return <MapView m={sc.map} len={len} />;
   const cam = sc.cam || (idx % 2 ? 'in' : 'out');
   const p = interpolate(f, [0, len], [0, 1]);
@@ -131,8 +198,11 @@ const SceneView: React.FC<{sc: TScene; len: number; idx: number}> = ({sc, len, i
       {sc.bg ? <Img src={staticFile(sc.bg)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: (sc.fx || []).includes('blur') ? 'blur(9px)' : undefined}} /> : <AbsoluteFill style={{background: '#0b0b0b'}} />}
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
         {(sc.seats || []).map((s, i) => <SeatRow key={i} {...s} />)}
+        {(sc.rope || []).map((r, i) => <Rope key={`r${i}`} r={r} />)}
+        {sc.raft && <Raft {...sc.raft} />}
         {(sc.figs || []).map((fg, i) => <Toon key={i} f={fg} />)}
         {sc.canoe && <Canoe {...sc.canoe} />}
+        {sc.cat && <Cat {...sc.cat} />}
       </svg>
       <Fx fx={sc.fx || []} />
       {sc.visual && sc.visual.type !== 'scene' && <AbsoluteFill style={{background: 'rgba(0,0,0,.72)'}}>

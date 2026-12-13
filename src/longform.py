@@ -80,6 +80,8 @@ def _thumbnail(sc, scenes, job, vid):
 def build_long(script_path):
     t0 = time.time()
     sc = load_script(script_path); vid = sc["id"]
+    if sc.get("trailer_of"):
+        sc = trailer_script(sc)
     job = ROOT / "out" / "jobs" / vid
     shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
 
@@ -237,7 +239,7 @@ def _release_files(vid, job, prefix):
     return got
 
 
-TOON_KEYS = ("figs", "fx", "cam", "day", "map", "visual", "card", "seats", "canoe")
+TOON_KEYS = ("figs", "fx", "cam", "day", "map", "visual", "card", "seats", "canoe", "rope", "raft", "cat")
 
 
 def toon_row(s, have):
@@ -269,8 +271,24 @@ def _toon_thumbnail(sc, job, vid, have):
         return None
 
 
+def trailer_script(t):
+    """A trailer Short (docs/YOUTUBE.md): scenes [from, to) of a long toon script, plus one spoken call to action,
+    rendered vertically (TrailerToon) with the hook on top and big captions."""
+    p = json.loads((ROOT / "scripts" / "long" / f"{t['trailer_of']}.json").read_text(encoding="utf-8"))
+    scenes = [dict(x) for a, b in (t.get("ranges") or [[t["from"], t["to"]]]) for x in p["scenes"][a:b]]
+    for x in scenes:
+        x.pop("chapter", None)
+    if scenes and not scenes[0].get("music"): scenes[0]["music"] = "on"
+    end = dict(t.get("end_scene") or {"bg": p["thumb"]["scene"]["bg"], "figs": p["thumb"]["scene"].get("figs", [])})
+    end.update({"lines": t["end_lines"], "music": "swell", "cam": "in"})
+    out = {k: v for k, v in p.items() if k not in ("scenes", "thumb", "youtube", "post_on")}
+    out.update({"id": t["id"], "scenes": scenes + [end], "vertical": True, "hook": t["hook"], "bg_from": p["id"],
+                "fade_in": 0.2, "youtube": t["youtube"], "trailer_of": t["trailer_of"]})
+    return out
+
+
 def _build_toon(sc, job, vid, duration, scene_times, words, t0):
-    have = _release_files(vid, job, "bg-")
+    have = _release_files(sc.get("bg_from", vid), job, "bg-")
     scenes, n_ch = [], 0
     for i, s in enumerate(sc["scenes"]):
         st = 0.0 if i == 0 else scene_times[i][0]
@@ -280,8 +298,16 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
             n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
         scenes.append(row)
     props = {"durationSec": round(duration, 3), "voice": "mix.wav", "words": words, "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
-    (job / "props.json").write_text(json.dumps(props))
     out = ROOT / "out" / f"{vid}.mp4"
+    if sc.get("vertical"):
+        props.update(hook=sc.get("hook", ""), cta=sc.get("cta", "FULL STORY ON OUR CHANNEL"))
+        (job / "props.json").write_text(json.dumps(props))
+        _remotion(["render", "src/index.ts", "TrailerToon", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
+                   "--codec=h264", "--crf=19", "--concurrency=100%"])
+        loudness(out)
+        print(f"[{vid}] trailer done -> {out} ({duration:.0f}s video, {time.time()-t0:.0f}s total)")
+        return out
+    (job / "props.json").write_text(json.dumps(props))
     _remotion(["render", "src/index.ts", "LongToon", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
                "--codec=h264", "--crf=20", "--concurrency=100%"])
     loudness(out)

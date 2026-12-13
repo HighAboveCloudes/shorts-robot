@@ -20,6 +20,12 @@ def publish_youtube(p, sc, vid, video, rules, rec):
     kind = "L-" if vid.startswith("L-") else "S-" if vid.startswith("S-") else "short"
     chap = ROOT / "out" / "jobs" / vid / "chapters.txt"
     desc = y["description"].replace("{chapters}", chap.read_text() if chap.exists() else "").rstrip()
+    posted = json.loads(LOG.read_text()) if LOG.exists() else {}
+    def url(other):   # link to another of our videos, once it is posted
+        r = posted.get(other or "", {}); v = r.get("youtube_long") or r.get("youtube")
+        return f"https://www.youtube.com/watch?v={v}" if v else ""
+    desc = desc.replace("{next}", url(y.get("next"))).replace("{long}", url(sc.get("trailer_of")))
+    desc = "\n".join(l for l in desc.split("\n") if not l.rstrip().endswith(":") or not l.strip())
     pl_id = None
     pl = rules.get("playlists", {}).get(kind)
     if pl:
@@ -87,10 +93,12 @@ def main():
         free = [q for q in (longs if p == "youtube_long" else queue) if not posted.get(q.stem, {}).get(p)]
         return next((q for q in free if dated[q] == today), None) or next((q for q in free if not dated[q]), None)
     plan = {}  # script path -> platforms to post it to
+    empty = []
     for p in platforms:
         nxt = pick(p)
         if nxt is None:
             print(f"QUEUE EMPTY for {p}: no script waiting. Add more to scripts/queue.")
+            if p != "youtube_long": empty.append(p)   # long videos are not daily: an empty day is fine
             continue
         plan.setdefault(nxt, []).append(p)
     if dry:  # a test run builds one video only
@@ -101,7 +109,7 @@ def main():
         else:
             plan = dict(list(plan.items())[:1]) or ({queue[-1]: []} if queue else {})
     if not plan:
-        return 1 if platforms else 0
+        return 1 if empty else 0
 
     import build
     failed = False

@@ -1,0 +1,32 @@
+{
+ "id": "T-L005",
+ "style": "long",
+ "render": "toon",
+ "trailer_of": "L-005",
+ "ranges": [
+  [
+   0,
+   6
+  ]
+ ],
+ "post_on": "2026-12-17",
+ "hook": "HIS BEST FRIEND HAD TO CUT THE ROPE",
+ "end_lines": [
+  "He cut the rope.",
+  "And what happened next is one of the greatest survival stories ever told.",
+  "Watch the full story on our channel."
+ ],
+ "youtube": {
+  "title": "His Best Friend Had to Cut the Rope",
+  "tags": [
+   "touching the void",
+   "joe simpson",
+   "true story",
+   "survival story",
+   "mountaineering"
+  ],
+  "ai_realistic": false,
+  "description": "True story, illustrated. Watch the full story on our channel: {long}\n#truestory #survival #shorts",
+  "comment": "Would you have made it? Full story on the channel. 👇"
+ }
+}

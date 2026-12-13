@@ -1,0 +1,36 @@
+{
+ "id": "T-L004",
+ "style": "long",
+ "render": "toon",
+ "trailer_of": "L-004",
+ "ranges": [
+  [
+   0,
+   2
+  ],
+  [
+   3,
+   9
+  ]
+ ],
+ "post_on": "2026-12-15",
+ "hook": "SHE FELL 3 KM FROM THE SKY",
+ "end_lines": [
+  "She was seventeen, alone, and hurt.",
+  "And she had one rule that would save her life.",
+  "Her full story is on our channel."
+ ],
+ "youtube": {
+  "title": "She Fell 3 km From the Sky and Woke Up in the Jungle",
+  "tags": [
+   "juliane koepcke",
+   "true story",
+   "survival story",
+   "plane crash survivor",
+   "amazon"
+  ],
+  "ai_realistic": false,
+  "description": "True story, illustrated. Watch the full story on our channel: {long}\n#truestory #survival #shorts",
+  "comment": "Would you have made it? Full story on the channel. 👇"
+ }
+}
