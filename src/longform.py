@@ -31,9 +31,9 @@ def _ai_clips(vid, job):
     repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
     try:
         req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}")
-    if os.environ.get("GITHUB_TOKEN"):   # logged-in calls avoid the 60-per-hour anonymous limit
-        req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
-    with urllib.request.urlopen(req, timeout=30) as r:
+        if os.environ.get("GITHUB_TOKEN"):   # logged-in calls avoid the 60-per-hour anonymous limit
+            req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+        with urllib.request.urlopen(req, timeout=30) as r:
             assets = json.loads(r.read()).get("assets", [])
     except Exception as e:
         print(f"[{vid}] no AI clips release ({e})"); return {}
