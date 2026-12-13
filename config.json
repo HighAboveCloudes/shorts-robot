@@ -3,7 +3,6 @@
   "voice": "am_onyx",
   "post_to": [
     "youtube",
-    "instagram",
     "youtube_long"
   ],
   "pause": false,
