@@ -2346,25 +2346,25 @@
    "figs": [
     {
      "who": "worker1",
-     "pose": "sit",
-     "x": 620,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 560,
+     "y": 930,
      "face": "neutral"
     },
     {
      "who": "juliane",
-     "pose": "sit",
-     "x": 960,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 900,
+     "y": 930,
      "face": "sad",
      "torn": true,
      "sling": true
     },
     {
      "who": "worker2",
-     "pose": "sit",
-     "x": 1300,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 1240,
+     "y": 930,
      "face": "neutral"
     }
    ],
@@ -2375,7 +2375,7 @@
    "day": 10,
    "canoe": {
     "x": 960,
-    "y": 975
+    "y": 960
    }
   },
   {
@@ -2386,25 +2386,25 @@
    "figs": [
     {
      "who": "worker1",
-     "pose": "sit",
-     "x": 620,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 560,
+     "y": 930,
      "face": "neutral"
     },
     {
      "who": "juliane",
-     "pose": "sit",
-     "x": 960,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 900,
+     "y": 930,
      "face": "sad",
      "torn": true,
      "sling": true
     },
     {
      "who": "worker2",
-     "pose": "sit",
-     "x": 1300,
-     "y": 1000,
+     "pose": "sitground",
+     "x": 1240,
+     "y": 930,
      "face": "neutral"
     }
    ],
@@ -2415,7 +2415,7 @@
    "day": 10,
    "canoe": {
     "x": 960,
-    "y": 975
+    "y": 960
    }
   },
   {
