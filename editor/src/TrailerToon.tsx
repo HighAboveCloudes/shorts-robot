@@ -47,9 +47,9 @@ export const TrailerToon: React.FC<TrailerProps> = (p) => {
   return (
     <AbsoluteFill style={{background: '#0b0b0d'}}>
       {cur && cur.bg && <Img src={staticFile(cur.bg)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(28px) brightness(.38)', transform: 'scale(1.15)'}} />}
-      <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center', padding: '0 50px', transform: `scale(${0.9 + 0.1 * pop})`}}>
+      <div style={{position: 'absolute', top: 170, width: '100%', textAlign: 'center', padding: '0 40px', transform: `scale(${0.9 + 0.1 * pop})`}}>
         <div style={{display: 'inline-block', background: RED, color: '#fff', fontFamily: 'Inter', fontWeight: 800, fontSize: 38, letterSpacing: 4, padding: '8px 22px', borderRadius: 10, marginBottom: 26}}>TRUE STORY</div>
-        <div style={{fontFamily: 'Anton', fontSize: 100, lineHeight: 1.05, color: '#fff', textTransform: 'uppercase', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textShadow: '0 6px 20px rgba(0,0,0,.8)'}}>
+        <div style={{fontFamily: 'Anton', fontSize: 112, lineHeight: 1.05, color: '#fff', textTransform: 'uppercase', textWrap: 'balance' as React.CSSProperties['textWrap'], WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', textShadow: '0 6px 20px rgba(0,0,0,.8)'}}>
           {words.map((w, i) => <span key={i} style={{color: i >= words.length - 2 ? GOLD : '#fff'}}>{w} </span>)}
         </div>
       </div>
