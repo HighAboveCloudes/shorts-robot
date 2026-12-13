@@ -80,11 +80,11 @@ const Seats: React.FC = () => (
 const Figure: React.FC<{f: Fig}> = ({f}) => {
   const fr = useCurrentFrame();
   const t = fr / FPS + (f.x || 0) / 300;
-  const s = f.size || 1;
+  const s = (f.size || 1) * 1.3;
   const cx = W / 2 + (f.x || 0), base = FLOOR + (f.y || 0);
   const pose = f.pose || 'stand';
   let tr = `translate(${cx - 100 * s} ${base - 370 * s}) scale(${f.flip ? -s : s} ${s})${f.flip ? ' translate(-200 0)' : ''}`;
-  if (pose === 'lie') tr = `translate(${cx + 230 * s} ${base - 40 * s}) rotate(-90) scale(${s})`;
+  if (pose === 'lie') tr = `translate(${cx - 200 * s} ${base + 75 * s}) rotate(-90) scale(${s})`;
   if (pose === 'fall') {
     const rot = (fr * 2.2) % 360;
     tr = `translate(${cx} ${base - 330 + 10 * Math.sin(t * 2)}) rotate(${rot}) scale(${0.8 * s}) translate(-100 -230)`;
@@ -288,7 +288,7 @@ export const LongStick: React.FC<LongStickProps> = (p) => {
     <AbsoluteFill style={{background: '#000'}}>
       <Stage />
       {p.scenes.map((sc, i) => {
-        const len = Math.max(1, Math.round((sc.e - sc.s) * FPS));
+        const len = Math.max(1, Math.round(sc.e * FPS) - Math.round(sc.s * FPS));
         return (
           <Sequence key={i} from={Math.round(sc.s * FPS)} durationInFrames={len}>
             {!sc.card && <SceneView sc={sc} len={len} idx={i} />}
