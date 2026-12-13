@@ -6,6 +6,7 @@ import {useCurrentFrame} from 'remotion';
 const FPS = 30;
 const INK = '#1e1a17';
 const SKIN = '#fbecd9';
+export const K = 1.3; // global character scale
 
 export type Face = 'neutral' | 'happy' | 'scared' | 'pain' | 'determined' | 'sad' | 'sleep' | 'shock' | 'cry';
 export type Pose = 'stand' | 'walk' | 'wade' | 'sit' | 'sitground' | 'kneel' | 'lie' | 'fall' | 'point' | 'wave' | 'holdhead' | 'reach' | 'graduate';
@@ -107,8 +108,8 @@ const Held: React.FC<{what: NonNullable<ToonFig['hold']>; x: number; y: number}>
 };
 
 // one airline seat row (three seats), local origin at floor centre, drawn behind the character
-export const SeatRow: React.FC<{x: number; y: number; size?: number; rot?: number; torn?: boolean}> = ({x, y, size = 1, rot = 0, torn}) => (
-  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${size})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
+export const SeatRow: React.FC<{x: number; y: number; size?: number; rot?: number; torn?: boolean; inner?: boolean}> = ({x, y, size = 1, rot = 0, torn, inner}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${inner ? size : size * K})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     {[-1, 0, 1].map((i) => <g key={i} transform={`translate(${i * 150} 0)`}>
       <path d="M -40 -250 Q -44 -280 -20 -284 L 40 -284 Q 58 -280 54 -250 L 46 -120 L -34 -120 Z" fill={torn ? '#7a6658' : '#8f5a3c'} />
       <path d="M -52 -120 L 70 -120 Q 78 -100 64 -90 L -44 -90 Q -58 -100 -52 -120 Z" fill={torn ? '#6a5848' : '#7a4a30'} />
@@ -124,7 +125,7 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
   const l = LOOKS[f.who];
   const pose = f.pose || 'stand';
   const face = f.face || 'neutral';
-  const s = (f.size || 1);
+  const s = (f.size || 1) * K;
   const moving = !f.still;
   const walking = pose === 'walk' || pose === 'wade';
   const sw = walking ? (pose === 'wade' ? 16 : 28) * Math.sin(t * (pose === 'wade' ? 4.2 : 7.5)) : 0;
@@ -199,17 +200,23 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
   let tr = `translate(${f.x} ${f.y + bob}) scale(${f.flip ? -s : s} ${s})`;
   if (pose === 'lie') tr = `translate(${f.x + 200 * s} ${f.y - 70 * s}) rotate(-90) scale(${s})`;
   if (pose === 'fall') tr = `translate(${f.x} ${f.y + 12 * Math.sin(t * 2)}) rotate(${(fr * 1.8) % 360}) scale(${s}) translate(0 200)`;
+  const wl = f.y - 70 * s, cid = `wc${Math.round(f.x)}_${Math.round(f.y)}`;
   return (
     <g opacity={f.dim ? 0.55 : 1}>
       {pose !== 'fall' && pose !== 'lie' && !f.water && <ellipse cx={f.x} cy={f.y + 2} rx={70 * s} ry={13 * s} fill="rgba(0,0,0,.25)" />}
-      <g transform={tr}>
-        {(f.seat || pose === 'fall') && <SeatRow x={0} y={pose === 'fall' ? 0 : 0} size={0.95} torn={f.torn} />}
-        {body}
+      {f.water && <defs><clipPath id={cid}><rect x={f.x - 600} y={-3000} width={1200} height={wl + 3000} /></clipPath></defs>}
+      <g clipPath={f.water ? `url(#${cid})` : undefined}>
+        <g transform={tr}>
+          {(f.seat || pose === 'fall') && <SeatRow x={0} y={0} size={0.95} torn={f.torn} inner />}
+          {body}
+        </g>
       </g>
-      {f.water && <g>
-        <path d={`M ${f.x - 150 * s} ${f.y - 70 * s} ${new Array(13).fill(0).map((_, i) => `L ${f.x - 150 * s + i * 25 * s} ${f.y - 70 * s + 6 * Math.sin(i * 1.3 + t * 3)}`).join(' ')} L ${f.x + 150 * s} ${f.y + 30} L ${f.x - 150 * s} ${f.y + 30} Z`}
-          fill="#9b7a52" opacity={0.92} />
-        <path d={`M ${f.x - 120 * s} ${f.y - 66 * s} q ${30 * s} ${-10 * s} ${60 * s} 0 M ${f.x + 20 * s} ${f.y - 64 * s} q ${30 * s} ${-10 * s} ${60 * s} 0`} stroke="#d9c4a0" strokeWidth={4} fill="none" opacity={0.8} />
+      {f.water && <g fill="none" stroke="#efe3c8" strokeLinecap="round" opacity={0.85}>
+        {[0, 1, 2].map((k) => {
+          const ph = ((t * 0.8 + k / 3) % 1);
+          return <ellipse key={k} cx={f.x} cy={wl + 4} rx={(40 + 110 * ph) * s / K} ry={(8 + 18 * ph) * s / K} strokeWidth={4} opacity={1 - ph} />;
+        })}
+        <ellipse cx={f.x} cy={wl + 4} rx={36 * s / K} ry={8 * s / K} strokeWidth={5} />
       </g>}
     </g>
   );

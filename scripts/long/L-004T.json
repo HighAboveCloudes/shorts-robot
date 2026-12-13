@@ -1974,7 +1974,7 @@
      "who": "juliane",
      "pose": "point",
      "x": 260,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "torn": true,
      "sling": true
@@ -1993,7 +1993,7 @@
      "who": "juliane",
      "pose": "point",
      "x": 260,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "torn": true,
      "sling": true
@@ -2013,7 +2013,7 @@
      "who": "juliane",
      "pose": "stand",
      "x": 260,
-     "y": 1050,
+     "y": 990,
      "face": "sad",
      "torn": true,
      "sling": true
@@ -2193,7 +2193,7 @@
      "who": "worker1",
      "pose": "walk",
      "x": 1500,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "flip": true
     },
@@ -2201,7 +2201,7 @@
      "who": "worker2",
      "pose": "walk",
      "x": 1720,
-     "y": 1050,
+     "y": 990,
      "face": "neutral",
      "flip": true
     },
@@ -2209,7 +2209,7 @@
      "who": "juliane",
      "pose": "sitground",
      "x": 300,
-     "y": 1050,
+     "y": 990,
      "face": "scared",
      "torn": true,
      "sling": true
@@ -2228,7 +2228,7 @@
      "who": "worker1",
      "pose": "walk",
      "x": 1500,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "flip": true
     },
@@ -2236,7 +2236,7 @@
      "who": "worker2",
      "pose": "walk",
      "x": 1720,
-     "y": 1050,
+     "y": 990,
      "face": "neutral",
      "flip": true
     },
@@ -2244,7 +2244,7 @@
      "who": "juliane",
      "pose": "sitground",
      "x": 300,
-     "y": 1050,
+     "y": 990,
      "face": "scared",
      "torn": true,
      "sling": true
@@ -2264,7 +2264,7 @@
      "who": "juliane",
      "pose": "sitground",
      "x": 300,
-     "y": 1050,
+     "y": 990,
      "face": "sad",
      "torn": true,
      "sling": true
@@ -2273,7 +2273,7 @@
      "who": "worker1",
      "pose": "stand",
      "x": 1300,
-     "y": 1050,
+     "y": 990,
      "face": "sad",
      "flip": true
     },
@@ -2281,7 +2281,7 @@
      "who": "worker2",
      "pose": "stand",
      "x": 1520,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "flip": true
     },
@@ -2289,7 +2289,7 @@
      "who": "worker3",
      "pose": "stand",
      "x": 1740,
-     "y": 1050,
+     "y": 990,
      "face": "neutral",
      "flip": true
     }
@@ -2306,7 +2306,7 @@
      "who": "juliane",
      "pose": "sitground",
      "x": 300,
-     "y": 1050,
+     "y": 990,
      "face": "sad",
      "torn": true,
      "sling": true
@@ -2315,7 +2315,7 @@
      "who": "worker1",
      "pose": "stand",
      "x": 1300,
-     "y": 1050,
+     "y": 990,
      "face": "sad",
      "flip": true
     },
@@ -2323,7 +2323,7 @@
      "who": "worker2",
      "pose": "stand",
      "x": 1520,
-     "y": 1050,
+     "y": 990,
      "face": "shock",
      "flip": true
     },
@@ -2331,7 +2331,7 @@
      "who": "worker3",
      "pose": "stand",
      "x": 1740,
-     "y": 1050,
+     "y": 990,
      "face": "neutral",
      "flip": true
     }
