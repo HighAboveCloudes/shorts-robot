@@ -168,6 +168,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1696",
+        "likeCount": "56",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -308,6 +316,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "965",
+        "likeCount": "34",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
       }
     ]
   },
@@ -432,6 +448,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "546",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -540,6 +564,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1069",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -640,6 +672,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1055",
+        "likeCount": "12",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -732,6 +772,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1243",
+        "likeCount": "6",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -808,6 +856,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "498",
+        "likeCount": "8",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -876,6 +932,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1306",
+        "likeCount": "19",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -936,6 +1000,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1220",
+        "likeCount": "13",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -980,6 +1052,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "3"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1132",
+        "likeCount": "18",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "3"
       }
     ]
   },
@@ -1016,6 +1096,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "926",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -1044,6 +1132,14 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "1228",
+        "likeCount": "19",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
       }
     ]
   },
@@ -1051,6 +1147,26 @@
     "youtube": [
       {
         "at": "2026-12-13T14:26+00:00",
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "at": "2026-12-13T17:49+00:00",
+        "viewCount": "744",
+        "likeCount": "28",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ]
+  },
+  "x-007": {
+    "youtube": [
+      {
+        "at": "2026-12-13T17:49+00:00",
         "viewCount": "0",
         "likeCount": "0",
         "dislikeCount": "0",
