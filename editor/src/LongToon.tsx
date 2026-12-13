@@ -28,8 +28,8 @@ const Fx: React.FC<{fx: string[]}> = ({fx}) => {
   return (
     <>
       {has('dusk') && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,140,60,.25), rgba(80,30,60,.25))', mixBlendMode: 'multiply'}} />}
-      {has('dark') && <AbsoluteFill style={{background: 'rgba(20,30,50,.45)', mixBlendMode: 'multiply'}} />}
-      {has('night') && <AbsoluteFill style={{background: 'rgba(10,20,55,.72)', mixBlendMode: 'multiply'}} />}
+      {has('dark') && <AbsoluteFill style={{background: 'radial-gradient(ellipse 55% 60% at 50% 62%, rgba(120,135,160,.25), rgba(20,30,50,.55) 100%)', mixBlendMode: 'multiply'}} />}
+      {has('night') && <AbsoluteFill style={{background: 'radial-gradient(ellipse 55% 60% at 50% 62%, rgba(150,165,215,.55), rgba(10,20,55,.8) 100%)', mixBlendMode: 'multiply'}} />}  {/* moonlit centre keeps the characters readable */}
       {has('green') && <AbsoluteFill style={{background: 'rgba(60,120,60,.18)', mixBlendMode: 'multiply'}} />}
       {has('fog') && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,255,255,.0), rgba(230,235,230,.35) 60%, rgba(255,255,255,.1))'}} />}
       {(has('rain') || has('storm')) && <svg width={1920} height={1080} style={{position: 'absolute'}}>
