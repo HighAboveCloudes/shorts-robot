@@ -1,10 +1,10 @@
 {
  "id": "L-004",
  "style": "long",
- "voice": "am_onyx",
- "speed": 0.84,
- "sentence_gap": 0.8,
- "scene_gap": 1.0,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "sentence_gap": 0.65,
+ "scene_gap": 0.9,
  "music_seed": 41,
  "first_chapter": "Cold open",
  "fade_in": 1.2,
@@ -30,6 +30,8 @@
   "comment": "Would you have stayed by the wreck, or followed the water like Juliane? 👇"
  },
  "render": "toon",
+ "music": "warm",
+ "sfx": "soft",
  "thumb": {
   "scene": {
    "bg": "river_wade",
@@ -54,7 +56,8 @@
  "scenes": [
   {
    "lines": [
-    "She opens her eyes on the ground."
+    "Christmas morning, 1971.",
+    "Somewhere deep in the Amazon rainforest, a girl opens her eyes."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -77,11 +80,12 @@
      "y": 1030,
      "size": 1
     }
-   ]
+   ],
+   "music": "cut"
   },
   {
    "lines": [
-    "Above her there is no sky.",
+    "Above her, there is no sky.",
     "Only leaves.",
     "Layer after layer of them, so thick that the light comes through green."
    ],
@@ -93,9 +97,19 @@
   },
   {
    "lines": [
+    "It's quiet, except for the rain dripping from leaf to leaf, and the endless humming of insects."
+   ],
+   "bg": "canopy_top",
+   "fx": [
+    "fog"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
     "She is still strapped into her seat.",
     "It's a row of three.",
-    "The two seats next to her are empty."
+    "And the two seats next to her are empty."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -119,7 +133,7 @@
   },
   {
    "lines": [
-    "The last thing she remembers is sitting on a plane next to her mother."
+    "The last thing she remembers is sitting on a plane next to her mother, on their way home for Christmas."
    ],
    "bg": "cabin",
    "figs": [
@@ -195,6 +209,18 @@
   {
    "lines": [
     "Nobody knows she is alive.",
+    "Not her father.",
+    "Not the rescue teams."
+   ],
+   "bg": "canopy_top",
+   "fx": [
+    "searchplane"
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "Nobody.",
     "And in a forest this thick, nobody can see her from the air."
    ],
    "bg": "canopy_top",
@@ -205,7 +231,46 @@
   },
   {
    "lines": [
-    "This is the true story of Juliane Koepcke, and the eleven days it took her to walk out of the jungle."
+    "This is the true story of Juliane Koepcke."
+   ],
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "A seventeen-year-old girl who fell out of the sky, and the eleven days it took her to walk out of the jungle alone."
+   ],
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And the one simple rule that brought her home."
    ],
    "bg": "river_wade",
    "figs": [
@@ -225,8 +290,7 @@
   {
    "lines": [
     "Juliane was born in Lima, Peru, in 1954.",
-    "Her parents were German zoologists.",
-    "Her father studied birds and the rainforest."
+    "Her parents were German zoologists, and they loved nature more than almost anything."
    ],
    "bg": "lima_home",
    "figs": [
@@ -262,7 +326,69 @@
   },
   {
    "lines": [
-    "Her mother was an ornithologist too, and the two of them worked at the natural history museum in Lima."
+    "Her father studied the animals of the rainforest."
+   ],
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 760,
+     "y": 1020,
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "pose": "stand",
+     "x": 1040,
+     "y": 1020,
+     "face": "happy"
+    },
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 1260,
+     "y": 1020,
+     "face": "happy",
+     "size": 0.7,
+     "glasses": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Her mother was an ornithologist, a bird scientist, and the two of them worked at the natural history museum in Lima."
+   ],
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 760,
+     "y": 1020,
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "pose": "stand",
+     "x": 1040,
+     "y": 1020,
+     "face": "happy"
+    },
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 1260,
+     "y": 1020,
+     "face": "happy",
+     "size": 0.7,
+     "glasses": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    "So Juliane grew up surrounded by books, birds, and stories about the jungle."
    ],
    "bg": "lima_home",
    "figs": [
@@ -334,8 +460,8 @@
   },
   {
    "lines": [
-    "She learned which animals were dangerous and which only looked dangerous.",
-    "She learned how the forest sounds at night."
+    "She learned which animals were dangerous, and which only looked dangerous.",
+    "She learned what the forest sounds like at night."
    ],
    "bg": "station",
    "figs": [
@@ -360,8 +486,9 @@
   },
   {
    "lines": [
-    "And she learned something from her father that would later save her life.",
-    "We'll come back to that."
+    "And from her father, she learned one lesson that would one day save her life.",
+    "Hold on to that.",
+    "We'll come back to it."
    ],
    "bg": "station",
    "figs": [
@@ -404,7 +531,8 @@
   },
   {
    "lines": [
-    "On December 23rd, 1971, she graduated."
+    "On December 23rd, 1971, she graduated.",
+    "She was seventeen, and she couldn't wait to get home to the jungle for Christmas."
    ],
    "bg": "school_hall",
    "figs": [
@@ -480,6 +608,14 @@
   },
   {
    "lines": [
+    "A short trip over the mountains, about an hour in the air."
+   ],
+   "map": {
+    "stage": "flight"
+   }
+  },
+  {
+   "lines": [
     "Her father had warned them about that airline.",
     "It didn't have a good reputation."
    ],
@@ -519,9 +655,9 @@
   },
   {
    "lines": [
-    "92 people got on board.",
-    "Juliane took the window seat.",
-    "Her mother sat next to her."
+    "92 people got on board that day.",
+    "Families, children, people flying home for the holidays.",
+    "Juliane took the window seat."
    ],
    "bg": "cabin",
    "figs": [
@@ -552,10 +688,45 @@
   },
   {
    "lines": [
-    "The flight was supposed to be short."
+    "Her mother sat next to her.",
+    "For ninety-one of them, it would be their last flight."
+   ],
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "happy"
+    }
+   ],
+   "cam": "out",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ],
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "At first, everything was normal.",
+    "Juliane looked out of the window at the mountains, and then at the green forest far below."
    ],
    "bg": "airport",
    "cam": "right",
+   "music": "low",
    "card": {
     "big": "DECEMBER 24, 1971"
    },
@@ -564,8 +735,43 @@
   {
    "lines": [
     "But over the rainforest, the plane flew into a thunderstorm.",
-    "The cabin shook.",
-    "Bags fell out of the overhead bins."
+    "The cabin started to shake."
+   ],
+   "bg": "cabin_storm",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "scared",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "scared"
+    }
+   ],
+   "fx": [
+    "storm"
+   ],
+   "cam": "shake",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ],
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Bags and Christmas presents tumbled out of the overhead bins.",
+    "Outside the window, the sky flashed white."
    ],
    "bg": "cabin_storm",
    "figs": [
@@ -599,7 +805,9 @@
   },
   {
    "lines": [
-    "Outside the window, the sky flashed."
+    "Juliane saw a bright light on the wing.",
+    "And next to her, her mother said, very quietly: \"This is the end.",
+    "It's all over.\""
    ],
    "bg": "cabin_storm",
    "figs": [
@@ -639,7 +847,8 @@
    "fx": [
     "storm"
    ],
-   "cam": "shake"
+   "cam": "shake",
+   "hit": "thunder"
   },
   {
    "lines": [
@@ -858,11 +1067,14 @@
      "y": 1030,
      "size": 1
     }
-   ]
+   ],
+   "silence": true
   },
   {
    "lines": [
-    "When she wakes up, the first thing she does is take stock."
+    "When she wakes up, it is Christmas Day.",
+    "And the first thing she does is what a scientist's daughter would do.",
+    "She takes stock."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -957,7 +1169,8 @@
   },
   {
    "lines": [
-    "She has lost one of her sandals."
+    "She has lost one of her sandals.",
+    "One sandal, in a jungle full of thorns, snakes and insects."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -997,7 +1210,27 @@
   {
    "lines": [
     "She calls for her mother.",
+    "Again, and again.",
     "There is no answer."
+   ],
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wave",
+     "x": 960,
+     "y": 1010,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Only the rain."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -1057,7 +1290,7 @@
   },
   {
    "lines": [
-    "That bag of sweets will be her food."
+    "That little bag of sweets will be her only food."
    ],
    "bg": "jungle_floor",
    "figs": [
@@ -1213,7 +1446,7 @@
   },
   {
    "lines": [
-    "Because she remembered what her father had told her."
+    "Because she remembered what her father had told her, years before, back at Panguana."
    ],
    "bg": "station",
    "figs": [
@@ -1237,7 +1470,8 @@
    ],
    "fx": [
     "dusk"
-   ]
+   ],
+   "music": "on"
   },
   {
    "lines": [
@@ -1286,7 +1520,8 @@
     "plain": true,
     "from": 1,
     "label": "*one* rule: follow the water"
-   }
+   },
+   "music": "swell"
   },
   {
    "lines": [
@@ -1311,7 +1546,8 @@
   },
   {
    "lines": [
-    "She just needed to find water."
+    "She just needed to find water.",
+    "So she stood still, and she listened."
    ],
    "bg": "stream",
    "figs": [
@@ -1396,6 +1632,26 @@
   },
   {
    "lines": [
+    "She uses her one sandal to test the ground ahead of her, poking the mud for snakes."
+   ],
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "pain",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 3
+  },
+  {
+   "lines": [
     "Sometimes the bank is too thick with plants to walk on, so she walks in the water itself."
    ],
    "bg": "creek",
@@ -1434,7 +1690,8 @@
    "fx": [
     "searchplane"
    ],
-   "day": 3
+   "day": 3,
+   "music": "low"
   },
   {
    "lines": [
@@ -1478,7 +1735,8 @@
     }
    ],
    "cam": "in",
-   "day": 3
+   "day": 3,
+   "music": "on"
   },
   {
    "lines": [
@@ -1502,7 +1760,31 @@
   },
   {
    "lines": [
-    "Along the way, she comes across part of the wreckage, and the bodies of other passengers still strapped into their seats."
+    "Along the way, she hears the calls of king vultures.",
+    "She knows what that means."
+   ],
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "day": 3,
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "She comes across part of the wreckage, and the bodies of other passengers still strapped into their seats.",
+    "She stops at one of them."
    ],
    "bg": "wreck",
    "figs": [
@@ -1523,7 +1805,6 @@
   },
   {
    "lines": [
-    "She stops at one of them.",
     "She later said she had to check, to make sure the woman wasn't her mother."
    ],
    "bg": "wreck",
@@ -1563,7 +1844,8 @@
     "green"
    ],
    "cam": "slow",
-   "day": 3
+   "day": 3,
+   "music": "on"
   },
   {
    "lines": [
@@ -1607,9 +1889,32 @@
   },
   {
    "lines": [
-    "At night, she sleeps where she can, on the ground or on the bank.",
-    "The rainforest is never quiet.",
-    "Insects bite her constantly."
+    "At night, she sleeps wherever she can, on the ground or on a riverbank.",
+    "The rainforest is never quiet."
+   ],
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "lie",
+     "x": 820,
+     "y": 1020,
+     "face": "sleep",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "night",
+    "fireflies"
+   ],
+   "cam": "slow",
+   "day": 5,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "The rain is cold, and the insects bite her constantly."
    ],
    "bg": "riverbank",
    "figs": [
@@ -1632,7 +1937,31 @@
   },
   {
    "lines": [
-    "And in the morning, she gets up, and follows the water again."
+    "And alone in the dark, she listens to the forest, and waits for the morning."
+   ],
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "lie",
+     "x": 820,
+     "y": 1020,
+     "face": "sleep",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "night",
+    "fireflies"
+   ],
+   "cam": "slow",
+   "day": 5
+  },
+  {
+   "lines": [
+    "And in the morning, she gets up, and follows the water again.",
+    "But the hardest part was still ahead of her."
    ],
    "bg": "river",
    "figs": [
@@ -1650,11 +1979,12 @@
     "fog"
    ],
    "cam": "right",
-   "day": 5
+   "day": 5,
+   "music": "on"
   },
   {
    "lines": [
-    "By now, the sweets are gone."
+    "By now, the little bag of sweets is empty."
    ],
    "bg": "riverbank",
    "figs": [
@@ -1715,7 +2045,8 @@
     }
    ],
    "cam": "in",
-   "day": 7
+   "day": 7,
+   "music": "stop"
   },
   {
    "lines": [
@@ -1830,7 +2161,8 @@
     "stage": "route",
     "progress": 0.75,
     "from": 0.35
-   }
+   },
+   "music": "on"
   },
   {
    "lines": [
@@ -1871,7 +2203,8 @@
    "card": {
     "big": "“A BOUNDLESS FEELING OF ABANDONMENT”",
     "small": "Juliane Koepcke"
-   }
+   },
+   "music": "low"
   },
   {
    "lines": [
@@ -1918,7 +2251,8 @@
     "fog"
    ],
    "cam": "in",
-   "day": 8
+   "day": 8,
+   "music": "on"
   },
   {
    "lines": [
@@ -1969,9 +2303,9 @@
   },
   {
    "lines": [
-    "A shelter.",
-    "A simple open hut by the river, with a roof made of palm leaves.",
-    "Someone built this."
+    "First, a boat, pulled up on the riverbank.",
+    "Then a little path.",
+    "And at the end of the path, a shelter."
    ],
    "bg": "hut",
    "figs": [
@@ -1986,10 +2320,13 @@
     }
    ],
    "cam": "right",
-   "day": 9
+   "day": 9,
+   "music": "swell"
   },
   {
    "lines": [
+    "A simple open hut with a roof made of palm leaves.",
+    "Someone built this.",
     "People have been here."
    ],
    "bg": "hut",
@@ -2103,7 +2440,8 @@
     }
    ],
    "cam": "in",
-   "day": 9
+   "day": 9,
+   "music": "stop"
   },
   {
    "lines": [
@@ -2140,11 +2478,35 @@
      "sling": true
     }
    ],
-   "day": 9
+   "day": 9,
+   "music": "on"
   },
   {
    "lines": [
     "She is too weak to go on.",
+    "She even thinks about taking the boat, but she doesn't want to steal it."
+   ],
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "lie",
+     "x": 800,
+     "y": 1040,
+     "face": "sleep",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "slow",
+   "day": 9,
+   "music": "low"
+  },
+  {
+   "lines": [
     "So she stays at the shelter, and she rests."
    ],
    "bg": "hut_inside",
@@ -2167,7 +2529,8 @@
   },
   {
    "lines": [
-    "Hours later, she hears voices."
+    "Then she hears something she hasn't heard in more than a week.",
+    "Human voices."
    ],
    "bg": "hut_inside",
    "figs": [
@@ -2186,6 +2549,7 @@
    ],
    "cam": "in",
    "day": 10,
+   "music": "stop",
    "chapter": "Voices"
   },
   {
@@ -2221,7 +2585,8 @@
     }
    ],
    "cam": "left",
-   "day": 10
+   "day": 10,
+   "music": "swell"
   },
   {
    "lines": [
@@ -2260,7 +2625,50 @@
   },
   {
    "lines": [
-    "Her parents had made sure she spoke Spanish.",
+    "At first, the men are frightened.",
+    "They think she might be a water spirit from their legends."
+   ],
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 300,
+     "y": 990,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    },
+    {
+     "who": "worker1",
+     "pose": "stand",
+     "x": 1300,
+     "y": 990,
+     "face": "sad",
+     "flip": true
+    },
+    {
+     "who": "worker2",
+     "pose": "stand",
+     "x": 1520,
+     "y": 990,
+     "face": "shock",
+     "flip": true
+    },
+    {
+     "who": "worker3",
+     "pose": "stand",
+     "x": 1740,
+     "y": 990,
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "day": 10
+  },
+  {
+   "lines": [
+    "But her parents had made sure she spoke Spanish.",
     "So she is able to tell them who she is, and what happened."
    ],
    "bg": "hut",
@@ -2381,7 +2789,8 @@
    "canoe": {
     "x": 960,
     "y": 960
-   }
+   },
+   "music": "on"
   },
   {
    "lines": [
@@ -2448,7 +2857,8 @@
   },
   {
    "lines": [
-    "She made it out."
+    "She made it out.",
+    "And her father, who had waited and hoped for eleven long days, could finally hold his daughter again."
    ],
    "bg": "hospital",
    "figs": [
@@ -2463,7 +2873,8 @@
     }
    ],
    "cam": "slow",
-   "day": 11
+   "day": 11,
+   "music": "swell"
   },
   {
    "lines": [
@@ -2475,6 +2886,7 @@
     "red": 0,
     "label": "92 people on board"
    },
+   "music": "low",
    "chapter": "What happened after"
   },
   {
@@ -2502,7 +2914,8 @@
     "value": 14,
     "plain": true,
     "label": "survived the fall, but not the wait"
-   }
+   },
+   "music": "stop"
   },
   {
    "lines": [
@@ -2562,7 +2975,8 @@
      "glasses": true
     }
    ],
-   "cam": "in"
+   "cam": "in",
+   "music": "on"
   },
   {
    "lines": [
@@ -2696,7 +3110,8 @@
    "card": {
     "big": "“THE JUNGLE CAUGHT ME AND SAVED ME.”",
     "small": "Juliane Koepcke"
-   }
+   },
+   "music": "swell"
   },
   {
    "lines": [
@@ -2717,6 +3132,7 @@
     }
    ],
    "cam": "slow",
+   "music": "on",
    "chapter": "The lesson"
   },
   {
@@ -2788,7 +3204,8 @@
      "sling": true
     }
    ],
-   "cam": "in"
+   "cam": "in",
+   "music": "swell"
   },
   {
    "lines": [
@@ -2813,14 +3230,16 @@
   },
   {
    "lines": [
-    "If this story stayed with you, the next one is about 28 men trapped in the ice of Antarctica, with no radio and no rescue coming."
+    "If this story stayed with you, there's another one I think you'll love."
    ],
    "bg": "antarctic",
-   "cam": "slow"
+   "cam": "slow",
+   "music": "low"
   },
   {
    "lines": [
-    "It's on the screen now."
+    "It's about 28 men trapped in the ice of Antarctica, with no radio and no rescue coming.",
+    "You'll find it in the description."
    ],
    "bg": "antarctic",
    "cam": "slow"
