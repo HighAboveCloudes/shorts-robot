@@ -232,12 +232,14 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
     if (pose === 'sit') { hip = [0, -118]; legs = [[hip, [52, -112], [56, 0]], [hip, [44, -110], [40, 0]]]; }
     else if (pose === 'sitground' || pose === 'fish') { hip = [0, -22]; legs = [[hip, [60, -60], [110, -6]], [hip, [70, -40], [124, -4]]]; }
     else if (pose === 'kneel') { hip = [0, -84]; legs = [[hip, [36, -20], [-30, 0]], [hip, [56, -70], [60, 0]]]; }
-    else if (pose === 'hang') { const d = 6 * Math.sin(t * 1.3); legs = [[hip, [-18 + d, -64], [-26 + d, 0]], [hip, [20 + d, -60], [10 + d, -4]]]; }
+    else if (pose === 'hang') { const d = 6 * Math.sin(t * 1.3); legs = [[[-14, hip[1]], [-22 + d, -64], [-30 + d, 0]], [[14, hip[1]], [24 + d, -60], [14 + d, -4]]]; }
     else if (pose === 'climb') { const c = moving ? 10 * Math.sin(t * 2) : 0; legs = [[hip, [-46, -66 + c], [-40, 0 + c]], [hip, [44, -50 - c], [52, 6 - c]]]; }
     else {
       const a1 = 10 + sw, a2 = -10 - sw;
       const k1 = end(hip[0], hip[1], LEG / 2, a1), k2 = end(hip[0], hip[1], LEG / 2, a2);
-      legs = [[hip, k1, end(k1[0], k1[1], LEG / 2, a1 - Math.max(0, sw) * 0.6)], [hip, k2, end(k2[0], k2[1], LEG / 2, a2 + Math.max(0, -sw) * 0.6)]];
+      const h1: P2 = [hip[0] + 15, hip[1]], h2: P2 = [hip[0] - 15, hip[1]];
+      const q1 = end(h1[0], h1[1], LEG / 2, a1), q2 = end(h2[0], h2[1], LEG / 2, a2);
+      legs = [[h1, q1, end(q1[0], q1[1], LEG / 2, a1 - Math.max(0, sw) * 0.6)], [h2, q2, end(q2[0], q2[1], LEG / 2, a2 + Math.max(0, -sw) * 0.6)]];
     }
     sh = [hip[0], hip[1] - 112 + br];
     headC = [sh[0], sh[1] - 82];
@@ -247,17 +249,17 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
   const arm = (deg: number, bend: number, ox = 0): [P2, P2, P2] => {
     const o: P2 = [S0[0] + ox, S0[1]]; const e = end(o[0], o[1], 52, deg); return [o, e, end(e[0], e[1], 50, deg + bend)];
   };
-  let arms: [P2, P2, P2][] = [arm(28 - sw * 0.9, -6, -24), arm(-28 + sw * 0.9, 6, 24)];
-  if (pose === 'sit' || pose === 'sitground') arms = [arm(22, 40, -24), arm(-10, 50, 24)];
-  if (pose === 'fish') arms = [arm(22, 40, -24), arm(-70, 10, 24)];
-  if (pose === 'point') arms = [arm(28, -6, -24), arm(-100, 0, 24)];
-  if (pose === 'wave') arms = [arm(28, -6, -24), arm(-150 + 18 * Math.sin(t * 8), -20, 24)];
-  if (pose === 'holdhead') arms = [arm(150, -100, -24), arm(-150, 100, 24)];
-  if (pose === 'reach') arms = [arm(28, -6, -24), arm(-120, 10, 24)];
-  if (pose === 'graduate') arms = [arm(28, -6, -24), arm(-160, -10, 24)];
-  if (pose === 'hang') { const top: P2 = [0, headC[1] - 96]; arms = [[[S0[0] - 24, S0[1]], [-30, S0[1] - 60], [top[0] - 6, top[1] + 30]], [[S0[0] + 24, S0[1]], [30, S0[1] - 64], [top[0] + 6, top[1]]]]; }
-  if (pose === 'climb') { const c = moving ? 14 * Math.sin(t * 2) : 0; arms = [arm(160 + c, 10, -24), arm(-150 + c, -10, 24)]; }
-  if (pose === 'fall') { const w = 30 * Math.sin(t * 9); arms = [arm(140 + w, 0, -24), arm(-140 - w, 0, 24)]; }
+  let arms: [P2, P2, P2][] = [arm(28 - sw * 0.9, -6, 32), arm(-28 + sw * 0.9, 6, -32)];
+  if (pose === 'sit' || pose === 'sitground') arms = [arm(22, 40, 32), arm(-10, 50, -32)];
+  if (pose === 'fish') arms = [arm(22, 40, 32), arm(-70, 10, -32)];
+  if (pose === 'point') arms = [arm(28, -6, 32), arm(-100, 0, -32)];
+  if (pose === 'wave') arms = [arm(28, -6, 32), arm(-150 + 18 * Math.sin(t * 8), -20, -32)];
+  if (pose === 'holdhead') arms = [arm(150, -100, 32), arm(-150, 100, -32)];
+  if (pose === 'reach') arms = [arm(28, -6, 32), arm(-120, 10, -32)];
+  if (pose === 'graduate') arms = [arm(28, -6, 32), arm(-160, -10, -32)];
+  if (pose === 'hang') { const hy = headC[1] - 112; arms = [[[S0[0] + 32, S0[1]], [66, headC[1] - 6], [14, hy + 22]], [[S0[0] - 32, S0[1]], [-66, headC[1] - 10], [-14, hy]]]; }
+  if (pose === 'climb') { const c = moving ? 14 * Math.sin(t * 2) : 0; arms = [arm(160 + c, 10, 32), arm(-150 + c, -10, -32)]; }
+  if (pose === 'fall') { const w = 30 * Math.sin(t * 9); arms = [arm(140 + w, 0, 32), arm(-140 - w, 0, -32)]; }
   if (pose === 'crawl') { const c = moving ? 16 * Math.sin(t * 3) : 0; arms = [[S0, [S0[0] + 30 + c, -36], [S0[0] + 80 + c, -8]], [S0, [S0[0] + 10 - c, -30], [S0[0] + 60 - c, -6]]]; }
   if (f.sling) arms[1] = [S0, [S0[0] + 10, S0[1] + 56], [S0[0] - 30, S0[1] + 44]];
 
@@ -277,14 +279,14 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
     const wide = pose === 'sit' || pose === 'sitground' || pose === 'fish' ? 70 : 52, low = pose === 'sit' ? 6 : pose === 'sitground' || pose === 'fish' ? 10 : parka ? 46 : 40;
     const hem = `L ${hip[0] + wide} ${hip[1] + low} ${f.torn ? 'l -12 -14 l -10 16 l -14 -12 l -12 14 l -16 -14 l -12 12' : ''} L ${hip[0] - wide} ${hip[1] + low}`;
     clothes = <g stroke={INK} strokeWidth={5} strokeLinejoin="round">
-      <path d={`M ${sh[0] - 30} ${top} Q ${sh[0]} ${top - 8} ${sh[0] + 30} ${top} ${hem} Z`} fill={topC} />
+      <path d={`M ${sh[0] - 38} ${top + 4} Q ${sh[0] - 36} ${top - 8} ${sh[0] - 22} ${top - 8} L ${sh[0] + 22} ${top - 8} Q ${sh[0] + 36} ${top - 8} ${sh[0] + 38} ${top + 4} ${hem} Z`} fill={topC} />
       <path d={`M ${sh[0] + 6} ${top + 10} L ${hip[0] + wide - 14} ${hip[1] + low - 8} L ${hip[0] + 10} ${hip[1] + low - 4} Z`} fill="#000" opacity={0.1} stroke="none" />
       {parka && <path d={`M ${hip[0] - wide - 4} ${hip[1] + low} L ${hip[0] + wide + 4} ${hip[1] + low}`} stroke="#efe6d6" strokeWidth={16} strokeLinecap="round" />}
       {parka && <path d={`M ${sh[0] - 22} ${top + 30} L ${sh[0] + 22} ${top + 30}`} stroke="#c9a46a" strokeWidth={8} />}
     </g>;
   } else {
     clothes = <g stroke={INK} strokeWidth={5} strokeLinejoin="round">
-      <path d={`M ${sh[0] - 34} ${top + 4} Q ${sh[0]} ${top - 8} ${sh[0] + 34} ${top + 4} L ${hip[0] + 32} ${waist + 12} L ${hip[0] - 32} ${waist + 12} Z`} fill={topC} />
+      <path d={`M ${sh[0] - 40} ${top + 6} Q ${sh[0] - 40} ${top - 6} ${sh[0] - 26} ${top - 6} L ${sh[0] + 26} ${top - 6} Q ${sh[0] + 40} ${top - 6} ${sh[0] + 40} ${top + 6} L ${hip[0] + 37} ${waist + 12} L ${hip[0] - 37} ${waist + 12} Z`} fill={topC} />
       <path d={`M ${sh[0] + 8} ${top + 8} L ${hip[0] + 28} ${waist + 8} L ${hip[0] + 6} ${waist + 10} Z`} fill="#000" opacity={0.12} stroke="none" />
       {l.jacket ? <><path d={`M ${sh[0]} ${top + 4} L ${hip[0]} ${waist + 12}`} strokeWidth={3} /><path d={`M ${sh[0] - 18} ${top - 2} L ${sh[0]} ${top + 18} L ${sh[0] + 18} ${top - 2}`} fill={shade(topC.startsWith('#') ? topC : '#888888', 0.8)} /></>
         : <path d={`M ${sh[0] - 12} ${top} L ${sh[0]} ${top + 14} L ${sh[0] + 12} ${top}`} fill="none" strokeWidth={3.5} />}
