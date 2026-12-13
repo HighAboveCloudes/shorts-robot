@@ -94,13 +94,15 @@ def build_long(script_path):
     starts = [0.0] + [scene_times[i][0] for i, s in enumerate(sc["scenes"]) if s.get("chapter") and i > 0] + [duration]
     parts = []
     for k, (a, b) in enumerate(zip(starts, starts[1:])):
-        parts.append(audio.music(max(4.0, b - a), seed=sc.get("music_seed", 0) + k))
+        gen = audio.music_warm if sc.get("music") == "warm" else audio.music
+        parts.append(gen(max(4.0, b - a), seed=sc.get("music_seed", 0) + k))
     music = np.concatenate(parts)[: int(duration * audio.SR)] * 0.8
-    sfx = [(audio.boom(), 0.0, 0.5)]
+    soft = sc.get("sfx") == "soft"   # warm stories: no booms, quiet transitions
+    sfx = [] if soft else [(audio.boom(), 0.0, 0.5)]
     for i, s in enumerate(sc["scenes"]):
         if s.get("chapter") or s.get("card"):
-            sfx.append((audio.whoosh(), scene_times[i][0] - 0.3, 0.35))
-        if s.get("card", {}).get("red"):
+            sfx.append((audio.whoosh(), scene_times[i][0] - 0.3, 0.12 if soft else 0.35))
+        if s.get("card", {}).get("red") and not soft:
             sfx.append((audio.boom(), scene_times[i][0], 0.35))
     mix = audio.mixdown(voice, music, sfx, duration)
     sf.write(job / "mix.wav", mix, audio.SR)

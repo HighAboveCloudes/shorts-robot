@@ -127,6 +127,46 @@ def music(duration, seed=0, bpm=70):
     mix = mix * fade
     return (mix / (np.max(np.abs(mix)) + 1e-9) * 0.8).astype(np.float32)
 
+def music_warm(duration, seed=0, bpm=66):
+    """Original warm storytelling bed: soft felt-piano chords and melody over gentle sine pads, no drums."""
+    r = np.random.default_rng(seed)
+    progs = [[48, 55, 57, 53], [53, 48, 55, 57], [57, 53, 48, 55], [48, 52, 53, 55]]   # C G Am F family
+    prog = progs[seed % len(progs)]
+    n = int(duration * SR); t = np.arange(n) / SR
+    beat = 60 / bpm; bar = beat * 4
+    pad = np.zeros(n, np.float32); piano = np.zeros(n, np.float32)
+    def key(m, at, vel, length=2.8):
+        s0 = int(at * SR)
+        if s0 >= n: return
+        L = min(n - s0, int(length * SR)); tl = np.arange(L) / SR; f = _note(m)
+        tone = np.sin(2*np.pi*f*tl) + 0.35*np.sin(4*np.pi*f*tl)*np.exp(-tl*3) + 0.12*np.sin(6*np.pi*f*tl)*np.exp(-tl*5)
+        env = np.minimum(1, tl / 0.008) * np.exp(-tl * 1.6)
+        piano[s0:s0 + L] += (tone * env * vel).astype(np.float32)
+    for b in range(int(duration / bar) + 1):
+        root = prog[b % 4]
+        minor = root in (57, 52)
+        chord = [root, root + (3 if minor else 4), root + 7]
+        a0, z = int(b * bar * SR), min(n, int((b + 1) * bar * SR))
+        if a0 >= n: break
+        tt = t[a0:z] - b * bar
+        env = np.minimum(1, tt / 1.2) * np.minimum(1, (bar - tt) / 0.8 + 0.3)
+        for m in chord:
+            pad[a0:z] += np.sin(2*np.pi*_note(m)*tt) * env * 0.05 + np.sin(2*np.pi*_note(m + 12)*tt*1.002) * env * 0.02
+        pad[a0:z] += np.sin(2*np.pi*_note(root - 12)*tt) * env * 0.08
+        bt = b * bar
+        for k, m in enumerate([chord[0], chord[1] + 12, chord[2] + 12, chord[1] + 12]):   # broken chord
+            key(m + 12 * 0, bt + k * beat, 0.11)
+        if r.random() < 0.7:   # a few soft melody notes on top
+            scale = [chord[0] + 24, chord[1] + 24, chord[2] + 24, chord[0] + 26]
+            for k in range(int(r.integers(1, 3))):
+                key(int(r.choice(scale)), bt + (k * 2 + r.choice([0, 1])) * beat + beat * 0.5, 0.07, 3.5)
+    mix = pad + piano
+    mix = _lowpass(mix.astype(np.float32), 3200)
+    mix = _reverb(mix.astype(np.float32), seconds=3.0, mix=0.4)
+    fade = np.minimum(1, t / 2.0) * np.minimum(1, (duration - t) / 2.5)
+    mix = mix * fade
+    return (mix / (np.max(np.abs(mix)) + 1e-9) * 0.7).astype(np.float32)
+
 def whoosh(length=0.6):
     n = int(length * SR); tl = np.arange(n) / SR
     noise = rng.standard_normal(n).astype(np.float32)
