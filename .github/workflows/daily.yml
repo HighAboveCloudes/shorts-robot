@@ -32,7 +32,7 @@ jobs:
       due: ${{ steps.check.outputs.due }}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref_name }}"}
       - id: check
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python3 src/slots.py >> "$GITHUB_OUTPUT"; fi
@@ -44,7 +44,7 @@ jobs:
     concurrency: {group: "${{ inputs.dry_run && format('test-{0}', github.run_id) || 'post' }}", cancel-in-progress: false}   # tests never queue behind or cancel real posts
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v4
