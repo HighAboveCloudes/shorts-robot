@@ -257,7 +257,7 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
   if (pose === 'holdhead') arms = [arm(150, -100, 32), arm(-150, 100, -32)];
   if (pose === 'reach') arms = [arm(28, -6, 32), arm(-120, 10, -32)];
   if (pose === 'graduate') arms = [arm(28, -6, 32), arm(-160, -10, -32)];
-  if (pose === 'hang') { const hy = headC[1] - 112; arms = [[[S0[0] + 32, S0[1]], [66, headC[1] - 6], [14, hy + 22]], [[S0[0] - 32, S0[1]], [-66, headC[1] - 10], [-14, hy]]]; }
+  if (pose === 'hang') { const hy = headC[1] - 175; arms = [[[S0[0] + 32, S0[1]], [70, headC[1] - 40], [12, hy + 34]], [[S0[0] - 32, S0[1]], [-70, headC[1] - 50], [-12, hy]]]; }
   if (pose === 'climb') { const c = moving ? 14 * Math.sin(t * 2) : 0; arms = [arm(160 + c, 10, 32), arm(-150 + c, -10, -32)]; }
   if (pose === 'fall') { const w = 30 * Math.sin(t * 9); arms = [arm(140 + w, 0, 32), arm(-140 - w, 0, -32)]; }
   if (pose === 'crawl') { const c = moving ? 16 * Math.sin(t * 3) : 0; arms = [[S0, [S0[0] + 30 + c, -36], [S0[0] + 80 + c, -8]], [S0, [S0[0] + 10 - c, -30], [S0[0] + 60 - c, -6]]]; }
@@ -310,6 +310,7 @@ export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
       {!horizontal && <rect x={sh[0] - 11} y={sh[1] - 30} width={22} height={30} fill={skin} stroke={INK} strokeWidth={4} />}
       {clothes}
       {f.sling && <path d={`M ${sh[0] - 18} ${sh[1] - 2} L ${sh[0] + 30} ${sh[1] + 66} L ${sh[0] - 44} ${sh[1] + 54} Z`} fill="#f4f1ea" stroke={INK} strokeWidth={4} strokeLinejoin="round" />}
+      {pose === 'hang' && <path d={`M ${hip[0] - 40} ${hip[1] - 4} L ${hip[0] + 40} ${hip[1] - 4}`} stroke="#2b2b2b" strokeWidth={12} strokeLinecap="round" />}
       {f.pack && !horizontal && <path d={`M ${sh[0] - 26} ${top} L ${sh[0] - 22} ${waist} M ${sh[0] + 26} ${top} L ${sh[0] + 22} ${waist}`} stroke="#3e4a28" strokeWidth={9} strokeLinecap="round" />}
       {arms.map((a, i) => <Limb key={`a${i}`} p={a} w={armW} c1={topC} c2={longSleeves ? undefined : skin} />)}
       {parka && arms.map((a, i) => <circle key={`cf${i}`} cx={a[2][0] + (a[1][0] - a[2][0]) * 0.18} cy={a[2][1] + (a[1][1] - a[2][1]) * 0.18} r={11} fill="#efe6d6" stroke={INK} strokeWidth={3} />)}

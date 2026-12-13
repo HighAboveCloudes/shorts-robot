@@ -41,7 +41,7 @@ jobs:
     if: needs.gate.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
-    concurrency: {group: post, cancel-in-progress: false}
+    concurrency: {group: "${{ inputs.dry_run && format('test-{0}', github.run_id) || 'post' }}", cancel-in-progress: false}   # tests never queue behind or cancel real posts
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -85,8 +85,9 @@ jobs:
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
           ffmpeg -loglevel error -y -i "$f" -vf "fps=48/$d,scale=320:-1,tile=6x8" -frames:v 1 /tmp/preview.png
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan previews && git rm -rfq . && cp /tmp/preview.png preview.png
-          git add preview.png && git commit -qm "Preview $(date -u +%F)" && git push -f origin previews
+          b="preview-${{ inputs.script || 'latest' }}"
+          git checkout --orphan "$b" && git rm -rfq . && cp /tmp/preview.png preview.png
+          git add preview.png && git commit -qm "Preview $(date -u +%F)" && git push -f origin "$b"
       - name: Collect stats
         if: always() && !inputs.dry_run
         env:
