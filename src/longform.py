@@ -30,7 +30,10 @@ def _ai_clips(vid, job):
     import urllib.request
     repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
     try:
-        with urllib.request.urlopen(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}", timeout=30) as r:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}")
+    if os.environ.get("GITHUB_TOKEN"):   # logged-in calls avoid the 60-per-hour anonymous limit
+        req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+    with urllib.request.urlopen(req, timeout=30) as r:
             assets = json.loads(r.read()).get("assets", [])
     except Exception as e:
         print(f"[{vid}] no AI clips release ({e})"); return {}
@@ -229,7 +232,10 @@ def _release_files(vid, job, prefix):
     """Download release clips-<id> assets whose name starts with prefix into job/. Returns the names."""
     import urllib.request
     repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
-    with urllib.request.urlopen(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}", timeout=30) as r:
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}")
+    if os.environ.get("GITHUB_TOKEN"):   # logged-in calls avoid the 60-per-hour anonymous limit
+        req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+    with urllib.request.urlopen(req, timeout=30) as r:
         assets = json.loads(r.read()).get("assets", [])
     got = set()
     for a in assets:
