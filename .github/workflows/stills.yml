@@ -20,7 +20,8 @@ jobs:
       - run: |
           pip install -q numpy soundfile kokoro-onnx==0.6.1
           cd editor && npm ci --silent
-      - run: python src/toon_stills.py "scripts/long/${{ inputs.script }}.json" "${{ inputs.scenes }}"
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: python src/toon_stills.py "scripts/long/${{ inputs.script }}.json" "${{ inputs.scenes }}"
       - run: |
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
           mkdir -p /tmp/st && cp out/stills/*.png /tmp/st/
