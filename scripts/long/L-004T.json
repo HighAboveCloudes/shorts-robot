@@ -75,7 +75,8 @@
      "y": 1030,
      "size": 1
     }
-   ]
+   ],
+   "music": "cut"
   },
   {
    "lines": [
@@ -240,7 +241,8 @@
      "sling": true
     }
    ],
-   "cam": "slow"
+   "cam": "slow",
+   "music": "swell"
   },
   {
    "lines": [
@@ -709,7 +711,8 @@
      "y": 1060,
      "size": 1
     }
-   ]
+   ],
+   "music": "stop"
   },
   {
    "lines": [
@@ -718,6 +721,7 @@
    ],
    "bg": "airport",
    "cam": "right",
+   "music": "low",
    "card": {
     "big": "DECEMBER 24, 1971"
    },
@@ -756,7 +760,8 @@
      "y": 1060,
      "size": 1
     }
-   ]
+   ],
+   "music": "stop"
   },
   {
    "lines": [
@@ -837,7 +842,8 @@
    "fx": [
     "storm"
    ],
-   "cam": "shake"
+   "cam": "shake",
+   "hit": "thunder"
   },
   {
    "lines": [
@@ -1056,7 +1062,8 @@
      "y": 1030,
      "size": 1
     }
-   ]
+   ],
+   "silence": true
   },
   {
    "lines": [
@@ -1458,7 +1465,8 @@
    ],
    "fx": [
     "dusk"
-   ]
+   ],
+   "music": "on"
   },
   {
    "lines": [
@@ -1507,7 +1515,8 @@
     "plain": true,
     "from": 1,
     "label": "*one* rule: follow the water"
-   }
+   },
+   "music": "swell"
   },
   {
    "lines": [
@@ -1676,7 +1685,8 @@
    "fx": [
     "searchplane"
    ],
-   "day": 3
+   "day": 3,
+   "music": "low"
   },
   {
    "lines": [
@@ -1720,7 +1730,8 @@
     }
    ],
    "cam": "in",
-   "day": 3
+   "day": 3,
+   "music": "on"
   },
   {
    "lines": [
@@ -1762,7 +1773,8 @@
    "fx": [
     "green"
    ],
-   "day": 3
+   "day": 3,
+   "music": "stop"
   },
   {
    "lines": [
@@ -1827,7 +1839,8 @@
     "green"
    ],
    "cam": "slow",
-   "day": 3
+   "day": 3,
+   "music": "on"
   },
   {
    "lines": [
@@ -1891,7 +1904,8 @@
     "fireflies"
    ],
    "cam": "slow",
-   "day": 5
+   "day": 5,
+   "music": "low"
   },
   {
    "lines": [
@@ -1960,7 +1974,8 @@
     "fog"
    ],
    "cam": "right",
-   "day": 5
+   "day": 5,
+   "music": "on"
   },
   {
    "lines": [
@@ -2025,7 +2040,8 @@
     }
    ],
    "cam": "in",
-   "day": 7
+   "day": 7,
+   "music": "stop"
   },
   {
    "lines": [
@@ -2140,7 +2156,8 @@
     "stage": "route",
     "progress": 0.75,
     "from": 0.35
-   }
+   },
+   "music": "on"
   },
   {
    "lines": [
@@ -2181,7 +2198,8 @@
    "card": {
     "big": "“A BOUNDLESS FEELING OF ABANDONMENT”",
     "small": "Juliane Koepcke"
-   }
+   },
+   "music": "low"
   },
   {
    "lines": [
@@ -2228,7 +2246,8 @@
     "fog"
    ],
    "cam": "in",
-   "day": 8
+   "day": 8,
+   "music": "on"
   },
   {
    "lines": [
@@ -2296,7 +2315,8 @@
     }
    ],
    "cam": "right",
-   "day": 9
+   "day": 9,
+   "music": "swell"
   },
   {
    "lines": [
@@ -2415,7 +2435,8 @@
     }
    ],
    "cam": "in",
-   "day": 9
+   "day": 9,
+   "music": "stop"
   },
   {
    "lines": [
@@ -2452,7 +2473,8 @@
      "sling": true
     }
    ],
-   "day": 9
+   "day": 9,
+   "music": "on"
   },
   {
    "lines": [
@@ -2475,7 +2497,8 @@
     "dusk"
    ],
    "cam": "slow",
-   "day": 9
+   "day": 9,
+   "music": "low"
   },
   {
    "lines": [
@@ -2521,6 +2544,7 @@
    ],
    "cam": "in",
    "day": 10,
+   "music": "stop",
    "chapter": "Voices"
   },
   {
@@ -2556,7 +2580,8 @@
     }
    ],
    "cam": "left",
-   "day": 10
+   "day": 10,
+   "music": "swell"
   },
   {
    "lines": [
@@ -2759,7 +2784,8 @@
    "canoe": {
     "x": 960,
     "y": 960
-   }
+   },
+   "music": "on"
   },
   {
    "lines": [
@@ -2842,7 +2868,8 @@
     }
    ],
    "cam": "slow",
-   "day": 11
+   "day": 11,
+   "music": "swell"
   },
   {
    "lines": [
@@ -2854,6 +2881,7 @@
     "red": 0,
     "label": "92 people on board"
    },
+   "music": "low",
    "chapter": "What happened after"
   },
   {
@@ -2881,7 +2909,8 @@
     "value": 14,
     "plain": true,
     "label": "survived the fall, but not the wait"
-   }
+   },
+   "music": "stop"
   },
   {
    "lines": [
@@ -2941,7 +2970,8 @@
      "glasses": true
     }
    ],
-   "cam": "in"
+   "cam": "in",
+   "music": "on"
   },
   {
    "lines": [
@@ -3075,7 +3105,8 @@
    "card": {
     "big": "“THE JUNGLE CAUGHT ME AND SAVED ME.”",
     "small": "Juliane Koepcke"
-   }
+   },
+   "music": "swell"
   },
   {
    "lines": [
@@ -3096,6 +3127,7 @@
     }
    ],
    "cam": "slow",
+   "music": "on",
    "chapter": "The lesson"
   },
   {
@@ -3167,7 +3199,8 @@
      "sling": true
     }
    ],
-   "cam": "in"
+   "cam": "in",
+   "music": "swell"
   },
   {
    "lines": [
@@ -3195,7 +3228,8 @@
     "If this story stayed with you, there's another one I think you'll love."
    ],
    "bg": "antarctic",
-   "cam": "slow"
+   "cam": "slow",
+   "music": "low"
   },
   {
    "lines": [

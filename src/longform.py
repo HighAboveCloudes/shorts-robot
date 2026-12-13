@@ -104,7 +104,16 @@ def build_long(script_path):
             sfx.append((audio.whoosh(), scene_times[i][0] - 0.3, 0.12 if soft else 0.35))
         if s.get("card", {}).get("red") and not soft:
             sfx.append((audio.boom(), scene_times[i][0], 0.35))
-    mix = audio.mixdown(voice, music, sfx, duration)
+    extra = []
+    if sc.get("soundscape", sc.get("music") == "warm"):   # film-style sound: docs/SOUND.md
+        import soundscape as ss
+        times = [(0.0 if i == 0 else scene_times[i][0], duration if i == len(scene_times) - 1 else scene_times[i + 1][0]) for i in range(len(scene_times))]
+        vv = voice[np.abs(voice) > 0.01]; vrms = float(np.sqrt(np.mean(vv ** 2))) if len(vv) else 0.1
+        menv = ss.music_envelope(sc["scenes"], times, duration)
+        music = music[:len(menv)] * menv[:len(music)]
+        extra = [(ss.ambience(sc["scenes"], times, duration, vrms, menv), 0.25), (ss.hits(sc["scenes"], times, duration, vrms), 0.0)]
+        print(f"[{vid}] soundscape: ambience + {sum(1 for x in sc['scenes'] if x.get('music'))} music cues")
+    mix = audio.mixdown(voice, music, sfx, duration, extra)
     sf.write(job / "mix.wav", mix, audio.SR)
 
     if sc.get("render") == "toon":  # painted laptop backgrounds + code-drawn cartoon characters

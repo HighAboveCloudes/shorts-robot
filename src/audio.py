@@ -190,7 +190,7 @@ def hit(length=0.45):
     y = y + click
     return (y / (np.max(np.abs(y)) + 1e-9) * 0.8).astype(np.float32)
 
-def mixdown(voice, music_track, sfx, duration):
+def mixdown(voice, music_track, sfx, duration, extra=()):
     n = int(duration * SR)
     out = np.zeros(n, np.float32)
     v = voice[:n]; out[:len(v)] += v
@@ -203,6 +203,9 @@ def mixdown(voice, music_track, sfx, duration):
     duck = 1 - 0.55 * np.clip(env / (env.max() + 1e-9) * 4, 0, 1)
     m = music_track[:n]
     out[:len(m)] += m * 0.32 * duck[:len(m)]
+    for track, duck_amt in extra:   # ambience / one-shots; ducked lightly under the voice
+        tr = track[:n]
+        out[:len(tr)] += tr * (1 - duck_amt * (1 - duck[:len(tr)]) / 0.55)
     for clip, at, vol in sfx:
         s = max(0, int(at * SR)); e = min(n, s + len(clip))
         out[s:e] += clip[:e - s] * vol
