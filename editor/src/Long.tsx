@@ -40,7 +40,7 @@ const Footage: React.FC<{bg: LBg; idx: number; len: number}> = ({bg, idx, len}) 
   );
 };
 
-const Chapter: React.FC<{n: number; title: string}> = ({n, title}) => {
+export const Chapter: React.FC<{n: number; title: string}> = ({n, title}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const inn = spring({frame: f, fps, config: {damping: 16, stiffness: 120}});
@@ -55,7 +55,7 @@ const Chapter: React.FC<{n: number; title: string}> = ({n, title}) => {
   );
 };
 
-const Card: React.FC<{big: string; small?: string; red?: boolean}> = ({big, small, red}) => {
+export const Card: React.FC<{big: string; small?: string; red?: boolean}> = ({big, small, red}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const pop = spring({frame: f, fps, config: {damping: 13, stiffness: 160}});
@@ -79,7 +79,7 @@ const groups = (words: Word[]) => {
   return out;
 };
 
-const Subs: React.FC<{words: Word[]}> = ({words}) => {
+export const Subs: React.FC<{words: Word[]}> = ({words}) => {
   const f = useCurrentFrame();
   const now = f / FPS;
   const gs = React.useMemo(() => groups(words), [words]);

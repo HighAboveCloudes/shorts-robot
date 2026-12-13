@@ -84,7 +84,8 @@ def build_long(script_path):
     shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
 
     voice, words, scene_times, line_starts = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"),
-                                                               speed=sc.get("speed", 1.0), lead=0.3, scene_gap=0.15,
+                                                               speed=sc.get("speed", 1.0), lead=0.3, scene_gap=sc.get("scene_gap", 0.15),
+                                                               sentence_gap=sc.get("sentence_gap", 0.3),
                                                                voices=sc.get("voices"))
     duration = len(voice) / audio.SR + 2.0
     print(f"[{vid}] voice ready: {duration/60:.1f} min ({time.time()-t0:.0f}s)")
@@ -103,6 +104,9 @@ def build_long(script_path):
             sfx.append((audio.boom(), scene_times[i][0], 0.35))
     mix = audio.mixdown(voice, music, sfx, duration)
     sf.write(job / "mix.wav", mix, audio.SR)
+
+    if sc.get("render") == "stick":  # Shorts-style stick figures drawn in code, no footage or AI images
+        return _build_stick(sc, job, vid, duration, scene_times, words, t0)
 
     clips = _ai_clips(vid, job)
     scenes, used, n_ch = [], set(), 0
@@ -148,6 +152,58 @@ def build_long(script_path):
     # chapter timestamps for the description (YouTube turns these into chapters; first must be 0:00)
     chapters = [(0.0, sc["scenes"][0].get("chapter") or "Intro")] + [
         (r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
+    (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
+    print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
+    return out
+
+
+def _remotion(args):
+    cmd = ["npx", "remotion", *args, "--log=error"]
+    if BROWSER: cmd.append(f"--browser-executable={BROWSER}")
+    subprocess.run(cmd, cwd=EDITOR, check=True)
+
+
+def _stick_thumbnail(sc, job, vid):
+    """out/<id>.jpg: one drawn stick scene (script "thumb": {"visual": {...}, "text": "...", "side": "right"}) under Thumb's big text."""
+    th = sc.get("thumb")
+    if not th:
+        return None
+    try:
+        still = {"durationSec": 5, "series": "", "voice": "", "words": [], "scenes": [{"s": 0, "e": 5, "visual": th["visual"]}]}
+        (job / "thumb_scene.json").write_text(json.dumps(still))
+        _remotion(["still", "src/index.ts", "LongStickStill", str(job / "thumb_bg.png"), f"--props={job/'thumb_scene.json'}", f"--public-dir={job}"])
+        props = {"bg": "thumb_bg.png", "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left")}
+        (job / "thumb.json").write_text(json.dumps(props))
+        png = job / "thumb.png"; out = ROOT / "out" / f"{vid}.jpg"
+        _remotion(["still", "src/index.ts", "Thumb", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}"])
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
+        print(f"[{vid}] thumbnail -> {out}")
+        return out
+    except Exception as e:
+        print(f"[{vid}] thumbnail failed: {e}")
+        return None
+
+
+def _build_stick(sc, job, vid, duration, scene_times, words, t0):
+    scenes, n_ch = [], 0
+    for i, s in enumerate(sc["scenes"]):
+        st = 0.0 if i == 0 else scene_times[i][0]
+        en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
+        row = {"s": round(st, 3), "e": round(en, 3)}
+        if s.get("visual"): row["visual"] = s["visual"]
+        if s.get("card"): row["card"] = s["card"]
+        if s.get("chapter"):
+            n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
+        scenes.append(row)
+    props = {"durationSec": round(duration, 3), "series": sc.get("series", ""), "voice": "mix.wav", "words": words,
+             "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
+    (job / "props.json").write_text(json.dumps(props))
+    out = ROOT / "out" / f"{vid}.mp4"
+    _remotion(["render", "src/index.ts", "LongStick", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
+               "--codec=h264", "--crf=21", "--concurrency=100%"])
+    loudness(out)
+    _stick_thumbnail(sc, job, vid)
+    chapters = [(0.0, sc.get("first_chapter") or "Intro")] + [(r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
     (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
     print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
     return out

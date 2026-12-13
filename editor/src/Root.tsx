@@ -4,6 +4,7 @@ import {Avatar, Banner} from './Brand';
 import {Explainer, ExplainerProps} from './Explainer';
 import {Short, ShortProps, FPS} from './Short';
 import {Long, LongProps} from './Long';
+import {LongStick, LongStickProps} from './LongStick';
 import {Thumb, ThumbProps} from './Thumb';
 
 const defaults: ShortProps = {
@@ -19,6 +20,10 @@ export const Root: React.FC = () => (
   <Composition id="Long" component={Long} width={1920} height={1080} fps={FPS} durationInFrames={150}
     defaultProps={{durationSec: 5, series: '', voice: 'mix.wav', words: [], scenes: []} as LongProps}
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
+  <Composition id="LongStick" component={LongStick} width={1920} height={1080} fps={FPS} durationInFrames={150}
+    defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps}
+    calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
+  <Still id="LongStickStill" component={LongStick} width={1920} height={1080} defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps} />
   <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: '', text: 'THEY LAUGHED'} as ThumbProps} />
   <Still id="Avatar" component={Avatar} width={1080} height={1080} defaultProps={{variant: 0}} />
   <Still id="Avatar2" component={Avatar} width={1080} height={1080} defaultProps={{variant: 1}} />
