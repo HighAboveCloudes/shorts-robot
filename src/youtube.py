@@ -29,10 +29,19 @@ def access_token():
 def _auth():
     return {"Authorization": f"Bearer {access_token()}"}
 
-def upload(video_path, title, description, tags, ai_realistic=False, privacy="public"):
-    meta = {"snippet": {"title": title[:100], "description": description, "tags": tags, "categoryId": "22",
-                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(ai_realistic)}}
+def upload(video_path, title, description, tags, ai_realistic=False, privacy="public", category="22", publish_at=None):
+    """publish_at (ISO UTC): upload private and let YouTube publish it later, after HD processing and checks (docs/YOUTUBE.md)."""
+    tags, total = [t for t in tags if t], 0
+    keep = []
+    for t in tags:                       # YouTube rejects more than ~500 characters of tags
+        total += len(t) + 3
+        if total > 450: break
+        keep.append(t)
+    status = {"privacyStatus": "private" if publish_at else privacy, "selfDeclaredMadeForKids": False,
+              "containsSyntheticMedia": bool(ai_realistic), "embeddable": True, "publicStatsViewable": True, "license": "youtube"}
+    if publish_at: status["publishAt"] = publish_at
+    meta = {"snippet": {"title": title[:100], "description": description[:4900], "tags": keep, "categoryId": str(category),
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
     size = Path(video_path).stat().st_size
     h = {**_auth(), "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
     resp, _ = request("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
@@ -40,6 +49,38 @@ def upload(video_path, title, description, tags, ai_realistic=False, privacy="pu
     loc = resp.headers["Location"]
     r = request("PUT", loc, data=Path(video_path).read_bytes(), headers={"Content-Type": "video/mp4"}, timeout=1800)
     return r["id"]
+
+def add_captions(video_id, srt_path, lang="en", name="English"):
+    """Exact subtitles from our own script (better than auto-captions; searchable text). 400 quota units."""
+    meta = {"snippet": {"videoId": video_id, "language": lang, "name": name, "isDraft": False}}
+    b = "----robotcaptions"
+    body = (f"--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n".encode() + __import__("json").dumps(meta).encode()
+            + f"\r\n--{b}\r\nContent-Type: application/octet-stream\r\n\r\n".encode() + Path(srt_path).read_bytes() + f"\r\n--{b}--\r\n".encode())
+    return request("POST", "https://www.googleapis.com/upload/youtube/v3/captions",
+                   params={"part": "snippet", "uploadType": "multipart"}, data=body,
+                   headers={**_auth(), "Content-Type": f"multipart/related; boundary={b}"})
+
+def playlist(title, description):
+    """Id of the channel playlist with this title, created (public) if missing."""
+    r = request("GET", "https://www.googleapis.com/youtube/v3/playlists", headers=_auth(), params={"part": "snippet", "mine": "true", "maxResults": 50})
+    for it in r.get("items", []):
+        if it["snippet"]["title"] == title: return it["id"]
+    r = request("POST", "https://www.googleapis.com/youtube/v3/playlists", headers=_auth(), params={"part": "snippet,status"},
+                data={"snippet": {"title": title, "description": description, "defaultLanguage": "en"}, "status": {"privacyStatus": "public"}})
+    return r["id"]
+
+def add_to_playlist(playlist_id, video_id):
+    return request("POST", "https://www.googleapis.com/youtube/v3/playlistItems", headers=_auth(), params={"part": "snippet"},
+                   data={"snippet": {"playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}})
+
+def comment(video_id, text):
+    """Top comment from the channel (a question to start the conversation). The API can't pin; pin it in the Studio app."""
+    return request("POST", "https://www.googleapis.com/youtube/v3/commentThreads", headers=_auth(), params={"part": "snippet"},
+                   data={"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}})
+
+def channel_handle():
+    r = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(), params={"part": "snippet", "mine": "true"})
+    return r["items"][0]["snippet"].get("customUrl", "")
 
 def set_thumbnail(video_id, image_path):
     """Custom thumbnails need a phone-verified channel (youtube.com/verify); fails with 403 otherwise."""

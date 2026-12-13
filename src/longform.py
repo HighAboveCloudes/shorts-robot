@@ -89,6 +89,7 @@ def build_long(script_path):
                                                                voices=sc.get("voices"))
     duration = len(voice) / audio.SR + 2.0
     print(f"[{vid}] voice ready: {duration/60:.1f} min ({time.time()-t0:.0f}s)")
+    write_srt(words, ROOT / "out" / f"{vid}.srt")
 
     # music: one build per chapter, so the energy rises and resets with the story
     starts = [0.0] + [scene_times[i][0] for i, s in enumerate(sc["scenes"]) if s.get("chapter") and i > 0] + [duration]
@@ -289,6 +290,21 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
     (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
     print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
     return out
+
+
+
+def write_srt(words, path):
+    """Exact captions from the narration timings, uploaded to YouTube with the video (docs/YOUTUBE.md)."""
+    def ts(x):
+        ms = int(round(x * 1000)); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+    cues, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(w); nx = words[i + 1] if i + 1 < len(words) else None
+        text = " ".join(x["t"] for x in cur)
+        if not nx or len(cur) >= 8 or len(text) > 38 or text[-1] in ".!?" or nx["s"] - w["e"] > 0.6:
+            cues.append(cur); cur = []
+    ends = [min(c[-1]["e"] + 0.15, cues[k + 1][0]["s"] - 0.02) if k + 1 < len(cues) else c[-1]["e"] + 0.15 for k, c in enumerate(cues)]
+    path.write_text("\n".join(f"{k + 1}\n{ts(c[0]['s'])} --> {ts(ends[k])}\n{' '.join(x['t'] for x in c)}\n" for k, c in enumerate(cues)), encoding="utf-8")
 
 
 if __name__ == "__main__":

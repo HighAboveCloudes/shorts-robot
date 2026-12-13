@@ -11,16 +11,46 @@
       "youtube"
     ],
     "17": [
-      "youtube",
-      "instagram"
+      "youtube"
     ],
     "22": [
-      "youtube",
-      "instagram"
+      "youtube"
     ],
     "0": [
       "youtube_long"
     ]
   },
-  "min_gap_hours": 2.5
+  "min_gap_hours": 2.5,
+  "youtube_rules": {
+    "_doc": "docs/YOUTUBE.md. Applied to every upload by src/post.py.",
+    "publish_delay_min": {
+      "youtube": 20,
+      "youtube_long": 120
+    },
+    "category": {
+      "L-": "27",
+      "S-": "24",
+      "short": "22"
+    },
+    "playlists": {
+      "L-": [
+        "True Stories of the Unstoppable",
+        "Real people who refused to quit: survival, sport and history, told as full stories."
+      ],
+      "S-": [
+        "Unstoppable Drama Stories",
+        "Short dramatic stories about people who kept going."
+      ],
+      "short": [
+        "Becoming Unstoppable Shorts",
+        "Daily one-minute push to keep going."
+      ]
+    },
+    "comment": {
+      "L-": "What would you have done in their place? Tell me below. 👇",
+      "S-": "Which moment hit you the hardest? 👇",
+      "short": "Save this for the day you need it. What are you working on right now? 👇"
+    },
+    "footer": "\n\n▶ More true stories: {playlist}\n🔔 Subscribe for a new story every week: {subscribe}"
+  }
 }

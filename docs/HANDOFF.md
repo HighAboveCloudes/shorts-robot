@@ -3,7 +3,7 @@
 Paste this into a new Claude chat to continue. Repo: github.com/HighAboveCloudes/shorts-robot (PUBLIC; needed for the Instagram upload fallback). Copy in repo: docs/HANDOFF.md. Laptop-side details: Desktop\cloudes plan\ai-video\HANDOFF.md
 
 ## Goal
-A $0 automated channel for the owner (a student). It makes motivation Shorts/Reels plus daily long videos, posts them to YouTube and Instagram, and improves from analytics. The owner wants viral, professional, no mistakes, token-efficient.
+A $0 automated channel for the owner (a student). It makes motivation Shorts/Reels plus daily long videos, posts them to YouTube (Instagram dropped 2026-12-14; see docs/YOUTUBE.md), and improves from analytics. The owner wants viral, professional, no mistakes, token-efficient.
 
 ## Accounts and secrets
 - YouTube "Becoming Unstoppable" (handle still @smoothrelaxatior; suggested @unstoppable.dayone). Instagram @unstoppable.dayone.
@@ -24,8 +24,8 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
   - A dry run pushes a preview strip to the `previews` branch plus an mp4 artifact (14 days). Timeout 150 min.
 - **Slots** (config.json, UTC):
   - 13: youtube
-  - 17: youtube + instagram
-  - 22: youtube + instagram
+  - 17: youtube
+  - 22: youtube
   - 0: youtube_long
   - min_gap 2.5 h
 - **GitHub cron is unreliable.** The laptop's 15-minute wake-up task fixes this.

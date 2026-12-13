@@ -22,3 +22,4 @@ Read docs/HANDOFF.md first. It describes the whole system, the current plan and 
 - Test with a dry run (dry_run=true script=<id>) before a new format goes live.
 - Facts in true-story scripts must be correct. Check dates and numbers.
 - Sound for long videos follows docs/SOUND.md (music cues, ambience, silence). Read it before writing a script.
+- YouTube only (Instagram dropped 2026-12-14). Titles, thumbnails, scripts and uploads follow docs/YOUTUBE.md.

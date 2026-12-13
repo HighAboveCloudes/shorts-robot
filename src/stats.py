@@ -17,15 +17,6 @@ def main():
             out.setdefault(yt_ids[vid_id], {}).setdefault("youtube", []).append({"at": now, **st})
     except Exception:
         traceback.print_exc()
-    try:
-        import instagram
-        for k, v in posted.items():
-            if v.get("instagram"):
-                r = instagram.insights(v["instagram"])
-                vals = {m["name"]: m["values"][0]["value"] for m in r.get("data", [])}
-                out.setdefault(k, {}).setdefault("instagram", []).append({"at": now, **vals})
-    except Exception:
-        traceback.print_exc()
     out_p.write_text(json.dumps(out, indent=2))
 
 if __name__ == "__main__":

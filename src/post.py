@@ -11,6 +11,48 @@ sys.path.insert(0, str(ROOT / "src"))
 LOG = ROOT / "data" / "posted.json"
 
 
+def publish_youtube(p, sc, vid, video, rules, rec):
+    """Upload with the full checklist from docs/YOUTUBE.md: right category, scheduled publish after HD processing,
+    thumbnail, exact captions, playlist, description footer, first comment."""
+    import youtube
+    from datetime import timedelta
+    y = sc["youtube"]
+    kind = "L-" if vid.startswith("L-") else "S-" if vid.startswith("S-") else "short"
+    chap = ROOT / "out" / "jobs" / vid / "chapters.txt"
+    desc = y["description"].replace("{chapters}", chap.read_text() if chap.exists() else "").rstrip()
+    pl_id = None
+    pl = rules.get("playlists", {}).get(kind)
+    if pl:
+        try: pl_id = youtube.playlist(*pl)
+        except Exception as e: print("playlist lookup failed:", e)
+    if rules.get("footer"):
+        try: handle = youtube.channel_handle()
+        except Exception: handle = ""
+        desc += rules["footer"].format(playlist=f"https://www.youtube.com/playlist?list={pl_id}" if pl_id else "",
+                                       subscribe=f"https://www.youtube.com/{handle}?sub_confirmation=1" if handle else "")
+        desc = "\n".join(l for l in desc.split("\n") if not (l.startswith(("\u25b6", "\U0001f514")) and l.rstrip().endswith(":")))
+    delay = rules.get("publish_delay_min", {}).get(p, 0)
+    at = (datetime.now(timezone.utc) + timedelta(minutes=delay)).strftime("%Y-%m-%dT%H:%M:%SZ") if delay else None
+    cat = y.get("category") or rules.get("category", {}).get(kind, "22")
+    vid_id = youtube.upload(str(video), y["title"], desc, y.get("tags", []), y.get("ai_realistic", False), category=cat, publish_at=at)
+    print(f"uploaded {vid_id} (category {cat}, public at {at or 'now'})")
+    steps = []
+    thumb = ROOT / "out" / f"{vid}.jpg"
+    if thumb.exists(): steps.append(("thumbnail", lambda: youtube.set_thumbnail(vid_id, thumb)))
+    srt = ROOT / "out" / f"{vid}.srt"
+    if srt.exists(): steps.append(("captions", lambda: youtube.add_captions(vid_id, srt)))
+    if pl_id: steps.append(("playlist", lambda: youtube.add_to_playlist(pl_id, vid_id)))
+    text = y.get("comment") or rules.get("comment", {}).get(kind)
+    if text: steps.append(("comment", lambda: youtube.comment(vid_id, text)))
+    rec.pop("comment_pending", None)
+    for name, fn in steps:   # each extra is optional: a failure is logged, the upload still counts
+        try: fn(); print(f"{name} set")
+        except Exception as e:
+            print(f"{name} not set:", str(e)[:300])
+            if name == "comment": rec["comment_pending"] = {"id": vid_id, "text": text}   # private until publishAt: retry next run
+    return vid_id
+
+
 def main():
     cfg = json.loads((ROOT / "config.json").read_text())
     dry = os.environ.get("DRY_RUN") == "true"
@@ -24,6 +66,15 @@ def main():
         only = [x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
         platforms = [p for p in cfg["post_to"] if not only or p in only]
     print(f"Posting to: {platforms or 'nothing due'}")
+    if not dry:   # first comments that waited for their video to go public
+        for k, r in posted.items():
+            pend = r.get("comment_pending")
+            if pend:
+                try:
+                    import youtube; youtube.comment(pend["id"], pend["text"]); r.pop("comment_pending"); print("pending comment posted on", k)
+                except Exception as e:
+                    print("pending comment still waiting:", k, str(e)[:200])
+        LOG.write_text(json.dumps(posted, indent=2))
 
     # scripts/queue first (a script with "post_on": "YYYY-MM-DD" only goes out on that day, ahead of the rest),
     # then scripts/backlog as a fallback
@@ -66,17 +117,7 @@ def main():
         for p in plats:
             try:
                 if p in ("youtube", "youtube_long"):
-                    import youtube
-                    y = sc["youtube"]
-                    chap = ROOT / "out" / "jobs" / vid / "chapters.txt"
-                    desc = y["description"].replace("{chapters}", chap.read_text() if chap.exists() else "")
-                    rec[p] = youtube.upload(str(video), y["title"], desc, y.get("tags", []), y.get("ai_realistic", False))
-                    thumb = ROOT / "out" / f"{vid}.jpg"
-                    if thumb.exists():
-                        try:
-                            youtube.set_thumbnail(rec[p], thumb); print("thumbnail set")
-                        except Exception as e:
-                            print("thumbnail not set (is the channel phone-verified?):", e)
+                    rec[p] = publish_youtube(p, sc, vid, video, cfg.get("youtube_rules", {}), rec)
                 elif p == "instagram":
                     import instagram
                     rec["instagram"] = instagram.publish_reel(str(video), sc["instagram"]["caption"])

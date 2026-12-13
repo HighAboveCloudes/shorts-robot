@@ -22,7 +22,12 @@
    "plane crash survivor",
    "motivation",
    "never give up"
-  ]
+  ],
+  "title_tests": [
+   "She Fell 3 km From a Plane. Then She Walked Out of the Amazon Alone.",
+   "A 17-Year-Old Survived a 3 km Fall. The Jungle Was Worse."
+  ],
+  "comment": "Would you have stayed by the wreck, or followed the water like Juliane? 👇"
  },
  "render": "toon",
  "music": "warm",
