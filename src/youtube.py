@@ -4,7 +4,7 @@ import os, sys, time, urllib.parse
 from pathlib import Path
 from net import request, form
 
-SCOPES = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly"
+SCOPES = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly"  # force-ssl: captions + comments
 REDIRECT = "http://localhost"
 
 def consent_url(client_id):
