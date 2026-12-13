@@ -1,8 +1,6 @@
 {
  "id": "L-004",
  "style": "long",
- "render": "stick",
- "series": "",
  "voice": "am_onyx",
  "speed": 0.84,
  "sentence_gap": 0.8,
@@ -26,22 +24,24 @@
    "never give up"
   ]
  },
+ "render": "toon",
  "thumb": {
-  "visual": {
-   "type": "scene",
+  "scene": {
+   "bg": "river_wade",
    "figs": [
     {
+     "who": "juliane",
      "pose": "wade",
-     "hair": true,
-     "sling": true,
-     "x": -430,
-     "size": 1.2
+     "x": 560,
+     "y": 1060,
+     "face": "determined",
+     "water": true,
+     "size": 1.45,
+     "torn": true,
+     "sling": true
     }
    ],
-   "set": [
-    "jungle",
-    "river"
-   ]
+   "cam": "none"
   },
   "text": "11 DAYS",
   "side": "right"
@@ -51,20 +51,28 @@
    "lines": [
     "She opens her eyes on the ground."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "seats": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1030,
+     "face": "sleep",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "cam": "slow",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1030,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
@@ -72,21 +80,11 @@
     "Only leaves.",
     "Layer after layer of them, so thick that the light comes through green."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "seats": true
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle"
-    ],
-    "zoom": "out"
-   }
+   "bg": "canopy_top",
+   "fx": [
+    "fog"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
@@ -94,43 +92,55 @@
     "It's a row of three.",
     "The two seats next to her are empty."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "seats": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1030,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "cam": "in",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1030,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "The last thing she remembers is sitting on a plane next to her mother."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -120
-     },
-     {
-      "pose": "sit",
-      "x": 120,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "cabin"
-    ]
-   }
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "happy"
+    }
+   ],
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
@@ -138,82 +148,74 @@
     "She is seventeen years old.",
     "Her collarbone is broken."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Her glasses are gone.",
     "She is wearing one sandal."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Nobody knows she is alive.",
     "And in a forest this thick, nobody can see her from the air."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "size": 0.7
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle",
-     "searchplane"
-    ]
-   }
+   "bg": "canopy_top",
+   "fx": [
+    "searchplane"
+   ],
+   "cam": "out"
   },
   {
    "lines": [
     "This is the true story of Juliane Koepcke, and the eleven days it took her to walk out of the jungle."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow"
   },
   {
    "lines": [
@@ -221,25 +223,32 @@
     "Her parents were German zoologists.",
     "Her father studied birds and the rainforest."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "x": -200,
-      "hair": true,
-      "size": 1.05
-     },
-     {
-      "pose": "stand",
-      "x": 200,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   },
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 760,
+     "y": 1020,
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "pose": "stand",
+     "x": 1040,
+     "y": 1020,
+     "face": "happy"
+    },
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 1260,
+     "y": 1020,
+     "face": "happy",
+     "size": 0.7,
+     "glasses": true
+    }
+   ],
    "card": {
     "big": "LIMA, PERU",
     "small": "December 1971"
@@ -250,260 +259,218 @@
    "lines": [
     "Her mother was an ornithologist too, and the two of them worked at the natural history museum in Lima."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "x": -200,
-      "hair": true,
-      "size": 1.05
-     },
-     {
-      "pose": "stand",
-      "x": 200,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 760,
+     "y": 1020,
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "pose": "stand",
+     "x": 1040,
+     "y": 1020,
+     "face": "happy"
+    },
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 1260,
+     "y": 1020,
+     "face": "happy",
+     "size": 0.7,
+     "glasses": true
+    }
+   ]
   },
   {
    "lines": [
     "When Juliane was fourteen, her parents did something most parents would never do."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -80,
-      "size": 0.85
-     },
-     {
-      "pose": "stand",
-      "x": -330,
-      "hair": true,
-      "size": 1.05
-     },
-     {
-      "pose": "stand",
-      "x": -560,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "station"
-    ]
+   "map": {
+    "stage": "home"
    }
   },
   {
    "lines": [
     "They moved the family into the rainforest itself, to build a research station they called Panguana."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -80,
-      "size": 0.85
-     },
-     {
-      "pose": "stand",
-      "x": -330,
-      "hair": true,
-      "size": 1.05
-     },
-     {
-      "pose": "stand",
-      "x": -560,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "station"
-    ]
+   "map": {
+    "stage": "home"
    }
   },
   {
    "lines": [
     "So while other teenagers were learning about the jungle from books, Juliane was living in it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "x": -160
-     },
-     {
-      "pose": "walk",
-      "x": 160,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 520,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true,
+     "size": 0.85
+    },
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 300,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
     "She learned which animals were dangerous and which only looked dangerous.",
     "She learned how the forest sounds at night."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "x": -160
-     },
-     {
-      "pose": "walk",
-      "x": 160,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 520,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true,
+     "size": 0.85
+    },
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 300,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
     "And she learned something from her father that would later save her life.",
     "We'll come back to that."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "x": -160
-     },
-     {
-      "pose": "walk",
-      "x": 160,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 520,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true,
+     "size": 0.85
+    },
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 300,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
     "The school authorities didn't like a student living in the jungle, so she had to go back to Lima to finish her exams."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_street",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 900,
+     "y": 990,
+     "face": "sad",
+     "glasses": true,
+     "hold": "book"
+    }
+   ],
+   "cam": "left"
   },
   {
    "lines": [
     "On December 23rd, 1971, she graduated."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "cap": true
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "school_hall",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "graduate",
+     "x": 960,
+     "y": 880,
+     "face": "happy",
+     "glasses": true,
+     "hold": "cap"
+    }
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Her mother had wanted to fly back to the rainforest a few days earlier, to be home with Juliane's father for Christmas."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -150,
-      "cap": true
-     },
-     {
-      "pose": "stand",
-      "x": 150,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 820,
+     "y": 1020,
+     "face": "neutral",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "point",
+     "x": 1120,
+     "y": 1020,
+     "face": "sad",
+     "flip": true
+    }
+   ]
   },
   {
    "lines": [
     "But Juliane wanted to be at her graduation.",
     "So they waited, and booked the next flight that still had seats."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -150,
-      "cap": true
-     },
-     {
-      "pose": "stand",
-      "x": 150,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_home",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 820,
+     "y": 1020,
+     "face": "neutral",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "point",
+     "x": 1120,
+     "y": 1020,
+     "face": "sad",
+     "flip": true
+    }
+   ]
   },
   {
    "lines": [
     "That flight was on Christmas Eve.",
     "LANSA Flight 508, from Lima to the jungle town of Pucallpa."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [],
-    "set": [
-     "plane",
-     "clouds"
-    ]
+   "map": {
+    "stage": "flight"
    }
   },
   {
@@ -511,39 +478,39 @@
     "Her father had warned them about that airline.",
     "It didn't have a good reputation."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "station",
-     "jungle"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "But it was the only flight with seats left, and it was Christmas."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "station",
-     "jungle"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
@@ -551,38 +518,39 @@
     "Juliane took the window seat.",
     "Her mother sat next to her."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -120
-     },
-     {
-      "pose": "sit",
-      "x": 120,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "cabin"
-    ]
-   }
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "happy"
+    }
+   ],
+   "cam": "out",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "The flight was supposed to be short."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [],
-    "set": [
-     "plane",
-     "clouds"
-    ]
-   },
+   "bg": "airport",
+   "cam": "right",
    "card": {
     "big": "DECEMBER 24, 1971"
    },
@@ -594,103 +562,129 @@
     "The cabin shook.",
     "Bags fell out of the overhead bins."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -120
-     },
-     {
-      "pose": "sit",
-      "x": 120,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "cabin",
-     "storm"
-    ]
-   }
+   "bg": "cabin_storm",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "scared",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "scared"
+    }
+   ],
+   "fx": [
+    "storm"
+   ],
+   "cam": "shake",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "Outside the window, the sky flashed."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -120
-     },
-     {
-      "pose": "sit",
-      "x": 120,
-      "hair": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "cabin",
-     "storm"
-    ]
-   }
+   "bg": "cabin_storm",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1060,
+     "face": "scared",
+     "glasses": true
+    },
+    {
+     "who": "mom",
+     "pose": "sit",
+     "x": 960,
+     "y": 1060,
+     "face": "scared"
+    }
+   ],
+   "fx": [
+    "storm"
+   ],
+   "cam": "shake",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1060,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "Then lightning hit the plane."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [],
-    "set": [
-     "plane",
-     "storm",
-     "rain"
-    ]
-   }
+   "bg": "sky_storm",
+   "fx": [
+    "storm"
+   ],
+   "cam": "shake"
   },
   {
    "lines": [
     "The aircraft began to break apart in the air."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [],
-    "set": [
-     "plane",
-     "storm",
-     "rain"
-    ],
-    "zoom": "in"
-   }
+   "bg": "sky_break",
+   "fx": [
+    "storm",
+    "debris"
+   ],
+   "cam": "shake"
   },
   {
    "lines": [
     "And Juliane, still strapped into her row of three seats, fell out of the sky."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "fall",
-      "hair": true
-     }
-    ],
-    "set": [
-     "clouds",
-     "rain"
-    ]
-   }
+   "bg": "sky_fall",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 380,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "She fell about three thousand meters.",
     "That's roughly ten thousand feet."
+   ],
+   "bg": "sky_fall",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 380,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "rain"
    ],
    "visual": {
     "type": "number",
@@ -702,6 +696,20 @@
   {
    "lines": [
     "More than three kilometers of open air, with nothing around her but rain and wind."
+   ],
+   "bg": "sky_fall",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 380,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "rain"
    ],
    "visual": {
     "type": "number",
@@ -715,117 +723,163 @@
     "Years later, she described what the forest looked like from up there.",
     "She said the treetops looked like heads of broccoli."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "fall",
-      "hair": true
-     }
-    ],
-    "set": [
-     "treetops",
-     "clouds"
-    ]
-   }
+   "bg": "sky_fall",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 330,
+     "face": "scared",
+     "torn": true,
+     "size": 0.55
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow"
   },
   {
    "lines": [
     "Nobody can say for sure why she lived."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "fall",
-      "hair": true
-     }
-    ],
-    "set": [
-     "treetops",
-     "rain"
-    ]
-   }
+   "bg": "canopy_top",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 260,
+     "face": "scared",
+     "torn": true,
+     "size": 0.7
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Experts think the row of seats may have spun as it fell, almost like a helicopter blade, and slowed her down."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "fall",
-      "hair": true
-     }
-    ],
-    "set": [
-     "treetops",
-     "rain"
-    ]
-   }
+   "bg": "canopy_top",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 260,
+     "face": "scared",
+     "torn": true,
+     "size": 0.7
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "The storm's winds may have helped.",
     "And the jungle canopy was so thick that the branches broke her fall before the ground did."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "fall",
-      "hair": true
-     }
-    ],
-    "set": [
-     "treetops",
-     "rain"
-    ]
-   }
+   "bg": "canopy_top",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "fall",
+     "x": 960,
+     "y": 260,
+     "face": "scared",
+     "torn": true,
+     "size": 0.7
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Whatever the reason, Juliane hit the forest and survived."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "seats": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1030,
+     "face": "sleep",
+     "torn": true
+    }
+   ],
+   "cam": "in",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1030,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "Then everything went dark."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "seats": true,
-      "dim": true
-     }
-    ],
-    "set": [
-     "canopy"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1030,
+     "face": "sleep",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "seats": [
+    {
+     "x": 960,
+     "y": 1030,
+     "size": 1
+    }
+   ]
   },
   {
    "lines": [
     "When she wakes up, the first thing she does is take stock."
+   ],
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sit",
+     "x": 810,
+     "y": 1030,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "day": 1,
+   "seats": [
+    {
+     "x": 960,
+     "y": 1030,
+     "size": 1
+    }
    ],
    "card": {
     "big": "DAY 1",
@@ -839,179 +893,182 @@
     "There's a deep cut on her right arm.",
     "One eye is injured."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "A ligament in her knee is torn.",
     "She has a concussion."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "She has lost her glasses, and for her that is one of the hardest parts.",
     "Everything beyond arm's length is a blur."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "blur"
+   ],
+   "day": 1
   },
   {
    "lines": [
     "She has lost one of her sandals."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "And she is alone."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "size": 0.6
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ],
-    "zoom": "out"
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "sad",
+     "size": 0.6,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "out",
+   "day": 1
   },
   {
    "lines": [
     "She calls for her mother.",
     "There is no answer."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wave",
+     "x": 960,
+     "y": 1010,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "She searches the area around her seat.",
     "She doesn't find her mother."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true,
-      "x": -250,
-      "hold": "bag"
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ]
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "hold": "bag",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 1
   },
   {
    "lines": [
     "What she does find, in the wreckage, is a small bag of sweets."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true,
-      "x": -250,
-      "hold": "bag"
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ]
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "hold": "bag",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 1
   },
   {
    "lines": [
     "That bag of sweets will be her food."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "hold": "bag"
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "neutral",
+     "hold": "bag",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
@@ -1019,42 +1076,48 @@
     "The Amazon rainforest.",
     "It's hot."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy",
-     "rain"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "scared",
+     "size": 0.75,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 1
   },
   {
    "lines": [
     "It's wet.",
     "The ground is covered in roots and mud and rotting leaves."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy",
-     "rain"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "scared",
+     "size": 0.75,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 1
   },
   {
    "lines": [
@@ -1062,41 +1125,47 @@
     "There are no roads.",
     "There are no signs."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy",
-     "rain"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "scared",
+     "size": 0.75,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 1
   },
   {
    "lines": [
     "From the ground, every direction looks the same."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy",
-     "rain"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "scared",
+     "size": 0.75,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 1
   },
   {
    "lines": [
@@ -1104,63 +1173,66 @@
     "Panic and run.",
     "Or sit down and wait to be rescued."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1010,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "day": 1
   },
   {
    "lines": [
     "Juliane did neither."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ],
-    "zoom": "in"
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1010,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "Because she remembered what her father had told her."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -200,
-      "sling": true
-     },
-     {
-      "pose": "stand",
-      "x": 200,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 1100,
+     "y": 1040,
+     "face": "neutral",
+     "flip": true
+    },
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 780,
+     "y": 1040,
+     "face": "neutral",
+     "glasses": true,
+     "size": 0.85
+    }
+   ],
+   "fx": [
+    "dusk"
+   ]
   },
   {
    "lines": [
@@ -1168,46 +1240,41 @@
     "Follow it downstream.",
     "Small streams lead to bigger streams."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "stream",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 560,
+     "y": 1020,
+     "face": "determined"
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
     "Bigger streams lead to rivers.",
     "And rivers are where people live."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "stream",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "point",
+     "x": 560,
+     "y": 1020,
+     "face": "determined"
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
     "That was it.",
     "One rule."
    ],
+   "bg": "stream",
    "visual": {
     "type": "number",
     "value": 1,
@@ -1222,45 +1289,59 @@
     "She didn't need a map.",
     "She didn't need to see the whole way out."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
   },
   {
    "lines": [
     "She just needed to find water."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "stream",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 560,
+     "y": 1020,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 1
   },
   {
    "lines": [
     "She listens.",
     "Somewhere nearby, there is the sound of running water."
    ],
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "neutral",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 3,
    "card": {
     "big": "DAY 3",
     "red": true
@@ -1272,80 +1353,83 @@
     "She finds a tiny stream, barely more than a trickle between the roots.",
     "And she starts to follow it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "stream",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 560,
+     "y": 1020,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 3
   },
   {
    "lines": [
     "It is slow.",
     "She has one sandal, one good arm, a bad knee and blurry eyes."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "pain",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 3
   },
   {
    "lines": [
     "Sometimes the bank is too thick with plants to walk on, so she walks in the water itself."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "pain",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 3
   },
   {
    "lines": [
     "Above her, she hears airplanes.",
     "Search planes, looking for the crash."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle",
-     "searchplane"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wave",
+     "x": 960,
+     "y": 1010,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "searchplane"
+   ],
+   "day": 3
   },
   {
    "lines": [
@@ -1353,163 +1437,148 @@
     "She can hear them.",
     "But the canopy is so dense that they can't see her, and she can't signal them."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "size": 0.7
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle",
-     "searchplane"
-    ]
-   }
+   "bg": "canopy_top",
+   "fx": [
+    "searchplane"
+   ],
+   "cam": "out",
+   "day": 3
   },
   {
    "lines": [
     "After a while, the sound fades and the planes are gone."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "size": 0.7
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle",
-     "searchplane"
-    ]
-   }
+   "bg": "canopy_top",
+   "fx": [
+    "searchplane"
+   ],
+   "cam": "out",
+   "day": 3
   },
   {
    "lines": [
     "Imagine that moment.",
     "Help is literally flying over your head, and it can't reach you."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "canopy",
-     "jungle"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1010,
+     "face": "cry",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 3
   },
   {
    "lines": [
     "She keeps walking."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 3
   },
   {
    "lines": [
     "Along the way, she comes across part of the wreckage, and the bodies of other passengers still strapped into their seats."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ]
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "day": 3
   },
   {
    "lines": [
     "She stops at one of them.",
     "She later said she had to check, to make sure the woman wasn't her mother."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ]
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "day": 3
   },
   {
    "lines": [
     "It wasn't."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "cry",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "green"
+   ],
+   "cam": "slow",
+   "day": 3
   },
   {
    "lines": [
     "She keeps walking."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 4
   },
   {
    "lines": [
@@ -1517,38 +1586,18 @@
     "It gets wider.",
     "The water gets deeper."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
+   "map": {
+    "stage": "route",
+    "progress": 0.35
    }
   },
   {
    "lines": [
     "Her father's rule is working, one bend at a time."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
+   "map": {
+    "stage": "route",
+    "progress": 0.35
    }
   },
   {
@@ -1557,44 +1606,65 @@
     "The rainforest is never quiet.",
     "Insects bite her constantly."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "lie",
+     "x": 820,
+     "y": 1020,
+     "face": "sleep",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "night",
+    "fireflies"
+   ],
+   "cam": "slow",
+   "day": 5
   },
   {
    "lines": [
     "And in the morning, she gets up, and follows the water again."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "river",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 520,
+     "y": 1010,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "cam": "right",
+   "day": 5
   },
   {
    "lines": [
     "By now, the sweets are gone."
    ],
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1020,
+     "face": "sad",
+     "hold": "bag",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "day": 6,
    "card": {
     "big": "DAY 6",
     "red": true
@@ -1606,145 +1676,144 @@
     "She has no food.",
     "She drinks the river water, but she is getting weaker every day."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "kneel",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "pain",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 6
   },
   {
    "lines": [
     "And her arm is getting worse.",
     "Flies have laid eggs in the open cut."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1020,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 7
   },
   {
    "lines": [
     "The wound is now full of maggots, moving under her skin.",
     "She can't get them out."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle"
-    ]
-   }
+   "bg": "riverbank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1020,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 7
   },
   {
    "lines": [
     "The river is wider now, and it brings new dangers.",
     "On the banks there are caimans, a kind of crocodile."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "caiman"
-    ]
-   }
+   "bg": "caiman_bank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 420,
+     "y": 1000,
+     "face": "scared",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "left",
+   "day": 7
   },
   {
    "lines": [
     "She later described speckled caimans two and a half meters long."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "caiman"
-    ]
-   }
+   "bg": "caiman_bank",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 420,
+     "y": 1000,
+     "face": "scared",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "left",
+   "day": 7
   },
   {
    "lines": [
     "In the water itself, there are stingrays lying on the riverbed.",
     "Step on one, and it lashes out with its tail."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "stingray"
-    ]
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "scared",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 7
   },
   {
    "lines": [
     "She knows this, because she grew up in this forest.",
     "So she moves carefully, even though every part of her wants to hurry."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -350
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "stingray"
-    ]
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "scared",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 7
   },
   {
    "lines": [
@@ -1752,20 +1821,10 @@
     "The middle.",
     "Not the dramatic fall."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "rain"
-    ]
+   "map": {
+    "stage": "route",
+    "progress": 0.75,
+    "from": 0.35
    }
   },
   {
@@ -1773,40 +1832,32 @@
     "Not the rescue.",
     "Just day after day of walking, hungry and hurt, with no sign that anything will change."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "rain"
-    ]
+   "map": {
+    "stage": "route",
+    "progress": 0.75,
+    "from": 0.35
    }
   },
   {
    "lines": [
     "Later, when people asked her what she felt out there, she didn't say fear."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "river",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 520,
+     "y": 1010,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "dark"
+   ],
+   "day": 8
   },
   {
    "lines": [
@@ -1822,42 +1873,47 @@
     "Abandonment.",
     "The feeling that the whole world has gone on without you."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "size": 0.55
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy",
-     "river"
-    ],
-    "zoom": "out"
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 980,
+     "face": "sad",
+     "water": true,
+     "size": 0.5,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "cam": "out",
+   "day": 8
   },
   {
    "lines": [
     "And still, every morning, she does the same thing."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ]
-   }
+   "bg": "river",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 520,
+     "y": 1010,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "cam": "in",
+   "day": 8
   },
   {
    "lines": [
@@ -1865,26 +1921,41 @@
     "She finds the water.",
     "She follows it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 8
   },
   {
    "lines": [
     "On the ninth day, she sees something that doesn't belong in the jungle."
    ],
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 700,
+     "y": 1030,
+     "face": "shock",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 9,
    "card": {
     "big": "DAY 9",
     "red": true
@@ -1897,396 +1968,474 @@
     "A simple open hut by the river, with a roof made of palm leaves.",
     "Someone built this."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -400
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "hut"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "point",
+     "x": 260,
+     "y": 990,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 9
   },
   {
    "lines": [
     "People have been here."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true,
-      "x": -400
-     }
-    ],
-    "set": [
-     "jungle",
-     "river",
-     "hut"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "point",
+     "x": 260,
+     "y": 990,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "right",
+   "day": 9
   },
   {
    "lines": [
     "It's a camp used by local forest workers.",
     "And nobody is there."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -300
-     }
-    ],
-    "set": [
-     "hut",
-     "jungle"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 260,
+     "y": 990,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "day": 9
   },
   {
    "lines": [
     "Inside, she finds a can of petrol."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -300,
-      "hold": "can"
-     }
-    ],
-    "set": [
-     "hut"
-    ]
-   }
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 900,
+     "y": 1040,
+     "face": "neutral",
+     "hold": "can",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 9
   },
   {
    "lines": [
     "And once again, she remembers something her father did."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "kneel",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "station",
-     "jungle"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "kneel",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "hold": "can"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ]
   },
   {
    "lines": [
     "She had once watched him treat an infected wound on one of their pets by pouring petrol on it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "kneel",
-      "x": 0,
-      "size": 1.1
-     }
-    ],
-    "set": [
-     "station",
-     "jungle"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "dad",
+     "pose": "kneel",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "hold": "can"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ]
   },
   {
    "lines": [
     "So she does the same thing to herself.",
     "She pours the petrol into the wound on her arm."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "hold": "can"
-     }
-    ],
-    "set": [
-     "hut"
-    ]
-   }
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1040,
+     "face": "pain",
+     "hold": "can",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 9
   },
   {
    "lines": [
     "The maggots start to come out."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true
-     }
-    ],
-    "set": [
-     "hut"
-    ],
-    "zoom": "in"
-   }
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1040,
+     "face": "pain",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 9
   },
   {
    "lines": [
     "It is painful, and it is disgusting, and it works."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true
-     }
-    ],
-    "set": [
-     "hut"
-    ]
-   }
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1040,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "day": 9
   },
   {
    "lines": [
     "She is too weak to go on.",
     "So she stays at the shelter, and she rests."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "x": -250
-     }
-    ],
-    "set": [
-     "hut",
-     "river"
-    ]
-   }
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "lie",
+     "x": 800,
+     "y": 1040,
+     "face": "sleep",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "slow",
+   "day": 9
   },
   {
    "lines": [
     "Hours later, she hears voices."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "lie",
-      "hair": true,
-      "x": -250
-     }
-    ],
-    "set": [
-     "hut",
-     "river"
-    ]
-   },
+   "bg": "hut_inside",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 860,
+     "y": 1040,
+     "face": "shock",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "in",
+   "day": 10,
    "chapter": "Voices"
   },
   {
    "lines": [
     "The forest workers are coming back to their camp."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -350,
-      "sling": true
-     },
-     {
-      "pose": "walk",
-      "x": 150,
-      "flip": true
-     },
-     {
-      "pose": "walk",
-      "x": 380,
-      "flip": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "hut",
-     "jungle"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "worker1",
+     "pose": "walk",
+     "x": 1500,
+     "y": 990,
+     "face": "shock",
+     "flip": true
+    },
+    {
+     "who": "worker2",
+     "pose": "walk",
+     "x": 1720,
+     "y": 990,
+     "face": "neutral",
+     "flip": true
+    },
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 300,
+     "y": 990,
+     "face": "scared",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "left",
+   "day": 10
   },
   {
    "lines": [
     "And they find a teenage girl there, covered in insect bites, with an infected arm, alone in the middle of the rainforest."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -350,
-      "sling": true
-     },
-     {
-      "pose": "walk",
-      "x": 150,
-      "flip": true
-     },
-     {
-      "pose": "walk",
-      "x": 380,
-      "flip": true,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "hut",
-     "jungle"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "worker1",
+     "pose": "walk",
+     "x": 1500,
+     "y": 990,
+     "face": "shock",
+     "flip": true
+    },
+    {
+     "who": "worker2",
+     "pose": "walk",
+     "x": 1720,
+     "y": 990,
+     "face": "neutral",
+     "flip": true
+    },
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 300,
+     "y": 990,
+     "face": "scared",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "left",
+   "day": 10
   },
   {
    "lines": [
     "Her parents had made sure she spoke Spanish.",
     "So she is able to tell them who she is, and what happened."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -300,
-      "sling": true
-     },
-     {
-      "pose": "stand",
-      "x": 100
-     },
-     {
-      "pose": "stand",
-      "x": 320,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "hut"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 300,
+     "y": 990,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    },
+    {
+     "who": "worker1",
+     "pose": "stand",
+     "x": 1300,
+     "y": 990,
+     "face": "sad",
+     "flip": true
+    },
+    {
+     "who": "worker2",
+     "pose": "stand",
+     "x": 1520,
+     "y": 990,
+     "face": "shock",
+     "flip": true
+    },
+    {
+     "who": "worker3",
+     "pose": "stand",
+     "x": 1740,
+     "y": 990,
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "day": 10
   },
   {
    "lines": [
     "She was on the plane that went down."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "x": -300,
-      "sling": true
-     },
-     {
-      "pose": "stand",
-      "x": 100
-     },
-     {
-      "pose": "stand",
-      "x": 320,
-      "size": 1.05
-     }
-    ],
-    "set": [
-     "hut"
-    ]
-   }
+   "bg": "hut",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 300,
+     "y": 990,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    },
+    {
+     "who": "worker1",
+     "pose": "stand",
+     "x": 1300,
+     "y": 990,
+     "face": "sad",
+     "flip": true
+    },
+    {
+     "who": "worker2",
+     "pose": "stand",
+     "x": 1520,
+     "y": 990,
+     "face": "shock",
+     "flip": true
+    },
+    {
+     "who": "worker3",
+     "pose": "stand",
+     "x": 1740,
+     "y": 990,
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "day": 10
   },
   {
    "lines": [
     "The men clean her wounds with gasoline."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     },
-     {
-      "pose": "sit",
-      "x": -280
-     },
-     {
-      "pose": "sit",
-      "x": 280
-     }
-    ],
-    "set": [
-     "canoe",
-     "river",
-     "jungle"
-    ]
+   "bg": "canoe_river",
+   "figs": [
+    {
+     "who": "worker1",
+     "pose": "sitground",
+     "x": 560,
+     "y": 930,
+     "face": "neutral"
+    },
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 900,
+     "y": 930,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    },
+    {
+     "who": "worker2",
+     "pose": "sitground",
+     "x": 1240,
+     "y": 930,
+     "face": "neutral"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "right",
+   "day": 10,
+   "canoe": {
+    "x": 960,
+    "y": 960
    }
   },
   {
    "lines": [
     "Then they put her in a canoe, and for eleven hours, they take her down the river toward a more inhabited area."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "sit",
-      "hair": true,
-      "sling": true
-     },
-     {
-      "pose": "sit",
-      "x": -280
-     },
-     {
-      "pose": "sit",
-      "x": 280
-     }
-    ],
-    "set": [
-     "canoe",
-     "river",
-     "jungle"
-    ]
+   "bg": "canoe_river",
+   "figs": [
+    {
+     "who": "worker1",
+     "pose": "sitground",
+     "x": 560,
+     "y": 930,
+     "face": "neutral"
+    },
+    {
+     "who": "juliane",
+     "pose": "sitground",
+     "x": 900,
+     "y": 930,
+     "face": "sad",
+     "torn": true,
+     "sling": true
+    },
+    {
+     "who": "worker2",
+     "pose": "sitground",
+     "x": 1240,
+     "y": 930,
+     "face": "neutral"
+    }
+   ],
+   "fx": [
+    "dusk"
+   ],
+   "cam": "right",
+   "day": 10,
+   "canoe": {
+    "x": 960,
+    "y": 960
    }
   },
   {
    "lines": [
     "On the eleventh day after the crash, Juliane Koepcke is flown to a hospital."
    ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "happy",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in",
+   "day": 11,
    "card": {
     "big": "DAY 11",
     "red": true
@@ -2296,21 +2445,20 @@
    "lines": [
     "She made it out."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -250
-     }
-    ],
-    "set": [
-     "hospital"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "happy",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
+   "day": 11
   },
   {
    "lines": [
@@ -2339,6 +2487,11 @@
    "lines": [
     "Investigators believe that as many as fourteen other people actually survived the fall itself."
    ],
+   "bg": "wreck",
+   "fx": [
+    "dark"
+   ],
+   "cam": "slow",
    "visual": {
     "type": "number",
     "value": 14,
@@ -2350,6 +2503,11 @@
    "lines": [
     "But they were too badly hurt to move, and they died waiting for a rescue that came too late."
    ],
+   "bg": "wreck",
+   "fx": [
+    "dark"
+   ],
+   "cam": "slow",
    "visual": {
     "type": "number",
     "value": 14,
@@ -2362,82 +2520,78 @@
     "Juliane helped the search teams find the crash site.",
     "On January 12th, 1972, they found her mother's body."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "sling": true,
-      "x": -300
-     },
-     {
-      "pose": "stand",
-      "x": 100
-     },
-     {
-      "pose": "stand",
-      "x": 320
-     }
-    ],
-    "set": [
-     "jungle",
-     "wreck"
-    ]
-   }
+   "bg": "wreck",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 420,
+     "y": 1040,
+     "face": "sad",
+     "sling": true
+    },
+    {
+     "who": "man",
+     "pose": "stand",
+     "x": 680,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "green"
+   ]
   },
   {
    "lines": [
     "Now, here's the part of the story that surprises people."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_street",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 900,
+     "y": 990,
+     "face": "neutral",
+     "glasses": true
+    }
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "You would expect someone who went through that to never want to see the jungle again."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true
-     }
-    ],
-    "set": [
-     "city"
-    ]
-   }
+   "bg": "lima_street",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 900,
+     "y": 990,
+     "face": "neutral",
+     "glasses": true
+    }
+   ],
+   "cam": "out"
   },
   {
    "lines": [
     "Juliane went back."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk",
-      "hair": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "in"
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "walk",
+     "x": 520,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    }
+   ],
+   "cam": "right"
   },
   {
    "lines": [
@@ -2445,41 +2599,36 @@
     "She earned a doctorate.",
     "She returned to Peru to study bats in the rainforest."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -200
-     }
-    ],
-    "set": [
-     "jungle",
-     "station",
-     "bat"
-    ]
-   }
+   "bg": "lab",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 460,
+     "y": 1050,
+     "face": "happy",
+     "glasses": true,
+     "hold": "book"
+    }
+   ]
   },
   {
    "lines": [
     "And after her father died, she became the director of Panguana, the same research station in the same jungle she grew up in."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -200
-     }
-    ],
-    "set": [
-     "jungle",
-     "station",
-     "bat"
-    ]
-   }
+   "bg": "bats_dusk",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "point",
+     "x": 1500,
+     "y": 1050,
+     "face": "happy",
+     "glasses": true,
+     "flip": true
+    }
+   ],
+   "cam": "in"
   },
   {
    "lines": [
@@ -2487,65 +2636,53 @@
     "The famous filmmaker Werner Herzog had been scheduled to be on that same flight.",
     "He wasn't on it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -300
-     },
-     {
-      "pose": "stand",
-      "x": 0
-     }
-    ],
-    "set": [
-     "jungle",
-     "camera"
-    ]
-   }
+   "bg": "airport",
+   "cam": "right"
   },
   {
    "lines": [
     "Decades later, in 1998, he took Juliane back to the crash site and made a documentary about her called Wings of Hope."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true,
-      "x": -300
-     },
-     {
-      "pose": "stand",
-      "x": 0
-     }
-    ],
-    "set": [
-     "jungle",
-     "camera"
-    ]
-   }
+   "bg": "jungle_floor",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 620,
+     "y": 1010,
+     "face": "neutral",
+     "glasses": true
+    },
+    {
+     "who": "herzog",
+     "pose": "stand",
+     "x": 1240,
+     "y": 1010,
+     "face": "neutral",
+     "flip": true,
+     "hold": "camera"
+    }
+   ],
+   "fx": [
+    "green"
+   ]
   },
   {
    "lines": [
     "When she talks about the rainforest today, she doesn't talk about it as the place that almost killed her."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand",
-      "hair": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "canopy"
-    ]
-   }
+   "bg": "station",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    }
+   ],
+   "cam": "in"
   },
   {
    "lines": [
@@ -2561,21 +2698,20 @@
     "Juliane didn't survive because she was fearless.",
     "She said herself that she felt completely alone."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
-   },
+   "bg": "river_wade",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1030,
+     "face": "sad",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow",
    "chapter": "The lesson"
   },
   {
@@ -2583,20 +2719,9 @@
     "She didn't survive because she knew the way out.",
     "She had no idea where she was."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
+   "map": {
+    "stage": "route",
+    "progress": 1
    }
   },
   {
@@ -2605,107 +2730,95 @@
     "Find the water.",
     "Follow it downstream."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "creek",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "water": true,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow"
   },
   {
    "lines": [
     "She didn't need to see the whole path.",
     "She only needed the next bend in the river."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "wade",
-      "hair": true,
-      "sling": true
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "river_sunset",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1050,
+     "face": "determined",
+     "water": true,
+     "size": 0.7,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow"
   },
   {
    "lines": [
     "When your plan falls apart, and sometimes it will, you won't be able to see the way out either.",
     "You don't need to."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand"
-     }
-    ],
-    "set": [
-     "jungle",
-     "stream"
-    ]
-   }
+   "bg": "jungle_dense",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "stand",
+     "x": 960,
+     "y": 1000,
+     "face": "determined",
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "in"
   },
   {
    "lines": [
     "Find your water.",
     "And follow it."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "walk"
-     }
-    ],
-    "set": [
-     "jungle",
-     "river"
-    ],
-    "zoom": "slow"
-   }
+   "bg": "river_sunset",
+   "figs": [
+    {
+     "who": "juliane",
+     "pose": "wade",
+     "x": 960,
+     "y": 1050,
+     "face": "happy",
+     "water": true,
+     "size": 0.7,
+     "torn": true,
+     "sling": true
+    }
+   ],
+   "cam": "slow"
   },
   {
    "lines": [
     "If this story stayed with you, the next one is about 28 men trapped in the ice of Antarctica, with no radio and no rescue coming."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand"
-     }
-    ],
-    "set": []
-   }
+   "bg": "antarctic",
+   "cam": "slow"
   },
   {
    "lines": [
     "It's on the screen now."
    ],
-   "visual": {
-    "type": "scene",
-    "figs": [
-     {
-      "pose": "stand"
-     }
-    ],
-    "set": []
-   }
+   "bg": "antarctic",
+   "cam": "slow"
   }
  ]
 }
