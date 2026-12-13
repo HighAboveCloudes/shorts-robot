@@ -1,0 +1,28 @@
+name: Sample frames
+on:
+  workflow_dispatch:
+    inputs:
+      script: {description: "Script file under scripts/long, e.g. L-004", required: true}
+      scenes: {description: "Scene numbers, e.g. 0,5,12 (empty = all)", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22", cache: npm, cache-dependency-path: editor/package-lock.json}
+      - run: |
+          pip install -q numpy soundfile kokoro-onnx==0.6.1
+          cd editor && npm ci --silent
+      - run: python src/toon_stills.py "scripts/long/${{ inputs.script }}.json" "${{ inputs.scenes }}"
+      - run: |
+          git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p /tmp/st && cp out/stills/*.png /tmp/st/
+          git checkout --orphan stills && git rm -rfq . && cp /tmp/st/*.png .
+          git add *.png && git commit -qm "Stills ${{ inputs.script }}" && git push -f origin stills

@@ -5,6 +5,7 @@ import {Explainer, ExplainerProps} from './Explainer';
 import {Short, ShortProps, FPS} from './Short';
 import {Long, LongProps} from './Long';
 import {LongStick, LongStickProps} from './LongStick';
+import {LongToon, LongToonProps} from './LongToon';
 import {Thumb, ThumbProps} from './Thumb';
 
 const defaults: ShortProps = {
@@ -22,6 +23,9 @@ export const Root: React.FC = () => (
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
   <Composition id="LongStick" component={LongStick} width={1920} height={1080} fps={FPS} durationInFrames={150}
     defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps}
+    calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
+  <Composition id="LongToon" component={LongToon} width={1920} height={1080} fps={FPS} durationInFrames={150}
+    defaultProps={{durationSec: 5, voice: '', words: [], scenes: []} as LongToonProps}
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
   <Still id="LongStickStill" component={LongStick} width={1920} height={1080} defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps} />
   <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: '', text: 'THEY LAUGHED'} as ThumbProps} />

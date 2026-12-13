@@ -1,0 +1,171 @@
+// Illustrated long-form 16:9: painted AI backgrounds (no people, made on the laptop) + code-drawn cartoon
+// characters (Toon) + weather, a story map and a running DAY counter, so the story reads with the sound off.
+import React from 'react';
+import {AbsoluteFill, Audio, Img, Sequence, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
+import '@fontsource/anton/400.css';
+import '@fontsource/inter/800.css';
+import type {Word} from './Short';
+import {Card, Chapter, Subs} from './Long';
+import {GridViz, NumberViz, SVisual} from './LongStick';
+import {SeatRow, Toon, ToonFig} from './Toon';
+
+const FPS = 30;
+const RED = '#FF3348';
+const INK = '#1e1a17';
+
+export type MapSpec = {stage: 'home' | 'flight' | 'crash' | 'route'; progress?: number; from?: number};
+export type TScene = {s: number; e: number; bg?: string; figs?: ToonFig[]; fx?: string[]; cam?: string; day?: number; map?: MapSpec;
+  visual?: SVisual; chapter?: {n: number; title: string}; card?: {big: string; small?: string; red?: boolean}; seats?: {x: number; y: number; size?: number; rot?: number}[]; canoe?: {x: number; y: number; size?: number}};
+export type LongToonProps = {durationSec: number; voice: string; words: Word[]; scenes: TScene[]; fadeIn?: number; subs?: boolean};
+
+// ---------- weather / light ----------
+const Fx: React.FC<{fx: string[]}> = ({fx}) => {
+  const f = useCurrentFrame();
+  const t = f / FPS;
+  const has = (k: string) => fx.includes(k);
+  return (
+    <>
+      {has('dusk') && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,140,60,.25), rgba(80,30,60,.25))', mixBlendMode: 'multiply'}} />}
+      {has('dark') && <AbsoluteFill style={{background: 'rgba(20,30,50,.45)', mixBlendMode: 'multiply'}} />}
+      {has('night') && <AbsoluteFill style={{background: 'rgba(10,20,55,.72)', mixBlendMode: 'multiply'}} />}
+      {has('green') && <AbsoluteFill style={{background: 'rgba(60,120,60,.18)', mixBlendMode: 'multiply'}} />}
+      {has('fog') && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,255,255,.0), rgba(230,235,230,.35) 60%, rgba(255,255,255,.1))'}} />}
+      {(has('rain') || has('storm')) && <svg width={1920} height={1080} style={{position: 'absolute'}}>
+        {new Array(110).fill(0).map((_, i) => {
+          const x = random(`rx${i}`) * 2100 - 100, sp = 26 + 10 * random(`rv${i}`);
+          const y = ((random(`ry${i}`) * 1200 + f * sp) % 1200) - 80;
+          return <line key={i} x1={x} y1={y} x2={x - 12} y2={y + 46} stroke="#dfe9f2" strokeWidth={2.5} opacity={0.55} />;
+        })}</svg>}
+      {has('storm') && (f % 70 < 3 || (f % 70 > 7 && f % 70 < 9)) && <AbsoluteFill style={{background: '#fff', opacity: 0.55}} />}
+      {has('debris') && <svg width={1920} height={1080} style={{position: 'absolute'}}>{new Array(18).fill(0).map((_, i) => {
+        const a = random(`da${i}`) * 6.28, v = 8 + 14 * random(`dv${i}`), x = 1000 + Math.cos(a) * v * f, y = 480 + Math.sin(a) * v * f * 0.7 + 0.3 * f * f * 0.05;
+        return <rect key={i} x={x} y={y} width={18 + 30 * random(`dw${i}`)} height={10 + 14 * random(`dh${i}`)} fill={i % 3 ? '#e9e6df' : '#9aa0a6'} stroke={INK} strokeWidth={3}
+          transform={`rotate(${f * (5 + i)} ${x} ${y})`} />;
+      })}</svg>}
+      {has('fireflies') && <svg width={1920} height={1080} style={{position: 'absolute'}}>{new Array(26).fill(0).map((_, i) =>
+        <circle key={i} cx={random(`fx${i}`) * 1920 + 30 * Math.sin(t + i)} cy={300 + random(`fy${i}`) * 600 + 20 * Math.cos(t * 0.7 + i)} r={4}
+          fill="#f6f2a0" opacity={0.4 + 0.4 * Math.sin(t * 3 + i)} />)}</svg>}
+      {has('searchplane') && (() => {
+        const x = ((f * 9) % 2600) - 340;
+        return <svg width={1920} height={1080} style={{position: 'absolute'}}><g transform={`translate(${x} 120)`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+          <path d="M 0 30 L 170 26 Q 210 32 170 44 L 0 46 Z" fill="#e9e4da" /><path d="M 70 32 L 40 -14 L 62 -14 L 104 32 Z M 70 44 L 40 88 L 62 88 L 104 44 Z M 4 32 L -10 4 L 8 4 L 24 32" fill="#d23b33" />
+          {[40, 70, 100, 130].map((wx) => <circle key={wx} cx={wx} cy={37} r={4} fill="#5a7b9a" strokeWidth={2} />)}</g></svg>;
+      })()}
+    </>
+  );
+};
+
+// ---------- map (stylised Peru: coast, Andes, jungle) ----------
+const MapView: React.FC<{m: MapSpec; len: number}> = ({m, len}) => {
+  const f = useCurrentFrame();
+  const lima = [520, 800], puc = [1380, 330], crash = [1230, 560], hut = [1490, 470], pang = [1210, 640];
+  const stopAt = 0.82; // where the plane went down along the line
+  const fl = m.stage === 'flight' ? interpolate(f, [10, len - 10], [0, stopAt * 0.9], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : m.stage === 'home' ? 0 : 1;
+  const k = Math.min(fl, stopAt);
+  const px = lima[0] + (crash[0] - lima[0]) * (k / stopAt), py = lima[1] + (crash[1] - lima[1]) * (k / stopAt);
+  const river = `M ${crash[0]} ${crash[1]} C 1290 600, 1330 520, 1370 540 S 1440 520, ${hut[0]} ${hut[1]}`;
+  const rp = m.stage === 'route' ? interpolate(f, [8, Math.max(9, len - 8)], [m.from ?? 0, m.progress ?? 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
+  const lab = (x: number, y: number, s: string, c = INK) => <text x={x} y={y} fontFamily="Inter" fontWeight={800} fontSize={34} fill={c} stroke="#f4ead2" strokeWidth={8} paintOrder="stroke" letterSpacing={3}>{s}</text>;
+  return (
+    <AbsoluteFill style={{background: '#8ec3d8'}}>
+      <svg width={1920} height={1080}>
+        <defs><pattern id="tree" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="20" cy="22" r="12" fill="#3f7d45" /><circle cx="48" cy="48" r="10" fill="#4b8c4f" /></pattern></defs>
+        <path d="M 640 0 L 1920 0 L 1920 1080 L 820 1080 Q 700 900 560 860 Q 470 800 420 640 Q 380 420 520 200 Z" fill="#e8d9b0" stroke={INK} strokeWidth={6} />
+        <path d="M 900 0 L 1920 0 L 1920 1080 L 1080 1080 Q 1000 800 1040 600 Q 1060 380 900 0 Z" fill="#5f9e5c" />
+        <path d="M 900 0 L 1920 0 L 1920 1080 L 1080 1080 Q 1000 800 1040 600 Q 1060 380 900 0 Z" fill="url(#tree)" />
+        {new Array(9).fill(0).map((_, i) => <path key={i} d={`M ${640 + i * 40} ${980 - i * 105} l 50 -90 l 50 90 Z`} fill="#a98a62" stroke={INK} strokeWidth={4} />)}
+        <path d="M 1500 0 C 1460 200, 1420 300, 1400 340 S 1340 500, 1300 620 S 1280 900, 1320 1080" fill="none" stroke="#5aa6d1" strokeWidth={12} />
+        <path d="M 1700 300 C 1600 380, 1540 430, 1490 470 C 1440 520, 1380 530, 1370 540" fill="none" stroke="#5aa6d1" strokeWidth={8} />
+        {lab(60, 980, 'PACIFIC OCEAN', '#2b5d78')}{lab(700, 120, 'ANDES')}{lab(1560, 980, 'AMAZON RAINFOREST', '#1f4a23')}
+        <circle cx={lima[0]} cy={lima[1]} r={14} fill={INK} />{lab(lima[0] - 140, lima[1] + 10, 'LIMA')}
+        <circle cx={puc[0]} cy={puc[1]} r={14} fill={INK} />{lab(puc[0] + 24, puc[1] + 10, 'PUCALLPA')}
+        {m.stage !== 'flight' || true ? <line x1={lima[0]} y1={lima[1]} x2={puc[0]} y2={puc[1]} stroke={INK} strokeWidth={5} strokeDasharray="16 14" opacity={m.stage === 'home' ? 0.5 : 0.35} /> : null}
+        {m.stage === 'home' && <><circle cx={pang[0]} cy={pang[1]} r={12} fill="#f2d24b" stroke={INK} strokeWidth={4} />{lab(pang[0] - 250, pang[1] + 50, 'PANGUANA')}</>}
+        {m.stage !== 'home' && <line x1={lima[0]} y1={lima[1]} x2={px} y2={py} stroke={RED} strokeWidth={7} />}
+        {m.stage !== 'home' && fl < stopAt && <g transform={`translate(${px} ${py}) rotate(${Math.atan2(crash[1] - lima[1], crash[0] - lima[0]) * 57.3})`}>
+          <path d="M -40 -6 L 30 -6 Q 46 0 30 6 L -40 6 Z M -6 -6 L -22 -36 L -8 -36 L 14 -6 Z M -6 6 L -22 36 L -8 36 L 14 6 Z" fill="#fff" stroke={INK} strokeWidth={4} /></g>}
+        {fl >= stopAt && <g transform={`translate(${crash[0]} ${crash[1]})`} stroke={RED} strokeWidth={12} strokeLinecap="round"><line x1={-26} y1={-26} x2={26} y2={26} /><line x1={26} y1={-26} x2={-26} y2={26} /></g>}
+        {fl >= stopAt && m.stage === 'crash' && lab(crash[0] - 190, crash[1] + 70, 'DEC 24, 1971', RED)}
+        {m.stage === 'route' && <>
+          <path d={river} fill="none" stroke="#2f7fb0" strokeWidth={10} />
+          <path d={river} fill="none" stroke="#f2d24b" strokeWidth={10} pathLength={1} strokeDasharray={`${rp} 1`} />
+          {rp > 0.98 && <><path d={`M ${hut[0] - 26} ${hut[1] - 10} L ${hut[0]} ${hut[1] - 34} L ${hut[0] + 26} ${hut[1] - 10} Z`} fill="#c49a5a" stroke={INK} strokeWidth={4} />{lab(hut[0] + 30, hut[1] - 40, 'HUT')}</>}
+        </>}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+const Canoe: React.FC<{x: number; y: number; size?: number}> = ({x, y, size = 1}) => {
+  const f = useCurrentFrame();
+  return (
+    <g transform={`translate(${x} ${y + 4 * Math.sin(f / 14)}) scale(${size})`} stroke={INK} strokeWidth={6} strokeLinejoin="round">
+      <path d="M -520 -60 Q -470 30 -300 40 L 300 40 Q 470 30 520 -60 Q 0 -30 -520 -60 Z" fill="#7a4f2c" />
+      <path d="M -480 -50 Q 0 -22 480 -50" fill="none" stroke="#a87545" strokeWidth={8} />
+      <path d={`M -560 40 q 40 -14 80 0 t 80 0 M 380 44 q 40 -14 80 0 t 80 0`} fill="none" stroke="#d9c4a0" strokeWidth={4} />
+    </g>
+  );
+};
+
+const DayBadge: React.FC<{day: number}> = ({day}) => (
+  <div style={{position: 'absolute', top: 40, left: 48, background: 'rgba(0,0,0,.72)', borderRadius: 14, padding: '10px 26px 8px', border: `3px solid ${RED}`}}>
+    <span style={{fontFamily: 'Anton', fontSize: 54, color: '#fff', letterSpacing: 2}}>DAY <span style={{color: RED}}>{day}</span></span>
+  </div>
+);
+
+const SceneView: React.FC<{sc: TScene; len: number; idx: number}> = ({sc, len, idx}) => {
+  const f = useCurrentFrame();
+  if (sc.map) return <MapView m={sc.map} len={len} />;
+  const cam = sc.cam || (idx % 2 ? 'in' : 'out');
+  const p = interpolate(f, [0, len], [0, 1]);
+  let sc0 = 1.06, sc1 = 1.0, x0 = 0, x1 = 0;
+  if (cam === 'none') { sc0 = sc1 = 1.0; }
+  if (cam === 'in') { sc0 = 1.0; sc1 = 1.07; }
+  if (cam === 'slow') { sc0 = 1.0; sc1 = 1.14; }
+  if (cam === 'left') { sc0 = sc1 = 1.08; x0 = 40; x1 = -40; }
+  if (cam === 'right') { sc0 = sc1 = 1.08; x0 = -40; x1 = 40; }
+  const shake = cam === 'shake' ? `translate(${6 * Math.sin(f * 1.7)}px, ${5 * Math.sin(f * 2.3)}px)` : '';
+  const zoom = sc0 + (sc1 - sc0) * p, tx = x0 + (x1 - x0) * p;
+  return (
+    <AbsoluteFill style={{transform: `${shake} translateX(${tx}px) scale(${zoom})`, transformOrigin: '50% 62%'}}>
+      {sc.bg ? <Img src={staticFile(sc.bg)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: (sc.fx || []).includes('blur') ? 'blur(9px)' : undefined}} /> : <AbsoluteFill style={{background: '#0b0b0b'}} />}
+      <svg width={1920} height={1080} style={{position: 'absolute'}}>
+        {(sc.seats || []).map((s, i) => <SeatRow key={i} {...s} />)}
+        {(sc.figs || []).map((fg, i) => <Toon key={i} f={fg} />)}
+        {sc.canoe && <Canoe {...sc.canoe} />}
+      </svg>
+      <Fx fx={sc.fx || []} />
+      {sc.visual && sc.visual.type !== 'scene' && <AbsoluteFill style={{background: 'rgba(0,0,0,.72)'}}>
+        {sc.visual.type === 'number' ? <NumberViz v={sc.visual} /> : <GridViz v={sc.visual as Extract<SVisual, {type: 'grid'}>} />}
+      </AbsoluteFill>}
+    </AbsoluteFill>
+  );
+};
+
+export const LongToon: React.FC<LongToonProps> = (p) => {
+  const f = useCurrentFrame();
+  const now = f / FPS;
+  const cur = p.scenes.find((s) => now >= s.s && now < s.e);
+  const hideSubs = p.subs === false || p.scenes.some((s) => (s.card && now >= s.s && now < s.e) || (s.chapter && !s.card && now >= s.s && now < s.s + 2.8));
+  const fadeIn = p.fadeIn ? interpolate(f, [0, p.fadeIn * FPS], [1, 0], {extrapolateRight: 'clamp'}) : 0;
+  const pop = cur && cur.day ? spring({frame: f - Math.round(cur.s * FPS), fps: FPS, config: {damping: 14}}) : 1;
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      {p.scenes.map((sc, i) => {
+        const from = Math.round(sc.s * FPS), len = Math.max(1, Math.round(sc.e * FPS) - from);
+        return (
+          <Sequence key={i} from={from} durationInFrames={len}>
+            <SceneView sc={sc} len={len} idx={i} />
+            {sc.card && <Card {...sc.card} />}
+            {sc.chapter && !sc.card && <Sequence durationInFrames={Math.min(len, 84)}><Chapter {...sc.chapter} /></Sequence>}
+          </Sequence>
+        );
+      })}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, transparent 62%, rgba(0,0,0,.45) 100%)'}} />
+      {cur && cur.day && !cur.card && !cur.map && <div style={{transform: `scale(${0.9 + 0.1 * pop})`, transformOrigin: '0 0'}}><DayBadge day={cur.day} /></div>}
+      {!hideSubs && <Subs words={p.words} />}
+      <AbsoluteFill style={{background: '#000', opacity: fadeIn}} />
+      {p.voice && <Audio src={staticFile(p.voice)} />}
+    </AbsoluteFill>
+  );
+};

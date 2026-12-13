@@ -199,7 +199,7 @@ const Words: React.FC<{text: string; size: number}> = ({text, size}) => (
   <>{text.split(' ').map((w, i) => <span key={i} style={{color: w.includes('*') ? RED : '#fff', marginRight: size * 0.22, display: 'inline-block'}}>{w.replace(/[*]/g, '')}</span>)}</>
 );
 
-const NumberViz: React.FC<{v: Extract<SVisual, {type: 'number'}>}> = ({v}) => {
+export const NumberViz: React.FC<{v: Extract<SVisual, {type: 'number'}>}> = ({v}) => {
   const f = useCurrentFrame();
   const n = Math.round(interpolate(f, [0, 30], [v.from ?? 0, v.value], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
   const pop = spring({frame: f - 30, fps: FPS, config: {damping: 9, stiffness: 200}});
@@ -221,7 +221,7 @@ const Mini: React.FC<{x: number; y: number; red: boolean; s: number}> = ({x, y, 
   </g>
 );
 
-const GridViz: React.FC<{v: Extract<SVisual, {type: 'grid'}>}> = ({v}) => {
+export const GridViz: React.FC<{v: Extract<SVisual, {type: 'grid'}>}> = ({v}) => {
   const f = useCurrentFrame();
   const cols = v.total > 40 ? 23 : 10, rows = Math.ceil(v.total / cols);
   const shown = interpolate(f, [10, 40], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});

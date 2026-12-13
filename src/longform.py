@@ -105,6 +105,8 @@ def build_long(script_path):
     mix = audio.mixdown(voice, music, sfx, duration)
     sf.write(job / "mix.wav", mix, audio.SR)
 
+    if sc.get("render") == "toon":  # painted laptop backgrounds + code-drawn cartoon characters
+        return _build_toon(sc, job, vid, duration, scene_times, words, t0)
     if sc.get("render") == "stick":  # Shorts-style stick figures drawn in code, no footage or AI images
         return _build_stick(sc, job, vid, duration, scene_times, words, t0)
 
@@ -203,6 +205,75 @@ def _build_stick(sc, job, vid, duration, scene_times, words, t0):
                "--codec=h264", "--crf=21", "--concurrency=100%"])
     loudness(out)
     _stick_thumbnail(sc, job, vid)
+    chapters = [(0.0, sc.get("first_chapter") or "Intro")] + [(r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
+    (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
+    print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
+    return out
+
+
+def _release_files(vid, job, prefix):
+    """Download release clips-<id> assets whose name starts with prefix into job/. Returns the names."""
+    import urllib.request
+    repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
+    with urllib.request.urlopen(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}", timeout=30) as r:
+        assets = json.loads(r.read()).get("assets", [])
+    got = set()
+    for a in assets:
+        if a["name"].startswith(prefix):
+            urllib.request.urlretrieve(a["browser_download_url"], job / a["name"]); got.add(a["name"])
+    print(f"[{vid}] release files ({prefix}*): {len(got)}")
+    return got
+
+
+TOON_KEYS = ("figs", "fx", "cam", "day", "map", "visual", "card", "seats", "canoe")
+
+
+def toon_row(s, have):
+    row = {k: s[k] for k in TOON_KEYS if s.get(k) is not None}
+    if s.get("bg"):
+        name = f"bg-{s['bg']}.jpg"
+        if name not in have: raise SystemExit(f"missing background {name} in release")
+        row["bg"] = name
+    return row
+
+
+def _toon_thumbnail(sc, job, vid, have):
+    th = sc.get("thumb")
+    if not th:
+        return None
+    try:
+        still = {"durationSec": 5, "voice": "", "words": [], "subs": False, "scenes": [{"s": 0, "e": 5, "cam": "none", **toon_row(th["scene"], have)}]}
+        (job / "thumb_scene.json").write_text(json.dumps(still))
+        _remotion(["still", "src/index.ts", "LongToon", str(job / "thumb_bg.png"), "--frame=20", f"--props={job/'thumb_scene.json'}", f"--public-dir={job}"])
+        props = {"bg": "thumb_bg.png", "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left")}
+        (job / "thumb.json").write_text(json.dumps(props))
+        png = job / "thumb.png"; out = ROOT / "out" / f"{vid}.jpg"
+        _remotion(["still", "src/index.ts", "Thumb", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}"])
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
+        print(f"[{vid}] thumbnail -> {out}")
+        return out
+    except Exception as e:
+        print(f"[{vid}] thumbnail failed: {e}")
+        return None
+
+
+def _build_toon(sc, job, vid, duration, scene_times, words, t0):
+    have = _release_files(vid, job, "bg-")
+    scenes, n_ch = [], 0
+    for i, s in enumerate(sc["scenes"]):
+        st = 0.0 if i == 0 else scene_times[i][0]
+        en = duration if i == len(scene_times) - 1 else scene_times[i + 1][0]
+        row = {"s": round(st, 3), "e": round(en, 3), **toon_row(s, have)}
+        if s.get("chapter"):
+            n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
+        scenes.append(row)
+    props = {"durationSec": round(duration, 3), "voice": "mix.wav", "words": words, "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
+    (job / "props.json").write_text(json.dumps(props))
+    out = ROOT / "out" / f"{vid}.mp4"
+    _remotion(["render", "src/index.ts", "LongToon", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
+               "--codec=h264", "--crf=20", "--concurrency=100%"])
+    loudness(out)
+    _toon_thumbnail(sc, job, vid, have)
     chapters = [(0.0, sc.get("first_chapter") or "Intro")] + [(r["s"], r["chapter"]["title"]) for r in scenes[1:] if r.get("chapter")]
     (job / "chapters.txt").write_text("\n".join(f"{int(t // 60)}:{int(t % 60):02d} {name}" for t, name in chapters))
     print(f"[{vid}] done -> {out} ({time.time()-t0:.0f}s total)")
