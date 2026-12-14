@@ -65,6 +65,16 @@ Upload mechanics are in YOUTUBE.md, story craft in STORY.md, sound in SOUND.md. 
   - Thumbnail image: one dramatic image with a human figure, high contrast, readable at 160 px. No gore.
   - Write 10 or more title options. Push to the most exaggerated version, then pull back to the true one. Ask: "would I click this over the How to Survive Show video next to it?"
 - **Test & Compare** (needs advanced features): up to 3 titles and/or thumbnails. **The winner is picked by watch time.** Put variants in `youtube.title_tests`.
+- **Thumbnails and Shorts covers, v2 (study 2026-12-14: How to Survive Show, The Infographics Show, YouTube Help 12340300, MrBeast, Paddy Galloway).** Made automatically for every video by editor/src/Poster.tsx:
+  - **One huge face with one readable emotion** (shock, scared, determined) in front of the danger (the sky, the sea, the bear). The character fills about half the frame. The emotion earns the click, not the drawing quality.
+  - **2-4 huge words:** condensed white type, black outline, **one accent word in yellow**. A number beats a word ("1 OF 92 SURVIVED", "133 DAYS ALONE").
+  - **Glance test:** readable at 170 px wide (phone feed size). If it needs a second look, it fails.
+  - **Long videos** (1280x720, `ThumbToon`): the script's `thumb` gets `hero` (the lead: who, face, pose; pose `panic` for fear), `poster_bg` (the story's most dangerous background), `text`, `accent` and `side` (where the words go).
+  - **Shorts** (1080x1920, `ShortCover`): every trailer and clip gets a `cover`: {text, accent, hero, bg}. A red TRUE STORY tag and the words at the top, the face in the middle, nothing important in the bottom 20%. post.py sets it once YouTube has processed the Short.
+  - **Never:** gore or wounds (C-L004a is a wound clip, so its cover shows her face, not the wound), stray caption words, more than 4 words, two accent colours, a small figure.
+- **Thumbnail CTR on a Short is not the score.** The Shorts feed shows no thumbnail, so a Short's "thumbnail impressions" only count shelves, search and the channel page (T-L004: 9 impressions at 0% is noise). A Short lives on **stayed-to-watch % and average view duration**. T-L004 had 415 views at about 21 s each out of ~55 s, so fix the middle of the Short (close-ups, acting), not only its cover.
+- **Update old thumbnails** when a better one exists (YouTube Help): run `covers.yml` (ids; apply=no renders them to branch `covers` for review; apply=yes sets them and keeps the old one as out/old-<id>.jpg; optional `retitle`).
+- **CTR check:** in Studio > Analytics > Reach, read CTR from Browse and Suggested 24-48 h after publishing. A long video under 4%: change the thumbnail first, then the title.
 
 ## 6. Retention for long videos
 - **0-7 s:** confirm the click. Show exactly what the title and thumbnail promised.

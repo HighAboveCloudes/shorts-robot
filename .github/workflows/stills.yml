@@ -27,4 +27,4 @@ jobs:
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
           mkdir -p /tmp/st && cp out/stills/* /tmp/st/
           git checkout --orphan "stills-${{ inputs.script }}" && git rm -rfq . && cp /tmp/st/* .
-          git add -A && git commit -qm "Stills ${{ inputs.script }}" && git push -f origin "stills-${{ inputs.script }}"
+          git add -f -- $(ls *.png *.jpg 2>/dev/null) && git commit -qm "Stills ${{ inputs.script }}" && git push -f origin "stills-${{ inputs.script }}"

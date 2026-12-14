@@ -35,4 +35,4 @@ jobs:
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
           mkdir -p /tmp/cv && cp out/*.jpg /tmp/cv/ 2>/dev/null || true
           git checkout --orphan covers && git rm -rfq . && cp /tmp/cv/*.jpg . 2>/dev/null || true
-          git add -A && git commit -qm "Covers ${{ inputs.ids }}" && git push -f origin covers || true
+          git add -f -- $(ls *.jpg 2>/dev/null) && git commit -qm "Covers ${{ inputs.ids }}" && git push -f origin covers || true
