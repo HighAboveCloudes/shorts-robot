@@ -42,3 +42,11 @@ The owner's winning format (Dec 2026): illustrated true survival stories, warm f
 - Dry run (daily.yml dry_run=true script=<ID>), check the preview strip and stills (stills.yml), then date it with post_on.
 
 Sources: [Creative Bloq: silhouettes](https://www.creativebloq.com/art/character-design/how-to-design-instantly-recognisable-characters-using-strong-silhouettes), [RocketBrush: shape language](https://rocketbrush.com/blog/shape-language-in-game-character-design-how-to-make-characters-readable-and-consistent), [Duolingo illustration guidelines](https://design.duolingo.com/illustration/characters), [1of10: storytelling techniques](https://1of10.com/blog/storytelling-techniques-top-youtubers-use-to-keep-viewers-hooked), [Cinema story mechanics for retention](https://videotoblog.ai/blog/youtube-retention-cinema-story-mechanics-show-intention-obstacle-cause-effect).
+
+## Lessons from L-005..L-007 (2026-12-14)
+- Always check stills (`stills.yml`, 6-12 scenes) before a full test build: cheaper, and catches pose and prop problems.
+- Night scenes: the moonlit-centre `night` fx keeps characters readable; put leads near the centre of night shots.
+- Hanging: `hang` pose, figure y about 760, rope ending about 140 so both hands grip it; the harness belt shows automatically.
+- Big numbers (`visual: number`) count up, so a mid-scene frame shows a smaller number. That is expected.
+- Thumbnails: the scene with `thumb` should show one lead with a scared face plus a 3-4 word line (L-005: "HE CUT THE ROPE").
+- Trailers (`scripts/queue/T-<id>.json`): `ranges` pick the cold open plus the cliffhanger, ending before the answer. Post the day after the long.
