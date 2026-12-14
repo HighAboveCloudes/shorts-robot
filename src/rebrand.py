@@ -38,7 +38,7 @@ def retitle(vid, title, first_line):
 
 def main():
     youtube.CHANNEL_DESCRIPTION, youtube.CHANNEL_KEYWORDS = DESCRIPTION, KEYWORDS
-    youtube.set_branding()
+    youtube.set_branding(sys.argv[1] if len(sys.argv) > 1 else None)
     for vid, (title, first) in RETITLE.items():
         assert len(title) <= 70, title
         retitle(vid, title, first)

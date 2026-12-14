@@ -30,7 +30,7 @@ export const Avatar: React.FC<{variant?: number}> = ({variant = 0}) => (
 );
 
 // YouTube banner 2560x1440. Everything important sits in the centre 1546x423 (safe on every device).
-export const Banner: React.FC = () => (
+export const Banner: React.FC<{tagline?: string}> = ({tagline = 'ONE PUSH A DAY · NEW SHORTS DAILY'}) => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, #2a1d0c 0%, #0b0906 45%, #000 85%)', justifyContent: 'center', alignItems: 'center'}}>
     <Rays at="50% -30%" />
     <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, transparent 40%, rgba(0,0,0,.7) 100%)'}} />
@@ -39,7 +39,7 @@ export const Banner: React.FC = () => (
         BECOMING <span style={{color: GOLD, textShadow: `0 0 40px ${GOLD}88, 0 10px 0 #000`}}>UNSTOPPABLE</span>
       </div>
       <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 46, letterSpacing: 14, color: '#ffffffcc', marginTop: 34}}>
-        ONE PUSH A DAY · NEW SHORTS DAILY
+        {tagline}
       </div>
     </div>
   </AbsoluteFill>
