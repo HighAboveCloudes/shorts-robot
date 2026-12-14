@@ -115,8 +115,12 @@ def main():
     for p in platforms:
         nxt = pick(p)
         if nxt is None:
-            print(f"QUEUE EMPTY for {p}: no script waiting. Add more to scripts/queue.")
-            if p != "youtube_long": empty.append(p)   # long videos are not daily: an empty day is fine
+            import slots
+            if p == "youtube_long" or slots.has_work(posted, p):   # long days are every other day; clips wait for their date or their long
+                print(f"Nothing due for {p} right now (scripts are waiting for their date or their long video).")
+            else:
+                print(f"QUEUE EMPTY for {p}: no script waiting. Add more to scripts/queue.")
+                empty.append(p)
             continue
         plan.setdefault(nxt, []).append(p)
     for path, plats in list(plan.items()):
