@@ -87,6 +87,7 @@ Upload mechanics are in YOUTUBE.md, story craft in STORY.md, sound in SOUND.md. 
 - The viewer decides in 1-2 s. Frame 1 needs motion plus the payoff line, also spoken in 5-10 words. No logo, no intro, no static title card.
 - **Loop:** the last frame should look like the first, so replays are seamless.
 - **Safe zone:** keep text out of the bottom ~18% (title, channel, subscribe) and the right ~12% (like/comment/share buttons). Checked on the live T-L004 at phone size: captions at y 1430-1560 of 1920 stay clear; the side padding is 130 px so long captions miss the buttons.
+- **The middle must move (2026-12-14):** T-L004 kept viewers ~21 s of ~55 s. TrailerToon now pushes in 1.3x on the characters, cuts to automatic close-ups, and a scene that was only a text card keeps the last picture (black frames make people swipe). Next lever: close-ups for crawl/lie/hang poses.
 - **Funnel Shorts** (to long videos) must be clips of the same story, with Related video set. Trailer v3 in TrailerToon.tsx does this: the hook is spoken over the thumbnail scene, a big 1:1 window follows the characters, and the call to action appears only at the end.
 
 ## 8. Ad safety for survival stories (YouTube Help 6162278)

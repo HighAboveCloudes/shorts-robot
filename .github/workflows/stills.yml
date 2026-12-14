@@ -18,9 +18,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: "22", cache: npm, cache-dependency-path: editor/package-lock.json}
       - run: |
-          pip install -q numpy soundfile kokoro-onnx==0.6.1
-          sudo apt-get -qq update && sudo apt-get -qq install -y --fix-missing ffmpeg
-          cd editor && npm ci --silent
+          timeout 300 pip install -q numpy soundfile kokoro-onnx==0.6.1 || pip install -q numpy soundfile kokoro-onnx==0.6.1
+          for i in 1 2 3; do sudo timeout 180 apt-get -qq update && break; echo "apt update stalled, retry $i"; done
+          sudo timeout 600 apt-get -qq install -y --fix-missing ffmpeg
+          cd editor && (timeout 600 npm ci --silent || npm ci --silent)
       - env: {GITHUB_TOKEN: "${{ github.token }}"}
         run: python src/toon_stills.py "scripts/long/${{ inputs.script }}.json" "${{ inputs.scenes }}"
       - run: |
