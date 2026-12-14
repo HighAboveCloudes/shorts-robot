@@ -4,7 +4,7 @@ import json, sys, subprocess
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build import ROOT, EDITOR, BROWSER
-from longform import _release_files, toon_row, _remotion, closeups, _grain, _toon_thumbnail, short_cover, trailer_script
+from longform import _release_files, toon_row, _remotion, closeups, _toon_thumbnail, short_cover, trailer_script
 import shutil
 
 sc = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
@@ -14,7 +14,6 @@ out = ROOT / "out" / "stills"; out.mkdir(parents=True, exist_ok=True)
 have = _release_files(sc["id"], job, "bg-")
 rows, n_ch = [], 0
 face = closeups(sc["scenes"])
-_grain(job)
 for k, i in enumerate(idx):
     s = sc["scenes"][i]
     rows.append({"s": k * 4.0, "e": k * 4.0 + 4.0, **toon_row(s, have)})

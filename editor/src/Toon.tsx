@@ -22,7 +22,7 @@ export type Who = string;
 export type Hold = 'bag' | 'can' | 'camera' | 'cap' | 'book' | 'axe' | 'coil' | 'knife' | 'rifle' | 'fish' | 'tray' | 'paper';
 export type ToonFig = {who: Who; pose?: Pose; face?: Face; x: number; y: number; size?: number; flip?: boolean;
   sling?: boolean; glasses?: boolean; hold?: Hold; torn?: boolean; seat?: boolean; water?: boolean; dim?: boolean; still?: boolean;
-  hurt?: boolean; pack?: boolean; parka?: boolean; old?: boolean};
+  hurt?: boolean; pack?: boolean; parka?: boolean; old?: boolean; light?: number[]};   // light: scene light multipliers (r, g, b)
 
 type HairStyle = 'long' | 'bun' | 'short' | 'messy' | 'cap' | 'bushhat' | 'curly' | 'beanie' | 'braids' | 'sidepart' | 'strawhat';
 type Look = {hair: string; hairStyle: HairStyle; top: string; bottom?: string; dress?: boolean; beard?: boolean; skin?: string;
@@ -63,6 +63,14 @@ const end = (x: number, y: number, len: number, deg: number): [number, number] =
 const shade = (hex: string, k: number) => {
   const n = parseInt(hex.slice(1), 16), c = (v: number) => Math.max(0, Math.min(255, Math.round(v * k)));
   return `rgb(${c(n >> 16)},${c((n >> 8) & 255)},${c(n & 255)})`;
+};
+
+// the scene's light baked into a colour: free at render time (an SVG filter per frame doubled the render time)
+const lit = <T extends string | undefined>(hex: T, m?: number[]): T => {
+  if (!hex || !m || m.length !== 3 || !/^#[0-9a-fA-F]{6}$/.test(hex)) return hex;
+  const n = parseInt(hex.slice(1), 16);
+  const c = (sh: number, k: number) => Math.min(255, Math.round(((n >> sh) & 255) * k)).toString(16).padStart(2, '0');
+  return ('#' + c(16, m[0]) + c(8, m[1]) + c(0, m[2])) as T;
 };
 
 const mix = (hex: string, to: string, k: number) => {
@@ -240,8 +248,10 @@ const Hand: React.FC<{a: [P2, P2, P2]; skin: string; left?: boolean}> = ({a, ski
 export const Toon: React.FC<{f: ToonFig}> = ({f}) => {
   const fr = useCurrentFrame();
   const t = fr / FPS + f.x / 517;
-  const base = LOOKS[f.who] || DEFAULT_LOOK;
-  const l: Look = f.old ? {...base, hair: '#b9b5ae'} : base;
+  const b0 = LOOKS[f.who] || DEFAULT_LOOK, m = f.light;
+  const base: Look = m ? {...b0, hair: lit(b0.hair, m), top: lit(b0.top, m), bottom: lit(b0.bottom, m), skin: lit(b0.skin || SKIN, m),
+    hat: lit(b0.hat, m), parka: lit(b0.parka || '#7a4a2a', m), shoes: lit(b0.shoes, m)} : b0;
+  const l: Look = f.old ? {...base, hair: lit('#b9b5ae', m)} : base;
   const skin = l.skin || SKIN;
   const pose = f.pose || 'stand';
   const face = f.face || 'neutral';

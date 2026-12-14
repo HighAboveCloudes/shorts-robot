@@ -245,13 +245,6 @@ def _light(path):
     return [round(br * (0.78 + 0.22 * min(1.25, max(0.8, c / max(lum, 0.05)))), 3) for c in (r, g, b)]
 
 
-def _grain(job):
-    """A fixed film-grain tile laid over every frame, so painted backgrounds and drawn characters read as one picture."""
-    if not (job / "grain.png").exists():
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=512x512", "-vf", "noise=alls=40:allf=u",
-                        "-frames:v", "1", str(job / "grain.png")], check=False)
-
-
 CLOSE_POSES = {"stand", "walk", "wade", "point", "wave", "holdhead", "reach", "graduate", "panic", "sit", "kneel", "sitground", "fish"}
 
 
@@ -426,7 +419,6 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
         scenes.append(row)
     for i in closeups(sc["scenes"]):
         scenes[i]["cam"] = "face"
-    _grain(job)
     props = {"durationSec": round(duration, 3), "voice": "mix.wav", "words": words, "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
     out = ROOT / "out" / f"{vid}.mp4"
     if sc.get("vertical"):

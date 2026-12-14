@@ -42,11 +42,8 @@ const Hero: React.FC<{fig: ToonFig; light?: number[]}> = ({fig, light}) => (
         <feComposite in="k" in2="b2" operator="in" result="shadow" />
         <feMerge><feMergeNode in="shadow" /><feMergeNode in="o" /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
-      {light && light.length === 3 && <filter id="lit" colorInterpolationFilters="sRGB">
-        <feColorMatrix type="matrix" values={`${light[0]} 0 0 0 0 0 ${light[1]} 0 0 0 0 0 ${light[2]} 0 0 0 0 0 1 0`} />
-      </filter>}
     </defs>
-    <g filter="url(#edge)"><g filter={light && light.length === 3 ? 'url(#lit)' : undefined}><Toon f={{...fig, still: true}} /></g></g>
+    <g filter="url(#edge)"><Toon f={{...fig, still: true, light: light && light.length === 3 ? light : undefined}} /></g>
   </>
 );
 

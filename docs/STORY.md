@@ -29,7 +29,7 @@ The owner's winning format (Dec 2026): illustrated true survival stories, warm f
 - **Sound-off test:** the main idea of every scene must read from the picture alone (setting + expression + prop + DAY badge).
 - **v3 acting (2026-12-14), so nothing looks like frozen AI slop:** a standing character changes gesture every ~3 s by emotion (scared: hands up, then hands on head), tilts the head, glances around, blinks and breathes. Faces have irises, lids, teeth and tears; hands have thumbs; head and hair are shaded. Pose `panic` (both hands up) is for fear and shock.
 - **Shot variety is automatic:** in a run of scenes on the same background, every second plain push-in becomes a **close-up on the lead's face** (cam `face`, longform.closeups). A scene that needs its own move keeps its `cam` (shake, left, right). To force a close-up, set `"cam": "face"`.
-- **One picture, not stickers on a painting:** characters take the background's light (row `light`, from its mean colour), and a light film grain covers the whole frame.
+- **One picture, not stickers on a painting:** characters take the background's light (row `light`, from its mean colour, baked into their colours so it costs no render time).
 
 ## Backgrounds (laptop: ai-video\test\stories\bgtool.py)
 - 18–24 per story. No people, no text. Painted storybook style. Keys starting with sky_, sea_, map_ or x_ get no "flat ground" phrase.

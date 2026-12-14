@@ -83,7 +83,7 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
 - **Rebrand (done 2026-12-14):** `rebrand.yml` set the About text, keywords, banner "TRUE SURVIVAL STORIES · ILLUSTRATED", the logo watermark (subscribe button on desktop), and search titles for L-001, L-002 and L-004.
 - **Look v3 (2026-12-14, owner asked for pro thumbnails and no "AI slop" look):**
   - Every Short gets a custom cover (`ShortCover`, script `cover`), set by post.py once YouTube has processed it. Long videos get `ThumbToon` (script `thumb.hero`/`poster_bg`). Rules: GROWTH.md §5.
-  - Characters v3 in Toon.tsx: expressive faces, hands, shading, idle acting. LongToon adds automatic close-ups (cam `face`), scene light and film grain. Rules: STORY.md (Characters).
+  - Characters v3 in Toon.tsx: expressive faces, hands, shading, idle acting. LongToon adds automatic close-ups (cam `face`) and scene light. Rules: STORY.md (Characters).
   - `stills.yml` now also renders the story's thumbnail and all its covers (branch `stills-<ID>`). `covers.yml` re-renders and sets thumbnails on live videos (apply=no to review first; the old one is backed up on branch `covers`).
 
 ## Next steps

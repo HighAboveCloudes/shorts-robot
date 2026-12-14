@@ -211,17 +211,14 @@ const SceneView: React.FC<{sc: TScene; len: number; idx: number}> = ({sc, len, i
   return (
     <AbsoluteFill style={fb ? {transform: `translate(${fb.tx}px, ${fb.ty}px) scale(${fb.Z})`, transformOrigin: '0 0'}
       : {transform: `${shake} translateX(${tx}px) scale(${zoom})`, transformOrigin: '50% 62%'}}>
-      {sc.bg ? <Img src={staticFile(sc.bg)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: (sc.fx || []).includes('blur') ? 'blur(9px)' : fb ? 'blur(2px)' : undefined}} /> : <AbsoluteFill style={{background: '#0b0b0b'}} />}
+      {sc.bg ? <Img src={staticFile(sc.bg)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: (sc.fx || []).includes('blur') ? 'blur(9px)' : undefined}} /> : <AbsoluteFill style={{background: '#0b0b0b'}} />}
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
-        {lt && <defs><filter id={`lt${idx}`} colorInterpolationFilters="sRGB"><feColorMatrix type="matrix" values={`${lt[0]} 0 0 0 0 0 ${lt[1]} 0 0 0 0 0 ${lt[2]} 0 0 0 0 0 1 0`} /></filter></defs>}
-        <g filter={lt ? `url(#lt${idx})` : undefined}>
-          {(sc.seats || []).map((s, i) => <SeatRow key={i} {...s} />)}
-          {(sc.rope || []).map((r, i) => <Rope key={`r${i}`} r={r} />)}
-          {sc.raft && <Raft {...sc.raft} />}
-          {(sc.figs || []).map((fg, i) => <Toon key={i} f={fg} />)}
-          {sc.canoe && <Canoe {...sc.canoe} />}
-          {sc.cat && <Cat {...sc.cat} />}
-        </g>
+        {(sc.seats || []).map((s, i) => <SeatRow key={i} {...s} />)}
+        {(sc.rope || []).map((r, i) => <Rope key={`r${i}`} r={r} />)}
+        {sc.raft && <Raft {...sc.raft} />}
+        {(sc.figs || []).map((fg, i) => <Toon key={i} f={lt ? {...fg, light: lt} : fg} />)}
+        {sc.canoe && <Canoe {...sc.canoe} />}
+        {sc.cat && <Cat {...sc.cat} />}
       </svg>
       <Fx fx={sc.fx || []} />
       {sc.visual && sc.visual.type !== 'scene' && <AbsoluteFill style={{background: 'rgba(0,0,0,.72)'}}>
@@ -251,7 +248,6 @@ export const LongToon: React.FC<LongToonProps> = (p) => {
         );
       })}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, transparent 62%, rgba(0,0,0,.45) 100%)'}} />
-      <AbsoluteFill style={{backgroundImage: `url(${staticFile('grain.png')})`, opacity: 0.06, mixBlendMode: 'overlay'}} />
       {cur && cur.day && !cur.card && !cur.map && <div style={{transform: `scale(${0.9 + 0.1 * pop})`, transformOrigin: '0 0'}}><DayBadge day={cur.day} /></div>}
       {!hideSubs && <Subs words={p.words} />}
       <AbsoluteFill style={{background: '#000', opacity: fadeIn}} />
