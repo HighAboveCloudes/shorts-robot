@@ -118,12 +118,18 @@
   },
   "C-L004a": {
     "public_at": "2026-12-14T17:53:51Z",
-    "comment_pending": {
-      "id": "LD72c3A_nmc",
-      "text": "Would you have known what to do? \ud83d\udc47"
-    },
     "youtube": "LD72c3A_nmc",
     "youtube_at": "2026-12-14T17:33+00:00",
     "date": "2026-12-14T17:33+00:00"
+  },
+  "C-L004c": {
+    "public_at": "2026-12-14T23:18:20Z",
+    "comment_pending": {
+      "id": "u1TFqo8Rawc",
+      "text": "Did you know this rule? \ud83d\udc47"
+    },
+    "youtube": "u1TFqo8Rawc",
+    "youtube_at": "2026-12-14T22:58+00:00",
+    "date": "2026-12-14T22:58+00:00"
   }
 }
