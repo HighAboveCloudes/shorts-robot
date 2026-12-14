@@ -27,6 +27,15 @@ def current_slot(cfg, now):
     return max(c for c in cands if c <= now)
 
 
+def has_work(posted, platform):
+    """False when every Short script is already posted: then a slot is not 'due', so an empty queue
+    doesn't start a failing run every 15 minutes. Long videos are gated by post_on dates in post.py."""
+    if platform == "youtube_long":
+        return True
+    names = [q.stem for d in ("queue", "backlog") for q in (ROOT / "scripts" / d).glob("*.json")]
+    return any(not posted.get(n, {}).get(platform) for n in names)
+
+
 def due_platforms(cfg, posted, now=None):
     now = now or datetime.now(timezone.utc)
     if cfg.get("pause") or not cfg.get("slots"):
@@ -36,6 +45,9 @@ def due_platforms(cfg, posted, now=None):
     due = []
     for p in cfg["slots"][str(slot.hour)]:
         if p not in cfg["post_to"]:
+            continue
+        if not has_work(posted, p):
+            print(f"::warning::QUEUE EMPTY for {p}: add scripts to scripts/queue", file=sys.stderr)
             continue
         last = last_post(posted, p)
         if last and last >= slot - EARLY:

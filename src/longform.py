@@ -228,8 +228,9 @@ def _build_stick(sc, job, vid, duration, scene_times, words, t0):
     return out
 
 
-def _release_files(vid, job, prefix):
-    """Download release clips-<id> assets whose name starts with prefix into job/. Returns the names."""
+def _release_files(vid, job, prefix, want=None):
+    """Download release clips-<id> assets whose name starts with prefix (and is in want, if given) into job/.
+    Retries: many parallel renders can get a 403/429 from GitHub's download servers. Returns the names."""
     import urllib.request
     repo = os.environ.get("GITHUB_REPOSITORY", "HighAboveCloudes/shorts-robot")
     req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/tags/clips-{vid}")
@@ -239,8 +240,14 @@ def _release_files(vid, job, prefix):
         assets = json.loads(r.read()).get("assets", [])
     got = set()
     for a in assets:
-        if a["name"].startswith(prefix):
-            urllib.request.urlretrieve(a["browser_download_url"], job / a["name"]); got.add(a["name"])
+        if a["name"].startswith(prefix) and (want is None or a["name"] in want):
+            for i in range(5):
+                try:
+                    urllib.request.urlretrieve(a["browser_download_url"], job / a["name"]); break
+                except Exception as e:
+                    if i == 4: raise
+                    print(f"[{vid}] download retry {a['name']}: {e}"); time.sleep(5 * 2 ** i)
+            got.add(a["name"])
     print(f"[{vid}] release files ({prefix}*): {len(got)}")
     return got
 
@@ -300,7 +307,8 @@ def trailer_script(t):
 
 
 def _build_toon(sc, job, vid, duration, scene_times, words, t0):
-    have = _release_files(sc.get("bg_from", vid), job, "bg-")
+    want = {f"bg-{s['bg']}.jpg" for s in sc["scenes"] + [(sc.get("thumb") or {}).get("scene") or {}] if s.get("bg")}
+    have = _release_files(sc.get("bg_from", vid), job, "bg-", want)   # only the backgrounds this video uses
     scenes, n_ch = [], 0
     for i, s in enumerate(sc["scenes"]):
         st = 0.0 if i == 0 else scene_times[i][0]
