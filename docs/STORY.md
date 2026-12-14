@@ -50,3 +50,4 @@ Sources: [Creative Bloq: silhouettes](https://www.creativebloq.com/art/character
 - Big numbers (`visual: number`) count up, so a mid-scene frame shows a smaller number. That is expected.
 - Thumbnails: the scene with `thumb` should show one lead with a scared face plus a 3-4 word line (L-005: "HE CUT THE ROPE").
 - Trailers (`scripts/queue/T-<id>.json`): `ranges` pick the cold open plus the cliffhanger, ending before the answer. Posts together with the long (see Trailer Shorts).
+- Clips (`scripts/queue/C-<id><letter>.json`, `clip_of`): 3-4 per story, the Shorts supply (2 a day). Each is one complete moment of 50-67 s with a hook: `start_lines` is the hook spoken in second one, `hook` (≤ 40 chars, US units) is the text on top, `open_from` picks a stronger first frame, and `end_lines` ends with the payoff plus "Full story on our channel. Subscribe for the next one." `post_on` is "not before": spread them so every day has two. Dry-run each one.

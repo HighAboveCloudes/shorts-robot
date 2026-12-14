@@ -78,14 +78,12 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
 - **docs/GROWTH.md** is the growth playbook: diagnosis, monetization math, packaging formula, Shorts first frame, ad safety and the review loop.
 - **Insights:** `src/insights.py` writes `data/analytics.json`: per-video metrics, traffic sources, retention, audience. It runs once a day inside the stats step, or by hand with `gh workflow run insights.yml`. CTR and impressions need the YouTube Reporting API enabled in project 303777445581; until then, read them in Studio.
 - **Trailer v3:** a spoken cold open (`start_lines`) over the thumbnail scene, a 1:1 scene that follows the characters, and the call to action only at the end. Chapter cards are dropped.
-- **Clip Shorts:** `scripts/queue/C-*.json` with `clip_of` are moments cut from a posted long (`ranges`, `start_lines`, `end_lines`). Their `post_on` means "not before", and they never post before their long. They open on their own first scene.
-- **Rebrand package (owner approval only):** `rebrand.yml` updates the About, keywords and banner, and retitles L-001, L-002 and L-004 for search.
+- **Clip Shorts:** `scripts/queue/C-*.json` with `clip_of` are moments cut from a posted long (`ranges`, `start_lines`, `end_lines`). Their `post_on` means "not before", and they never post before their long. They open on their own first scene, or on `open_from` (a scene index in the long) when that frame is stronger. Each ends with "Full story on our channel. Subscribe for the next one."
+- **One lane (owner approved 2026-12-14):** the channel is survival stories only. 47 stickman Shorts moved to `scripts/shelved` (not deleted). Shorts post 2 a day (17 and 22 UTC), only clips and trailers. `slots.py` skips a Shorts slot when every script is posted, so an empty queue doesn't start failing runs.
+- **Rebrand (done 2026-12-14):** `rebrand.yml` set the About text, keywords, banner "TRUE SURVIVAL STORIES · ILLUSTRATED", the logo watermark (subscribe button on desktop), and search titles for L-001, L-002 and L-004.
 
 ## Next steps
-1. The owner decides on the one-lane switch (survival stories only):
-   - Shelve the stickman Shorts in scripts/queue and scripts/backlog to scripts/shelved.
-   - Run rebrand.yml.
-   - Make 2-3 clips per story.
+1. **Runway:** clips run out after Dec 21 and the last queued long (L-007) posts Dec 20. Before Dec 22: new long stories (L-008+) with 3-4 clips each, or the compilation.
 2. After the channel is verified (advanced features), the owner:
    - Sets Related video on every trailer and clip.
    - Runs Test & Compare with `title_tests`.
@@ -93,3 +91,4 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
    - Choose by search demand (a famous name or event), following GROWTH.md §5.
    - After Dec 20, add a 45-60 min "Full Stories" compilation of L-004..L-007.
 4. Weekly review: GROWTH.md §11.
+5. Before applying for YPP: make the templated stickman Shorts and the off-theme long videos private (owner approval), so the reviewer sees one clear theme.

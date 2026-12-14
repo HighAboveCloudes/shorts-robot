@@ -26,7 +26,7 @@ Upload mechanics are in YOUTUBE.md, story craft in STORY.md, sound in SOUND.md. 
   - "Using AI to visualize a unique character and narrative."
   - AI used to edit scripts or make backgrounds.
 - YouTube is testing a pop-up that asks viewers whether a video feels like AI slop.
-- **Our rule:** every upload carries a unique, researched narrative. No near-identical template Shorts. The stickman motivation template (same frame, only the text changes) is the riskiest thing on the channel.
+- **Our rule:** every upload carries a unique, researched narrative. No near-identical template Shorts. The stickman motivation template (same frame, only the text changes) is the riskiest thing on the channel. It was shelved on 2026-12-14 (one-lane switch); before the YPP application, make those Shorts private.
 
 ## 4. How distribution works
 - **Shorts:** each Short is shown to a seed audience, and the viewed-vs-swiped split decides whether it widens.
