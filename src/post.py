@@ -39,9 +39,13 @@ def publish_youtube(p, sc, vid, video, rules, rec):
         desc = "\n".join(l for l in desc.split("\n") if not (l.startswith(("\u25b6", "\U0001f514")) and l.rstrip().endswith(":")))
     delay = rules.get("publish_delay_min", {}).get(p, 0)
     at = (datetime.now(timezone.utc) + timedelta(minutes=delay)).strftime("%Y-%m-%dT%H:%M:%SZ") if delay else None
+    long_at = posted.get(sc.get("trailer_of") or "", {}).get("public_at")   # trailers go public with their long video
+    if long_at and long_at > (datetime.now(timezone.utc) + timedelta(minutes=15)).strftime("%Y-%m-%dT%H:%M:%SZ"):
+        at = long_at
     cat = y.get("category") or rules.get("category", {}).get(kind, "22")
     vid_id = youtube.upload(str(video), y["title"], desc, y.get("tags", []), y.get("ai_realistic", False), category=cat, publish_at=at)
     print(f"uploaded {vid_id} (category {cat}, public at {at or 'now'})")
+    rec["public_at"] = at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     steps = []
     thumb = ROOT / "out" / f"{vid}.jpg"
     if thumb.exists(): steps.append(("thumbnail", lambda: youtube.set_thumbnail(vid_id, thumb)))
@@ -89,9 +93,16 @@ def main():
     longs = sorted((ROOT / "scripts" / "long").glob("*.json"))  # 16:9 long videos, YouTube only
     today = datetime.now(timezone.utc).date().isoformat()
     dated = {q: json.loads(q.read_text()).get("post_on") for q in queue + longs}
+    trailer_of = {q: json.loads(q.read_text()).get("trailer_of") for q in queue}
+    # Trailer Shorts post in the same run as their long video (docs/STORY.md). On their own they wait
+    # until the long is posted (then they are first in line, in case the joint run missed them).
+    waiting = [q for q in queue if trailer_of[q] and not posted.get(trailer_of[q], {}).get("youtube_long")]
+    ready = [q for q in queue if trailer_of[q] and q not in waiting]
+    queue = ready + [q for q in queue if not trailer_of[q]]
     def pick(p):
         free = [q for q in (longs if p == "youtube_long" else queue) if not posted.get(q.stem, {}).get(p)]
-        return next((q for q in free if dated[q] == today), None) or next((q for q in free if not dated[q]), None)
+        return (next((q for q in free if q in ready), None) or next((q for q in free if dated[q] == today), None)
+                or next((q for q in free if not dated[q]), None))
     plan = {}  # script path -> platforms to post it to
     empty = []
     for p in platforms:
@@ -101,6 +112,15 @@ def main():
             if p != "youtube_long": empty.append(p)   # long videos are not daily: an empty day is fine
             continue
         plan.setdefault(nxt, []).append(p)
+    for path, plats in list(plan.items()):
+        if "youtube_long" in plats:
+            t = next((q for q in waiting if trailer_of[q] == path.stem and not posted.get(q.stem, {}).get("youtube")), None)
+            if t: plan[t] = ["youtube"]; print(f"trailer {t.stem} goes with {path.stem}")
+    pick_id = os.environ.get("SCRIPT", "").strip().removesuffix(".json")
+    if pick_id and not dry:   # manual real run of one named script (e.g. post a trailer now)
+        hit = [q for q in queue + longs + waiting if q.stem == pick_id]
+        if not hit: print("no script", pick_id); return 1
+        plan = {hit[0]: ["youtube_long" if hit[0] in longs else "youtube"]}
     if dry:  # a test run builds one video only
         pick = os.environ.get("SCRIPT", "").strip()
         if pick:

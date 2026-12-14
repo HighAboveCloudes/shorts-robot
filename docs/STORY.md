@@ -35,7 +35,7 @@ The owner's winning format (Dec 2026): illustrated true survival stories, warm f
 
 ## Trailer Shorts (scripts/queue/T-<ID>.json, rendered by TrailerToon)
 - Cut the cold open (30–50 s) plus one spoken call to action. Format: 1080x1920, the hook in big text on top, the scene in the middle, big captions under it, and "▶ FULL STORY ON OUR CHANNEL" at the bottom.
-- Post it the day after the long video. Shorts description links aren't clickable, so the owner sets **Related video** to the long video in Studio.
+- **Post it at the same time as its long video (owner rule, 2026-12-14).** post.py does this automatically: the run that posts L-<ID> also posts the Short whose `trailer_of` is L-<ID>, and both go public together. Set the trailer's `post_on` to the long's date. Shorts description links aren't clickable, so the owner sets **Related video** to the long video in Studio.
 
 ## Authoring
 - Write the story as ai-video\test\stories\L0NN.py using dsl.py (F = figure, S = scene). Run it to produce the JSON (it prints the word count and estimated minutes).
@@ -49,4 +49,4 @@ Sources: [Creative Bloq: silhouettes](https://www.creativebloq.com/art/character
 - Hanging: `hang` pose, figure y about 760, rope ending about 140 so both hands grip it; the harness belt shows automatically.
 - Big numbers (`visual: number`) count up, so a mid-scene frame shows a smaller number. That is expected.
 - Thumbnails: the scene with `thumb` should show one lead with a scared face plus a 3-4 word line (L-005: "HE CUT THE ROPE").
-- Trailers (`scripts/queue/T-<id>.json`): `ranges` pick the cold open plus the cliffhanger, ending before the answer. Post the day after the long.
+- Trailers (`scripts/queue/T-<id>.json`): `ranges` pick the cold open plus the cliffhanger, ending before the answer. Posts together with the long (see Trailer Shorts).

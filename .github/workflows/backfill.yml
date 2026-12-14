@@ -1,0 +1,27 @@
+name: Backfill captions and comment
+on:
+  workflow_dispatch:
+    inputs:
+      script: {description: "Script id already posted, e.g. L-004", required: true}
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - run: |
+          mkdir -p models
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -f models/$f ] || curl -sSL -o models/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f
+          done
+          pip install -q kokoro-onnx==0.6.1 soundfile
+          sudo apt-get -qq update && sudo apt-get -qq install -y --fix-missing ffmpeg
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python src/backfill.py "${{ inputs.script }}"

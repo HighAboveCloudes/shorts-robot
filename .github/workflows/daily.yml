@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
       script:
-        description: "Test runs only: which script to build, e.g. day-012 (empty = next in line)"
+        description: "Which script, e.g. day-012 (test: build it; real run: post it now). Empty = next in line"
         required: false
         default: ""
       only:
