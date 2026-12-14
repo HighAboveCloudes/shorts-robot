@@ -284,7 +284,7 @@ def trailer_script(t):
     p = json.loads((ROOT / "scripts" / "long" / f"{src}.json").read_text(encoding="utf-8"))
     scenes = [dict(x) for a, b in (t.get("ranges") or [[t["from"], t["to"]]]) for x in p["scenes"][a:b]]
     for x in scenes:   # chapter titles and big chapter cards belong to the long video, not to a 60 s Short
-        x.pop("chapter", None); x.pop("card", None)
+        x.pop("chapter", None); x.pop("card", None); x.pop("day", None)   # the DAY badge would be cut off by the 1:1 window
     if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame
         base = p["thumb"]["scene"]   # trailers open on the thumbnail scene, clips on their own first moment
         if t.get("clip_of") and scenes and scenes[0].get("bg"):
