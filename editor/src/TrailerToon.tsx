@@ -30,7 +30,7 @@ const BigSubs: React.FC<{words: Word[]}> = ({words}) => {
   if (i < 0) return null;
   const g = gs[i]; const p = spring({frame: f - Math.round(g[0].s * FPS), fps: FPS, config: {damping: 13, stiffness: 180}});
   return (
-    <div style={{position: 'absolute', top: 1452, width: '100%', textAlign: 'center', padding: '0 60px', transform: `scale(${0.85 + 0.15 * p})`}}>
+    <div style={{position: 'absolute', top: 1452, width: '100%', textAlign: 'center', padding: '0 130px', transform: `scale(${0.85 + 0.15 * p})`}}>
       {g.map((w, k) => <span key={k} style={{fontFamily: 'Anton', fontSize: 96, lineHeight: 1.1, margin: '0 12px', display: 'inline-block', textTransform: 'uppercase',
         color: w.emph ? GOLD : now >= w.s - 0.03 ? '#fff' : 'rgba(255,255,255,.55)', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill',
         textShadow: '0 6px 18px rgba(0,0,0,.85)'}}>{w.t}</span>)}
