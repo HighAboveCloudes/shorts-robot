@@ -13,7 +13,7 @@ posted = json.loads((ROOT / "data" / "posted.json").read_text())
 r = posted[vid]; yt = r.get("youtube_long") or r.get("youtube")
 path = next(p for p in [ROOT / "scripts" / d / f"{vid}.json" for d in ("long", "queue", "backlog")] if p.exists())
 sc = load_script(path)
-if sc.get("trailer_of"): sc = longform.trailer_script(sc)
+if sc.get("trailer_of") or sc.get("clip_of"): sc = longform.trailer_script(sc)
 _, words, _, _ = audio.voice_track(sc["scenes"], voice=sc.get("voice", "am_onyx"), speed=sc.get("speed", 1.0), lead=0.3,
                                    scene_gap=sc.get("scene_gap", 0.15), sentence_gap=sc.get("sentence_gap", 0.3), voices=sc.get("voices"))
 srt = ROOT / "out" / f"{vid}.srt"; srt.parent.mkdir(exist_ok=True)

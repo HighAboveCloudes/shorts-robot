@@ -83,7 +83,7 @@ def _thumbnail(sc, scenes, job, vid):
 def build_long(script_path):
     t0 = time.time()
     sc = load_script(script_path); vid = sc["id"]
-    if sc.get("trailer_of"):
+    if sc.get("trailer_of") or sc.get("clip_of"):   # trailer or clip Short cut from a long story
         sc = trailer_script(sc)
     job = ROOT / "out" / "jobs" / vid
     shutil.rmtree(job, ignore_errors=True); job.mkdir(parents=True)
@@ -280,18 +280,22 @@ def _toon_thumbnail(sc, job, vid, have):
 def trailer_script(t):
     """A trailer Short (docs/YOUTUBE.md): scenes [from, to) of a long toon script, plus one spoken call to action,
     rendered vertically (TrailerToon) with the hook on top and big captions."""
-    p = json.loads((ROOT / "scripts" / "long" / f"{t['trailer_of']}.json").read_text(encoding="utf-8"))
+    src = t.get("trailer_of") or t["clip_of"]   # clip_of: a moment Short from a posted long (docs/GROWTH.md)
+    p = json.loads((ROOT / "scripts" / "long" / f"{src}.json").read_text(encoding="utf-8"))
     scenes = [dict(x) for a, b in (t.get("ranges") or [[t["from"], t["to"]]]) for x in p["scenes"][a:b]]
     for x in scenes:
         x.pop("chapter", None)
-    if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame (the thumbnail scene)
-        scenes.insert(0, {**p["thumb"]["scene"], "lines": t["start_lines"], "music": "on", "cam": "in"})
+    if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame
+        base = p["thumb"]["scene"]   # trailers open on the thumbnail scene, clips on their own first moment
+        if t.get("clip_of") and scenes and scenes[0].get("bg"):
+            base = {k: v for k, v in scenes[0].items() if k not in ("lines", "music", "day", "visual")}
+        scenes.insert(0, {**base, "lines": t["start_lines"], "music": "on", "cam": "in"})
     if scenes and not scenes[0].get("music"): scenes[0]["music"] = "on"
     end = dict(t.get("end_scene") or {"bg": p["thumb"]["scene"]["bg"], "figs": p["thumb"]["scene"].get("figs", [])})
     end.update({"lines": t["end_lines"], "music": "swell", "cam": "in"})
     out = {k: v for k, v in p.items() if k not in ("scenes", "thumb", "youtube", "post_on")}
     out.update({"id": t["id"], "scenes": scenes + [end], "vertical": True, "hook": t["hook"], "bg_from": p["id"],
-                "fade_in": 0.2, "youtube": t["youtube"], "trailer_of": t["trailer_of"]})
+                "fade_in": 0.2, "youtube": t["youtube"], "trailer_of": t.get("trailer_of"), "clip_of": t.get("clip_of")})
     return out
 
 

@@ -24,7 +24,7 @@ def publish_youtube(p, sc, vid, video, rules, rec):
     def url(other):   # link to another of our videos, once it is posted
         r = posted.get(other or "", {}); v = r.get("youtube_long") or r.get("youtube")
         return f"https://www.youtube.com/watch?v={v}" if v else ""
-    desc = desc.replace("{next}", url(y.get("next"))).replace("{long}", url(sc.get("trailer_of")))
+    desc = desc.replace("{next}", url(y.get("next"))).replace("{long}", url(sc.get("trailer_of") or sc.get("clip_of")))
     desc = "\n".join(l for l in desc.split("\n") if not l.rstrip().endswith(":") or not l.strip())
     pl_id = None
     pl = rules.get("playlists", {}).get(kind)
@@ -99,9 +99,16 @@ def main():
     waiting = [q for q in queue if trailer_of[q] and not posted.get(trailer_of[q], {}).get("youtube_long")]
     ready = [q for q in queue if trailer_of[q] and q not in waiting]
     queue = ready + [q for q in queue if not trailer_of[q]]
+    # Clip Shorts (clip_of) are moments from a long story: never before their long is posted, and their
+    # post_on means "not before" (a missed day catches up), so they go out one a day after the long.
+    clip_of = {q: json.loads(q.read_text()).get("clip_of") for q in queue}
+    def due(q):
+        c = clip_of.get(q)
+        return not c or bool(posted.get(c, {}).get("youtube_long") and (dated[q] or "") <= today)
     def pick(p):
-        free = [q for q in (longs if p == "youtube_long" else queue) if not posted.get(q.stem, {}).get(p)]
+        free = [q for q in (longs if p == "youtube_long" else queue) if not posted.get(q.stem, {}).get(p) and due(q)]
         return (next((q for q in free if q in ready), None) or next((q for q in free if dated[q] == today), None)
+                or next((q for q in free if clip_of.get(q) and dated[q] and dated[q] < today), None)
                 or next((q for q in free if not dated[q]), None))
     plan = {}  # script path -> platforms to post it to
     empty = []
