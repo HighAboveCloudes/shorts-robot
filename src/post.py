@@ -59,7 +59,7 @@ def publish_youtube(p, sc, vid, video, rules, rec):
         try: fn(); print(f"{name} set")
         except Exception as e:
             print(f"{name} not set:", str(e)[:300])
-            if name == "comment" and "insufficient" not in str(e).lower():   # private until publishAt: retry next run
+            if name == "comment" and "authentication scopes" not in str(e).lower():   # private until publishAt: retry next run
                 rec["comment_pending"] = {"id": vid_id, "text": text}
     return vid_id
 
