@@ -319,7 +319,7 @@ def _toon_thumbnail(sc, job, vid, have):
             bg = f"bg-{th.get('poster_bg') or th['scene']['bg']}.jpg"
             if bg not in have: raise SystemExit(f"missing background {bg} in release")
             props = {"bg": bg, "hero": th["hero"], "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left"),
-                     "light": LIGHT.get(bg)}
+                     "light": LIGHT.get(bg), **{k: th[k] for k in ("bgz", "bgf", "bgt") if k in th}}
             (job / "thumb.json").write_text(json.dumps(props))
             _remotion(["still", "src/index.ts", "ThumbToon", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}"])
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
@@ -348,7 +348,9 @@ def short_cover(sc, job, vid, have):
         first = sc["scenes"][0]
         figs = [g for g in first.get("figs") or [] if not g.get("dim")]
         lead = max(figs, key=lambda g: g.get("size", 1)) if figs else {"who": "man", "x": 960}
-        hero = {k: v for k, v in lead.items() if k in ("who", "face", "glasses", "hold", "torn", "hurt", "parka", "pack", "old", "sling")}
+        who = (cv.get("hero") or {}).get("who") or lead.get("who")   # looks come from the same person in the scene; props only when the cover asks
+        hero = {k: v for k, v in lead.items() if k in ("face", "glasses", "torn", "hurt", "parka", "pack", "old")} if lead.get("who") == who else {}
+        hero["who"] = who
         hero.update(cv.get("hero") or {})
         if hero.get("pose") not in ("stand", "panic", "point", "wave", "holdhead", "reach", "kneel"):
             hero["pose"] = "panic" if hero.get("face") in ("scared", "shock") else "stand"
@@ -357,7 +359,7 @@ def short_cover(sc, job, vid, have):
         if bg and bg not in have: raise SystemExit(f"missing background {bg} in release")
         text = cv.get("text") or sc.get("hook", "")
         props = {"bg": bg or "", "hero": hero, "text": text, "accent": cv.get("accent") or text.split()[-1], "light": LIGHT.get(bg),
-                 "bgx": cv.get("bgx", 50 if cv.get("bg") else round(100 * lead.get("x", 960) / 1920, 1)), "pos": cv.get("pos", "center")}
+                 "bgx": cv.get("bgx", 50 if cv.get("bg") else round(100 * lead.get("x", 960) / 1920, 1)), "pos": cv.get("pos", "center"), "size": cv.get("size", "close")}
         (job / "cover.json").write_text(json.dumps(props))
         png = job / "cover.png"; out = ROOT / "out" / f"{vid}.jpg"
         _remotion(["still", "src/index.ts", "ShortCover", str(png), f"--props={job/'cover.json'}", f"--public-dir={job}"])

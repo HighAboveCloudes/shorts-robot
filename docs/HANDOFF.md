@@ -81,6 +81,10 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
 - **Clip Shorts:** `scripts/queue/C-*.json` with `clip_of` are moments cut from a posted long (`ranges`, `start_lines`, `end_lines`). Their `post_on` means "not before", and they never post before their long. They open on their own first scene, or on `open_from` (a scene index in the long) when that frame is stronger. Each ends with "Full story on our channel. Subscribe for the next one."
 - **One lane (owner approved 2026-12-14):** the channel is survival stories only. 47 stickman Shorts moved to `scripts/shelved` (not deleted). Shorts post 2 a day (17 and 22 UTC), only clips and trailers. `slots.py` skips a Shorts slot when every script is posted, so an empty queue doesn't start failing runs.
 - **Rebrand (done 2026-12-14):** `rebrand.yml` set the About text, keywords, banner "TRUE SURVIVAL STORIES · ILLUSTRATED", the logo watermark (subscribe button on desktop), and search titles for L-001, L-002 and L-004.
+- **Look v3 (2026-12-14, owner asked for pro thumbnails and no "AI slop" look):**
+  - Every Short gets a custom cover (`ShortCover`, script `cover`), set by post.py once YouTube has processed it. Long videos get `ThumbToon` (script `thumb.hero`/`poster_bg`). Rules: GROWTH.md §5.
+  - Characters v3 in Toon.tsx: expressive faces, hands, shading, idle acting. LongToon adds automatic close-ups (cam `face`), scene light and film grain. Rules: STORY.md (Characters).
+  - `stills.yml` now also renders the story's thumbnail and all its covers (branch `stills-<ID>`). `covers.yml` re-renders and sets thumbnails on live videos (apply=no to review first; the old one is backed up on branch `covers`).
 
 ## Next steps
 1. **Runway:** clips run out after Dec 21 and the last queued long (L-007) posts Dec 20. Before Dec 22: new long stories (L-008+) with 3-4 clips each, or the compilation.

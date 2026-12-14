@@ -28,6 +28,7 @@
   "bg": "station",
   "pos": "right",
   "hero": {
+   "who": "juliane",
    "face": "happy",
    "pose": "point"
   }

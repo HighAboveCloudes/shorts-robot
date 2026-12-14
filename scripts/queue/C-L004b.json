@@ -28,6 +28,7 @@
   "bg": "hut",
   "pos": "left",
   "hero": {
+   "who": "juliane",
    "face": "shock",
    "pose": "reach"
   }

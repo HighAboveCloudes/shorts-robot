@@ -28,6 +28,7 @@
   "bg": "jungle_floor",
   "pos": "left",
   "hero": {
+   "who": "juliane",
    "face": "scared",
    "pose": "wave"
   }

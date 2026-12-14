@@ -62,7 +62,16 @@
    "hold": "rifle"
   },
   "poster_bg": "ice_bear",
-  "accent": "BEARS"
+  "accent": "BEARS",
+  "bgz": 2.0,
+  "bgf": [
+   0.448,
+   0.454
+  ],
+  "bgt": [
+   0.54,
+   0.47
+  ]
  },
  "scenes": [
   {

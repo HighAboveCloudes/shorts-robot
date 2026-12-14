@@ -113,7 +113,7 @@ const FaceDraw: React.FC<{face: Face; blink: boolean; glasses?: boolean; t: numb
   const mouths: Record<Face, React.ReactNode> = {
     neutral: <path d="M -12 36 Q 0 40 12 36" fill="none" />,
     happy: <g><path d="M -21 29 Q 0 56 21 29 Z" fill={MOUTH} /><path d="M -19 30 L 19 30 L 16 36 Q 0 38 -16 36 Z" fill={TEETH} strokeWidth={2.5} /><path d="M -9 45 Q 0 39 9 45 Q 0 50 -9 45 Z" fill={TONGUE} stroke="none" /></g>,
-    scared: <g><path d="M -20 32 Q 0 24 20 32 Q 22 46 0 48 Q -22 46 -20 32 Z" fill={MOUTH} /><path d="M -17 31 Q 0 25 17 31 L 16 36 Q 0 32 -16 36 Z" fill={TEETH} strokeWidth={2.5} /></g>,
+    scared: <g><path d="M -14 31 Q 0 28 14 31 L 21 47 Q 0 52 -21 47 Z" fill={MOUTH} /><path d="M -13.5 31.5 Q 0 28.5 13.5 31.5 L 15 35.5 Q 0 33 -15 35.5 Z" fill={TEETH} strokeWidth={2.5} /></g>,
     shock: <g><ellipse cx={0} cy={41} rx={13} ry={17} fill={MOUTH} /><path d="M -10 28 Q 0 24.5 10 28 L 9 32 Q 0 30 -9 32 Z" fill={TEETH} strokeWidth={2} /><ellipse cx={0} cy={51} rx={7} ry={4.5} fill={TONGUE} stroke="none" /></g>,
     pain: <g><path d="M -21 32 L 21 32 Q 22 44 0 45 Q -22 44 -21 32 Z" fill={TEETH} /><path d="M -21 38 L 21 38 M -10 32 L -10 44 M 0 32 L 0 45 M 10 32 L 10 44" fill="none" strokeWidth={2.5} /></g>,
     determined: <path d="M -15 37 Q 0 34 15 35" fill="none" />,

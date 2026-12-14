@@ -28,6 +28,7 @@
   "bg": "hut_inside",
   "pos": "right",
   "hero": {
+   "who": "juliane",
    "face": "pain",
    "pose": "stand",
    "hold": "can"

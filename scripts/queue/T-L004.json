@@ -25,6 +25,7 @@
   "accent": "SURVIVED",
   "bg": "sky_fall",
   "hero": {
+   "who": "juliane",
    "face": "shock",
    "pose": "panic"
   }

@@ -29,7 +29,9 @@
    "pose": "stand",
    "parka": true,
    "hold": "rifle"
-  }
+  },
+  "size": "mid",
+  "bgx": 30
  },
  "youtube": {
   "title": "Alone in the Arctic, a Polar Bear Was Coming | Ada Blackjack",
