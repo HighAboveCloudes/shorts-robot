@@ -294,8 +294,9 @@ def trailer_script(t):
         x.pop("chapter", None); x.pop("card", None); x.pop("day", None)   # the DAY badge would be cut off by the 1:1 window
     if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame
         base = p["thumb"]["scene"]   # trailers open on the thumbnail scene, clips on their own first moment
-        if t.get("clip_of") and scenes and scenes[0].get("bg"):
-            base = {k: v for k, v in scenes[0].items() if k not in ("lines", "music", "day", "visual", "card", "map")}
+        first = p["scenes"][t["open_from"]] if "open_from" in t else (scenes[0] if scenes else {})   # open_from: a stronger frame from the long video
+        if t.get("clip_of") and first.get("bg"):
+            base = {k: v for k, v in first.items() if k not in ("lines", "music", "day", "visual", "card", "map", "chapter")}
         scenes.insert(0, {**base, "lines": t["start_lines"], "music": "on", "cam": "in"})
     if scenes and not scenes[0].get("music"): scenes[0]["music"] = "on"
     end = dict(t.get("end_scene") or {"bg": p["thumb"]["scene"]["bg"], "figs": p["thumb"]["scene"].get("figs", [])})
