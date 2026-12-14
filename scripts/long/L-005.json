@@ -14,12 +14,12 @@
  "post_on": "2026-12-16",
  "youtube": {
   "next": "L-004",
-  "title": "His Best Friend Cut the Rope. He Crawled Back From the Dead.",
+  "title": "Left for Dead in a Crevasse, He Crawled Back: The Joe Simpson Story",
   "title_tests": [
-   "He Was Left For Dead in a Crevasse. He Crawled 8 km Back.",
-   "His Partner Cut the Rope. What Happened Next Is Unbelievable."
+   "His Partner Cut the Rope. He Crawled 5 Miles Back: Joe Simpson",
+   "The True Story Behind Touching the Void: Joe Simpson's Crawl"
   ],
-  "description": "1985, the Andes of Peru. Joe Simpson breaks his leg high on Siula Grande, and his climbing partner Simon Yates is forced to cut the rope. Everyone believes Joe is dead. This is the true story of how he crawled out of a crevasse and back to base camp with one working leg, twenty minutes at a time. #truestory #survivalstory #mountaineering\n\nNext story, the girl who fell from the sky: {next}\n\n{chapters}",
+  "description": "The true story behind Touching the Void. 1985, the Andes of Peru. Joe Simpson breaks his leg high on Siula Grande, and his climbing partner Simon Yates is forced to cut the rope. Everyone believes Joe is dead. This is the true story of how he crawled out of a crevasse and back to base camp with one working leg, twenty minutes at a time. #truestory #survivalstory #mountaineering\n\nNext story, the girl who fell from the sky: {next}\n\n{chapters}",
   "tags": [
    "joe simpson",
    "touching the void",
@@ -408,7 +408,7 @@
   },
   {
    "lines": [
-    "Six thousand three hundred and forty four meters tall."
+    "Almost twenty one thousand feet tall."
    ],
    "visual": {
     "type": "number",
@@ -637,7 +637,7 @@
   },
   {
    "lines": [
-    "One slip, and the rope between them would be the only thing that stopped them falling thousands of meters."
+    "One slip, and the rope between them would be the only thing that stopped them falling thousands of feet."
    ],
    "bg": "west_face",
    "figs": [
@@ -1032,7 +1032,7 @@
   },
   {
    "lines": [
-    "He tied their two ropes together, about ninety meters long."
+    "He tied their two ropes together, about three hundred feet long."
    ],
    "bg": "ridge_storm",
    "figs": [
@@ -1116,7 +1116,7 @@
   },
   {
    "lines": [
-    "Ninety meters at a time. Down a mountain. In a storm."
+    "Three hundred feet at a time. Down a mountain. In a storm."
    ],
    "bg": "ridge_storm",
    "figs": [
@@ -1181,7 +1181,7 @@
   },
   {
    "lines": [
-    "They dropped nearly a thousand meters like that."
+    "They dropped about three thousand feet like that."
    ],
    "bg": "ridge_storm",
    "figs": [
@@ -2094,7 +2094,7 @@
   },
   {
    "lines": [
-    "Base camp was about eight kilometers away.",
+    "Base camp was about five miles away.",
     "Across a glacier full of crevasses, then a huge field of loose rocks."
    ],
    "bg": "glacier_sun",
@@ -2117,8 +2117,8 @@
    ],
    "visual": {
     "type": "number",
-    "value": 8,
-    "suffix": " KM",
+    "value": 5,
+    "suffix": " MILES",
     "label": "to base camp, with a broken leg"
    }
   },
@@ -2259,7 +2259,7 @@
   },
   {
    "lines": [
-    "It told him not to think about the whole eight kilometers.",
+    "It told him not to think about the whole five miles.",
     "Only about the next small target."
    ],
    "bg": "glacier",
@@ -2668,7 +2668,7 @@
   },
   {
    "lines": [
-    "And out in the dark, less than a kilometer away, something was crawling toward them."
+    "And out in the dark, less than a mile away, something was crawling toward them."
    ],
    "bg": "moraine_night",
    "figs": [

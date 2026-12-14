@@ -14,12 +14,12 @@
  "post_on": "2026-12-20",
  "youtube": {
   "next": "L-006",
-  "title": "Four Men Died on This Arctic Island. One Woman Survived Alone.",
+  "title": "Alone on an Arctic Island After 4 Men Died: The Ada Blackjack Story",
   "title_tests": [
-   "She Was Left Alone on a Frozen Island With a Rifle and a Cat",
-   "Nobody Expected Her to Survive the Arctic. She Was the Only One Who Did."
+   "She Outlived 4 Explorers on a Frozen Island: The Ada Blackjack Story",
+   "The Woman Who Survived Wrangel Island Alone: Ada Blackjack"
   ],
-  "description": "1921. Ada Blackjack, a young Iñupiat mother, joins an expedition to Wrangel Island in the Arctic to pay for her sick son's care. Two years later, the four men are gone and she is alone, with a rifle, a diary and a cat. This is her true story. #truestory #survivalstory #arctic\n\nNext story, 133 days alone on a raft: {next}\n\n{chapters}",
+  "description": "The true story of Ada Blackjack, who survived alone on Wrangel Island in the Arctic. 1921. Ada Blackjack, a young Iñupiat mother, joins an expedition to Wrangel Island in the Arctic to pay for her sick son's care. Two years later, the four men are gone and she is alone, with a rifle, a diary and a cat. This is her true story. #truestory #survivalstory #arctic\n\nNext story, 133 days alone on a raft: {next}\n\n{chapters}",
   "tags": [
    "ada blackjack",
    "wrangel island",
@@ -603,7 +603,7 @@
   },
   {
    "lines": [
-    "Winter temperatures there fall far below minus thirty degrees.",
+    "Winter temperatures there fall far below zero Fahrenheit.",
     "Wind storms can last for days, so strong you can't stand up outside."
    ],
    "bg": "polar_night",

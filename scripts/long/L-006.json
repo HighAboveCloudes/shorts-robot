@@ -14,12 +14,12 @@
  "post_on": "2026-12-18",
  "youtube": {
   "next": "L-005",
-  "title": "He Survived 133 Days Alone on a Raft in the Middle of the Ocean",
+  "title": "Torpedoed and Left Alone at Sea: The Poon Lim Story",
   "title_tests": [
-   "Torpedoed and Alone: 133 Days on a Tiny Raft",
-   "Ships Passed Him By. He Survived 133 Days at Sea Anyway."
+   "133 Days Alone on a Raft in the Atlantic: The Poon Lim Story",
+   "Ships Saw Him and Sailed Past. He Survived 133 Days at Sea Anyway."
   ],
-  "description": "November 1942. A German submarine sinks the British ship Benlomond in the Atlantic. Steward Poon Lim is left alone on a small wooden raft with a few biscuits and a jug of water. This is the true story of how he survived 133 days at sea, a world record that still stands. #truestory #survivalstory #ocean\n\nNext story, the rope that was cut: {next}\n\n{chapters}",
+  "description": "The true story of Poon Lim, who survived 133 days alone on a raft in the Atlantic during World War 2. November 1942. A German submarine sinks the British ship Benlomond in the Atlantic. Steward Poon Lim is left alone on a small wooden raft with a few biscuits and a jug of water. This is the true story of how he survived 133 days at sea, a world record that still stands. #truestory #survivalstory #ocean\n\nNext story, the rope that was cut: {next}\n\n{chapters}",
   "tags": [
    "poon lim",
    "133 days at sea",
@@ -629,7 +629,7 @@
   },
   {
    "lines": [
-    "A square wooden raft, about two and a half meters wide."
+    "A square wooden raft, about eight feet wide."
    ],
    "bg": "sea_day",
    "figs": [

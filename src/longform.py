@@ -284,6 +284,8 @@ def trailer_script(t):
     scenes = [dict(x) for a, b in (t.get("ranges") or [[t["from"], t["to"]]]) for x in p["scenes"][a:b]]
     for x in scenes:
         x.pop("chapter", None)
+    if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame (the thumbnail scene)
+        scenes.insert(0, {**p["thumb"]["scene"], "lines": t["start_lines"], "music": "on", "cam": "in"})
     if scenes and not scenes[0].get("music"): scenes[0]["music"] = "on"
     end = dict(t.get("end_scene") or {"bg": p["thumb"]["scene"]["bg"], "figs": p["thumb"]["scene"].get("figs", [])})
     end.update({"lines": t["end_lines"], "music": "swell", "cam": "in"})
