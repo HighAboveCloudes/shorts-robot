@@ -283,12 +283,12 @@ def trailer_script(t):
     src = t.get("trailer_of") or t["clip_of"]   # clip_of: a moment Short from a posted long (docs/GROWTH.md)
     p = json.loads((ROOT / "scripts" / "long" / f"{src}.json").read_text(encoding="utf-8"))
     scenes = [dict(x) for a, b in (t.get("ranges") or [[t["from"], t["to"]]]) for x in p["scenes"][a:b]]
-    for x in scenes:
-        x.pop("chapter", None)
+    for x in scenes:   # chapter titles and big chapter cards belong to the long video, not to a 60 s Short
+        x.pop("chapter", None); x.pop("card", None)
     if t.get("start_lines"):   # cold open: the hook spoken in second one over the most dramatic frame
         base = p["thumb"]["scene"]   # trailers open on the thumbnail scene, clips on their own first moment
         if t.get("clip_of") and scenes and scenes[0].get("bg"):
-            base = {k: v for k, v in scenes[0].items() if k not in ("lines", "music", "day", "visual")}
+            base = {k: v for k, v in scenes[0].items() if k not in ("lines", "music", "day", "visual", "card", "map")}
         scenes.insert(0, {**base, "lines": t["start_lines"], "music": "on", "cam": "in"})
     if scenes and not scenes[0].get("music"): scenes[0]["music"] = "on"
     end = dict(t.get("end_scene") or {"bg": p["thumb"]["scene"]["bg"], "figs": p["thumb"]["scene"].get("figs", [])})
