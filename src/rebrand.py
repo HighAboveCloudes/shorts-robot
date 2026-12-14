@@ -1,7 +1,7 @@
 """One-lane rebrand (docs/GROWTH.md §9): channel About + keywords say "true survival stories", and the live long
 videos get search-first titles (the person's or event's name, US units). Run only with the owner's OK:
 gh workflow run rebrand.yml"""
-import sys
+import json, sys, traceback
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import youtube
@@ -36,12 +36,27 @@ def retitle(vid, title, first_line):
     request("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet", headers=youtube._auth(), data=body)
     print("retitled", vid, "->", title)
 
+def set_watermark(png="brand/watermark.png"):
+    """Branding watermark: the channel logo on every long video (desktop/TV); hovering it shows a Subscribe button."""
+    ch = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=youtube._auth(), params={"part": "id", "mine": "true"})["items"][0]["id"]
+    meta = {"timing": {"type": "offsetFromStart", "offsetMs": "0"}, "position": {"type": "corner", "cornerPosition": "topRight"}}
+    bd = "robotwatermark"
+    body = (f"--{bd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n--{bd}\r\nContent-Type: image/png\r\n\r\n").encode() \
+        + Path(png).read_bytes() + f"\r\n--{bd}--\r\n".encode()
+    request("POST", f"https://www.googleapis.com/upload/youtube/v3/watermarks/set?channelId={ch}&uploadType=multipart", data=body,
+            headers={**youtube._auth(), "Content-Type": f"multipart/related; boundary={bd}"})
+    print("watermark set")
+
 def main():
     youtube.CHANNEL_DESCRIPTION, youtube.CHANNEL_KEYWORDS = DESCRIPTION, KEYWORDS
     youtube.set_branding(sys.argv[1] if len(sys.argv) > 1 else None)
     for vid, (title, first) in RETITLE.items():
         assert len(title) <= 70, title
         retitle(vid, title, first)
+    try:
+        set_watermark()
+    except Exception:
+        traceback.print_exc()
 
 if __name__ == "__main__":
     main()
