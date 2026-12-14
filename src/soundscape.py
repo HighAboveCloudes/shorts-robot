@@ -109,6 +109,30 @@ def _bed(kind, seed=0):
         x = x + bub * (0.35 if kind == "stream" else 0.2) + (_chirps(n, r, 0.3, 1800, 3500, 0.2, 0.15) if kind == "river" else 0)
     elif kind == "polar":
         x = _band(_noise(n, r), 200, 1200) * _lfo(n, 0.12, r, 0.8) + _band(_noise(n, r), 700, 2500) * _lfo(n, 0.23, r, 0.9) * 0.5
+    elif kind == "mountain":   # high wind: gusts, a hollow howl, blown snow
+        gust = _lfo(n, 0.09, r, 0.85) * _lfo(n, 0.31, r, 0.4)
+        howl = sum(_band(_noise(n, r), f * 0.92, f * 1.08) * _lfo(n, r.uniform(0.05, 0.2), r, 0.9) for f in (310, 470, 640)) * 1.6
+        x = _band(_noise(n, r, "pink"), 120, 1800) * gust + howl * gust + _band(_noise(n, r), 3000, 9000) * gust * 0.12
+    elif kind == "sea":        # open ocean: slow swells, breaking crests, water slapping wood
+        sw = np.zeros(n, np.float32); c = r.uniform(0, 2)
+        while c < LOOP:
+            L = int(r.uniform(5, 8) * SR); s0 = int(c * SR); e0 = min(n, s0 + L); env = np.sin(np.pi * np.arange(e0 - s0) / L) ** 2
+            sw[s0:e0] += env * r.uniform(0.6, 1.0); c += r.uniform(3.5, 6)
+        x = _band(_noise(n, r, "pink"), 60, 1400) * (0.35 + sw) + _band(_noise(n, r), 1500, 6000) * sw ** 3 * 0.25
+        for c in r.uniform(0, LOOP - 0.2, 30):
+            s0 = int(c * SR); L = int(0.12 * SR); x[s0:s0 + L] += _band(_noise(L, r), 300, 1500) * np.exp(-np.arange(L) / (0.03 * SR)) * 0.5
+    elif kind == "cave":       # inside ice: low rumble, slow drips, creaks
+        x = _band(_noise(n, r, "brown"), None, 120) * 1.2 + _band(_noise(n, r), 200, 600) * _lfo(n, 0.05, r, 0.8) * 0.15
+        for c in r.uniform(0, LOOP - 0.5, 14):
+            s0 = int(c * SR); L = int(0.4 * SR); f = r.uniform(1200, 2600); tl = np.arange(L) / SR
+            x[s0:s0 + L] += np.sin(2 * np.pi * f * tl * (1 - 0.3 * tl)) * np.exp(-tl / 0.05) * 0.6
+        for c in r.uniform(0, LOOP - 1.5, 2):
+            s0 = int(c * SR); L = int(1.2 * SR); x[s0:s0 + L] += _band(_noise(L, r), 80, 400) * np.sin(np.pi * np.arange(L) / L) * 0.7
+    elif kind == "underwater":
+        x = _band(_noise(n, r, "brown"), None, 260) * 1.4 * _lfo(n, 0.15, r, 0.4)
+        for c in r.uniform(0, LOOP - 0.2, 50):
+            s0 = int(c * SR); L = int(0.06 * SR); tl = np.arange(L) / SR; f = r.uniform(300, 900)
+            x[s0:s0 + L] += np.sin(2 * np.pi * np.cumsum(np.linspace(f, f * 2.2, L)) / SR) * np.exp(-tl / 0.02) * 0.4
     else:
         x = np.zeros(n, np.float32)
     x = np.asarray(x, np.float32)
@@ -117,7 +141,8 @@ def _bed(kind, seed=0):
 
 # relative loudness of each bed (dB vs the voice's RMS)
 LEVEL = {"room": -30, "hall": -27, "street": -26, "airport": -24, "cabin": -21, "cabin_storm": -17, "storm_air": -15,
-         "fall": -15, "jungle": -24, "jungle_night": -25, "rain": -25, "river": -23, "stream": -24, "polar": -22}
+         "fall": -15, "jungle": -24, "jungle_night": -25, "rain": -25, "river": -23, "stream": -24, "polar": -22,
+         "mountain": -21, "sea": -22, "cave": -25, "underwater": -22}
 
 
 def auto_kind(scene):
@@ -126,6 +151,16 @@ def auto_kind(scene):
     bg = (scene.get("bg") or "").lower(); fx = scene.get("fx") or []
     if "night" in fx: return "jungle_night"
     if any(f.get("pose") == "fall" for f in scene.get("figs") or []): return "fall"
+    pre = [("sea_ice", "polar"), ("ship_ice", "polar"), ("ice_bear", "polar"), ("camp_winter", "polar"), ("cliffs", "polar"), ("crevasse", "cave"),
+           ("underwater", "underwater"), ("sea", "sea"), ("ocean", "sea"), ("raft", "sea"), ("ship_rescue", "sea"), ("ship_sinking", "sea"), ("ship_night", "sea"),
+           ("galley", "cabin"), ("ship_deck", "sea"), ("harbor", "street"), ("village", "street"), ("beach", "sea"), ("basecamp", "mountain"), ("camp_night", "mountain"),
+           ("glacier", "mountain"), ("moraine", "mountain"), ("ridge", "mountain"), ("summit", "mountain"), ("slope", "mountain"), ("cliff", "mountain"),
+           ("peaks", "mountain"), ("west_face", "mountain"), ("ice_wall", "mountain"), ("lakes", "mountain"), ("mountains", "mountain"), ("sky_void", "mountain"),
+           ("shore", "polar"), ("camp", "polar"), ("tundra", "polar"), ("blizzard", "polar"), ("polar", "polar"), ("lookout", "polar"), ("spring", "polar"),
+           ("tent", "room"), ("newsroom", "room"), ("desk", "room"), ("nome", "street"), ("seattle", "street"), ("london", "street"), ("ny_", "street"),
+           ("uk_", "street"), ("alaska", "street")]
+    for key, kind in pre:
+        if key in bg: return kind
     rules = [("cabin", "cabin_storm" if "storm" in bg or "storm" in fx else "cabin"), ("sky_storm", "storm_air"), ("sky_break", "storm_air"),
              ("sky", "fall"), ("airport", "airport"), ("creek", "stream"), ("stream", "stream"), ("river", "river"), ("caiman", "river"),
              ("canoe", "river"), ("hut_inside", "jungle"), ("hut", "river"), ("jungle", "jungle"), ("wreck", "jungle"), ("canopy", "jungle"),
@@ -209,6 +244,17 @@ def boom(r, length=2.0):
     return (np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 3) + 32) / SR) * np.exp(-t / 0.6) + _band(_noise(n, r), None, 200) * np.exp(-t / 0.3) * 0.5).astype(np.float32)
 
 
+def crack(r, length=1.6):
+    """Ice or snow giving way: a sharp snap, a splintering tail, a low thud."""
+    n = int(length * SR); t = np.arange(n) / SR
+    snap = _band(_noise(n, r), 1200, None) * np.exp(-t / 0.02)
+    tail = np.zeros(n, np.float32)
+    for c in np.sort(r.uniform(0, 0.5, 14)):
+        s0 = int(c * SR); L = min(n - s0, int(0.03 * SR)); tail[s0:s0 + L] += _noise(L, r) * np.exp(-np.arange(L) / (0.006 * SR)) * r.uniform(0.2, 0.7)
+    thud = np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 6) + 40) / SR) * np.exp(-t / 0.25)
+    return (snap + _band(tail, 600, 6000) * 0.8 + thud * 0.7).astype(np.float32)
+
+
 def flyover(r, length):
     """A distant propeller plane passing over: matches LongToon's searchplane (crosses every ~9.6 s, nearest at ~4.8 s)."""
     n = int(length * SR); t = np.arange(n) / SR
@@ -224,7 +270,7 @@ def hits(scenes, times, duration, voice_rms):
     for i, sc in enumerate(scenes):
         s, e = times[i]; fx = sc.get("fx") or []
         h = sc.get("hit") or ("crash" if "debris" in fx else None)
-        if h: _place(out, _pk({"thunder": thunder, "crash": crash, "boom": boom}[h](r)) * ref, s)
+        if h: _place(out, _pk({"thunder": thunder, "crash": crash, "boom": boom, "crack": crack}[h](r)) * ref, s)
         if "storm" in fx:
             k = 0
             while s + k * 70 / 30 < e:

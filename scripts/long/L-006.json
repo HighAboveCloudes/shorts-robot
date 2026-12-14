@@ -1,0 +1,2559 @@
+{
+ "id": "L-006",
+ "style": "long",
+ "render": "toon",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "sentence_gap": 0.7,
+ "scene_gap": 1.0,
+ "music": "warm",
+ "sfx": "soft",
+ "music_seed": 63,
+ "first_chapter": "Cold open",
+ "fade_in": 1.2,
+ "post_on": "2026-12-18",
+ "youtube": {
+  "next": "L-005",
+  "title": "He Survived 133 Days Alone on a Raft in the Middle of the Ocean",
+  "title_tests": [
+   "Torpedoed and Alone: 133 Days on a Tiny Raft",
+   "Ships Passed Him By. He Survived 133 Days at Sea Anyway."
+  ],
+  "description": "November 1942. A German submarine sinks the British ship Benlomond in the Atlantic. Steward Poon Lim is left alone on a small wooden raft with a few biscuits and a jug of water. This is the true story of how he survived 133 days at sea, a world record that still stands. #truestory #survivalstory #ocean\n\nNext story, the rope that was cut: {next}\n\n{chapters}",
+  "tags": [
+   "poon lim",
+   "133 days at sea",
+   "survival story",
+   "true story",
+   "lost at sea",
+   "world war 2",
+   "castaway",
+   "never give up"
+  ],
+  "comment": "What would you have done first on that raft? 👇"
+ },
+ "thumb": {
+  "scene": {
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 520,
+     "y": 900,
+     "face": "determined",
+     "torn": true,
+     "size": 1.3
+    }
+   ],
+   "raft": {
+    "x": 600,
+    "y": 930,
+    "size": 1.25
+   },
+   "cam": "none"
+  },
+  "text": "133 DAYS ALONE",
+  "side": "right"
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Day one hundred.",
+    "A man sits on a tiny wooden raft in the middle of the Atlantic Ocean."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 100,
+   "music": "cut",
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "No land in any direction. No boat. No radio.",
+    "Just water, all the way to the edge of the world."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "out",
+   "day": 100,
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "He has been alone out here for more than three months.",
+    "And he will stay out here for more than a month longer."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 100,
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "One hundred and thirty three days."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 133,
+    "suffix": " DAYS",
+    "label": "alone on a raft"
+   }
+  },
+  {
+   "lines": [
+    "This is the true story of Poon Lim.",
+    "A ship's steward who couldn't navigate, had almost nothing, and still set a world record nobody has ever broken."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "music": "on",
+   "chapter": "The steward"
+  },
+  {
+   "lines": [
+    "Poon Lim was born in 1918 on Hainan, an island off the south coast of China."
+   ],
+   "bg": "village",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 760,
+     "y": 1040,
+     "face": "happy",
+     "size": 0.8
+    }
+   ],
+   "cam": "right",
+   "card": {
+    "big": "HAINAN, CHINA",
+    "small": "1918"
+   }
+  },
+  {
+   "lines": [
+    "He grew up near the sea, in a world of fishing boats and hard work."
+   ],
+   "bg": "village",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 760,
+     "y": 1040,
+     "face": "happy",
+     "size": 0.8
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "As a young man he went looking for work on the ships, like many young men from his island did."
+   ],
+   "bg": "harbor",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 820,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Then the Second World War came.",
+    "Japan invaded China, and the world's oceans became battlefields."
+   ],
+   "bg": "harbor",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "dark"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "For a Chinese sailor, a job on a British merchant ship was steady money.",
+    "But it was also one of the most dangerous jobs in the war."
+   ],
+   "bg": "harbor",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "During the war, more than three thousand Allied merchant ships were sunk in the Atlantic."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 3500,
+    "suffix": "+",
+    "label": "Allied merchant ships sunk in the Atlantic"
+   }
+  },
+  {
+   "lines": [
+    "These ships carried the food, fuel and supplies that kept Britain going.",
+    "Which is exactly why the enemy wanted to sink them."
+   ],
+   "bg": "ship_deck",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "By 1942, Poon Lim was working as a steward on a British cargo ship called the Benlomond."
+   ],
+   "bg": "ship_deck",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "cam": "right",
+   "card": {
+    "big": "SS BENLOMOND",
+    "small": "1942"
+   }
+  },
+  {
+   "lines": [
+    "A steward's job was simple.",
+    "Serve the meals, clean the cabins, look after the officers."
+   ],
+   "bg": "galley",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "steward": true,
+     "hold": "tray"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He was twenty four years old.",
+    "He had no idea he was about to become one of the most famous survivors of the war."
+   ],
+   "bg": "galley",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "steward": true,
+     "hold": "tray"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "In November 1942, the Benlomond was crossing the Atlantic Ocean on its own, heading toward South America."
+   ],
+   "bg": "ship_deck",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "Ships crossing alone were in danger.",
+    "Because under the water, German submarines were hunting them."
+   ],
+   "bg": "ship_deck",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 820,
+     "y": 1040,
+     "face": "scared",
+     "steward": true
+    }
+   ],
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "At night the crew kept the ship dark, so no light would give them away.",
+    "Every sailor on board knew what one torpedo could do."
+   ],
+   "bg": "ship_night",
+   "fx": [
+    "night"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "On the twenty third of November, one of those submarines found the Benlomond."
+   ],
+   "bg": "ship_night",
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "chapter": "The torpedo",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Poon Lim was below deck when the first torpedo hit."
+   ],
+   "bg": "galley",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "shock",
+     "steward": true
+    }
+   ],
+   "cam": "shake",
+   "hit": "boom"
+  },
+  {
+   "lines": [
+    "The explosion threw everything into the air.",
+    "Water started pouring in."
+   ],
+   "bg": "galley",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fall",
+     "x": 960,
+     "y": 600,
+     "face": "shock",
+     "steward": true
+    }
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "He grabbed a life jacket and ran up to the deck.",
+    "The ship was already sinking, fast."
+   ],
+   "bg": "ship_sinking",
+   "fx": [
+    "night"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "Before he could find a lifeboat, he was in the water."
+   ],
+   "bg": "ship_sinking",
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "hit": "crash"
+  },
+  {
+   "lines": [
+    "Within about two minutes, the Benlomond was gone."
+   ],
+   "bg": "ship_sinking",
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "silence": true
+  },
+  {
+   "lines": [
+    "There had been more than fifty men on board.",
+    "In the darkness, Poon Lim couldn't see any of them."
+   ],
+   "bg": "sea_night",
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "amb": "sea",
+   "silence": true
+  },
+  {
+   "lines": [
+    "Poon Lim floated in the dark, in the middle of the ocean, kept up only by his life jacket."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1120,
+     "face": "scared",
+     "water": true,
+     "steward": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "amb": "sea",
+   "music": "cut"
+  },
+  {
+   "lines": [
+    "Around him, there was oil, and wreckage, and silence."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1120,
+     "face": "scared",
+     "water": true,
+     "steward": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "He stayed in the water for about two hours.",
+    "Then, in the dark, he saw something."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1120,
+     "face": "shock",
+     "water": true,
+     "steward": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "An empty life raft."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 620,
+     "y": 1120,
+     "face": "happy",
+     "water": true,
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 1200,
+    "y": 920
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "amb": "sea",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "He swam to it and pulled himself up onto the wood."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "amb": "sea"
+  },
+  {
+   "lines": [
+    "In the morning, he looked at what he had."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 1,
+   "chapter": "The raft"
+  },
+  {
+   "lines": [
+    "A square wooden raft, about two and a half meters wide."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Some tins of biscuits. A jug of fresh water. A little chocolate and sugar.",
+    "A few flares, and a flashlight."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 1
+  },
+  {
+   "lines": [
+    "That was it.",
+    "No map, no compass, no sail, and no way to steer."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "He didn't know where he was.",
+    "He didn't know which way land was, or how far."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "out",
+   "day": 1
+  },
+  {
+   "lines": [
+    "He didn't know it yet, but the ocean currents were slowly carrying him west, toward South America.",
+    "Very, very slowly."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Far away, he saw another raft with a few men from his ship on it.",
+    "They waved to each other."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "out",
+   "day": 1
+  },
+  {
+   "lines": [
+    "But the currents pulled them apart, and the other raft drifted out of sight.",
+    "Those men were never seen again."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 2,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Now he was completely alone."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "out",
+   "day": 2
+  },
+  {
+   "lines": [
+    "Poon Lim made a decision right there.",
+    "He would not just sit and wait to be saved."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 3,
+   "music": "on"
+  },
+  {
+   "lines": [
+    "He rationed everything.",
+    "A few mouthfuls of water and a couple of biscuits a day. No more."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "steward": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 5
+  },
+  {
+   "lines": [
+    "He tied knots in a rope to count the days."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true,
+     "hold": "coil"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 8
+  },
+  {
+   "lines": [
+    "He kept the biscuit tins in the shade under a piece of canvas.",
+    "He kept the water jug tied down so a wave couldn't take it."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "steward": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 9
+  },
+  {
+   "lines": [
+    "Small, boring rules. Every single day.",
+    "That is what surviving actually looks like."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 10
+  },
+  {
+   "lines": [
+    "And twice a day, he jumped into the sea and swam around the raft.",
+    "To keep his muscles strong, and to keep his mind busy."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 1240,
+     "y": 1120,
+     "face": "determined",
+     "water": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "right",
+   "day": 12
+  },
+  {
+   "lines": [
+    "Even though he knew that under him, sharks were circling."
+   ],
+   "bg": "underwater",
+   "cam": "slow",
+   "day": 12,
+   "music": "stop",
+   "amb": "underwater"
+  },
+  {
+   "lines": [
+    "The nights were the hardest part.",
+    "Out there the dark is total. No lights on the horizon. Nothing but stars above and black water below."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 15,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Every splash could be a fish. Or a shark.",
+    "Every wave could be the one that tipped him over."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "day": 15
+  },
+  {
+   "lines": [
+    "He was alone with his thoughts, night after night after night.",
+    "And thoughts can be more dangerous than sharks."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 16
+  },
+  {
+   "lines": [
+    "Then, one day, he saw a ship."
+   ],
+   "bg": "sea_ship",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "shock",
+     "steward": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 20,
+   "chapter": "The ships that passed",
+   "music": "cut"
+  },
+  {
+   "lines": [
+    "He fired a flare. He waved his shirt and screamed until his voice broke."
+   ],
+   "bg": "sea_ship",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 20
+  },
+  {
+   "lines": [
+    "The ship came close enough that he could see the sailors on its deck."
+   ],
+   "bg": "sea_ship",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 20
+  },
+  {
+   "lines": [
+    "And then it turned away.",
+    "And sailed on."
+   ],
+   "bg": "sea_ship",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "shock",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 20,
+   "silence": true
+  },
+  {
+   "lines": [
+    "Poon Lim believed they left him because he was Chinese.",
+    "Nobody knows for sure. But he was left behind all the same."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "cry",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 21,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Later, he saw planes flying above the ocean.",
+    "One of them seemed to spot him, and dropped something into the water nearby."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "searchplane"
+   ],
+   "cam": "slow",
+   "day": 30
+  },
+  {
+   "lines": [
+    "But then a storm came in.",
+    "And when it was over, the planes were gone."
+   ],
+   "bg": "sea_storm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "storm",
+    "rain"
+   ],
+   "cam": "shake",
+   "day": 31,
+   "hit": "thunder",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "One account even says a German submarine surfaced near his raft one morning.",
+    "The crew looked at him. And left him there."
+   ],
+   "bg": "sea_sub",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 40
+  },
+  {
+   "lines": [
+    "Three times, rescue came close.",
+    "Three times, it went away."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 45
+  },
+  {
+   "lines": [
+    "A lot of people would have given up right there."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 45
+  },
+  {
+   "lines": [
+    "Poon Lim decided something else.",
+    "If nobody was going to save him, he would keep himself alive until somebody did."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 46,
+   "music": "on"
+  },
+  {
+   "lines": [
+    "After nearly two months, the biscuits ran out."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 55,
+   "chapter": "Nothing left",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "A couple of weeks later, the last of his fresh water was gone too."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 70
+  },
+  {
+   "lines": [
+    "The sun burned his skin. His lips cracked. The ocean was all around him, and he couldn't drink any of it."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 70,
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "And this is the cruel trick of the ocean.",
+    "Drinking seawater doesn't save you. The salt makes your body lose even more water, and makes the thirst worse."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 70
+  },
+  {
+   "lines": [
+    "This is the moment most castaways die."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "sleep",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 70,
+   "silence": true
+  },
+  {
+   "lines": [
+    "Poon Lim started to think."
+   ],
+   "bg": "sea_calm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 71,
+   "music": "on"
+  },
+  {
+   "lines": [
+    "First, water.",
+    "He took the canvas cover off his life jacket and used it to catch rain, and funnel it into the jug."
+   ],
+   "bg": "sea_rain",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "reach",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 72
+  },
+  {
+   "lines": [
+    "When the rain came, he drank. When it didn't, he waited, and he saved every drop."
+   ],
+   "bg": "sea_rain",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "rain"
+   ],
+   "cam": "in",
+   "day": 74
+  },
+  {
+   "lines": [
+    "Then, food.",
+    "He pulled a nail out of the raft's wood with his teeth, and bent it into a fishing hook."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 76
+  },
+  {
+   "lines": [
+    "He used the wire from the flashlight for smaller hooks, and twisted fibers from a rope into a fishing line."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true,
+     "hold": "coil"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 78
+  },
+  {
+   "lines": [
+    "For bait, he used a little bit of leftover biscuit paste.",
+    "And he waited."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 80
+  },
+  {
+   "lines": [
+    "The line pulled."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "shock",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 80,
+   "silence": true
+  },
+  {
+   "lines": [
+    "He had caught a fish."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true,
+     "hold": "fish"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 80,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "He cut it with a sharpened edge of a biscuit tin, ate some raw, and hung the rest on a line to dry in the sun."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true,
+     "hold": "fish"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 81,
+   "music": "on"
+  },
+  {
+   "lines": [
+    "Then he went after the birds.",
+    "He made a nest out of seaweed on the raft, and waited for seabirds to come and land on it."
+   ],
+   "bg": "sea_birds",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 86
+  },
+  {
+   "lines": [
+    "He also learned something sailors have known for centuries.",
+    "Fish love shade. Under a floating raft, they gather, day after day."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 84
+  },
+  {
+   "lines": [
+    "His little raft had become a tiny island of life in the middle of the ocean.",
+    "And he was learning how to use it."
+   ],
+   "bg": "underwater",
+   "cam": "slow",
+   "day": 84,
+   "amb": "underwater"
+  },
+  {
+   "lines": [
+    "When one did, he grabbed it."
+   ],
+   "bg": "sea_birds",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "reach",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 86
+  },
+  {
+   "lines": [
+    "Day by day, this steward from Hainan was teaching himself how to survive at sea."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true,
+     "hold": "fish"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 90
+  },
+  {
+   "lines": [
+    "And then he decided to catch a shark."
+   ],
+   "bg": "underwater",
+   "cam": "slow",
+   "day": 95,
+   "chapter": "The shark",
+   "music": "stop",
+   "amb": "underwater"
+  },
+  {
+   "lines": [
+    "He used fish as bait, and wrapped his hands in canvas so the line wouldn't cut them."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 95
+  },
+  {
+   "lines": [
+    "The shark bit.",
+    "And it was strong."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "shock",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 95,
+   "hit": "crash"
+  },
+  {
+   "lines": [
+    "He pulled it up onto the raft, and the shark fought back, thrashing and biting."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "kneel",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 95
+  },
+  {
+   "lines": [
+    "Poon Lim grabbed his water jug and hit it, again and again, until it stopped."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "kneel",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true,
+     "hold": "can"
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "shake",
+   "day": 95
+  },
+  {
+   "lines": [
+    "He drank its blood, because there was no rain.",
+    "And he ate."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 96,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "There were storms that lifted the raft up huge waves and dropped it down the other side."
+   ],
+   "bg": "sea_storm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "storm",
+    "rain"
+   ],
+   "cam": "shake",
+   "day": 100,
+   "hit": "thunder",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "He tied himself to the wood so the sea couldn't throw him off."
+   ],
+   "bg": "sea_storm",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "storm",
+    "rain"
+   ],
+   "cam": "shake",
+   "day": 101
+  },
+  {
+   "lines": [
+    "And there were nights so quiet that the only sound was his own breathing."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "sad",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 110,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "He stopped tying knots and started counting full moons instead."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "day": 115
+  },
+  {
+   "lines": [
+    "He was thin now. His body was burned by the sun and covered in sores from the salt."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 900,
+     "y": 880,
+     "face": "pain",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "day": 118
+  },
+  {
+   "lines": [
+    "But he still swam. He still fished. He still caught rain.",
+    "Not because he felt strong. Because it was the routine, and the routine was keeping him alive."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 119
+  },
+  {
+   "lines": [
+    "He told himself he was not going to die out there.",
+    "He said it so many times it became the only thought in his head."
+   ],
+   "bg": "sea_night",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 120,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "Then, one day, something changed.",
+    "The water was a different colour."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "shock",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 130,
+   "chapter": "Green water",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "It wasn't deep blue anymore. It was green.",
+    "And he saw birds he'd never seen before, birds that live near land."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 131
+  },
+  {
+   "lines": [
+    "On the fifth of April, 1943, a small fishing boat came over the water toward him."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "day": 133
+  },
+  {
+   "lines": [
+    "Three Brazilian fishermen had seen a man on a raft, near the coast of Brazil."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "cry",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 133,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "For a moment, he was terrified that this boat would sail past too, just like the others."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "scared",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 133,
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "It didn't."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "wave",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "day": 133,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "They pulled him on board."
+   ],
+   "bg": "sea_green",
+   "figs": [
+    {
+     "who": "fisher1",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "shock"
+    },
+    {
+     "who": "fisher2",
+     "pose": "stand",
+     "x": 1240,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "cry",
+     "torn": true
+    }
+   ],
+   "cam": "in",
+   "day": 133
+  },
+  {
+   "lines": [
+    "Poon Lim had been alone on the ocean for one hundred and thirty three days."
+   ],
+   "bg": "beach_brazil",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "cam": "slow",
+   "day": 133
+  },
+  {
+   "lines": [
+    "He had lost a lot of weight.",
+    "But when they reached the shore, he was able to walk off the boat on his own two feet."
+   ],
+   "bg": "beach_brazil",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "torn": true
+    },
+    {
+     "who": "fisher1",
+     "pose": "stand",
+     "x": 600,
+     "y": 1040,
+     "face": "shock"
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "He spent weeks in a hospital in Brazil, getting his strength back."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "lie",
+     "x": 760,
+     "y": 960,
+     "face": "sleep"
+    }
+   ],
+   "cam": "slow",
+   "chapter": "The record"
+  },
+  {
+   "lines": [
+    "When people heard his story, they almost couldn't believe it."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "happy"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He had been at sea longer than anyone had ever survived alone on a raft."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 133,
+    "suffix": " DAYS",
+    "label": "Guinness world record, still unbroken"
+   }
+  },
+  {
+   "lines": [
+    "In Britain, King George the Sixth gave him the British Empire Medal."
+   ],
+   "bg": "london",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "steward": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And the Royal Navy used what he did out there to help teach sailors how to survive at sea."
+   ],
+   "bg": "london",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "steward": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "After the war, Poon Lim moved to the United States, and built a quiet life in New York."
+   ],
+   "bg": "ny_street",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "When someone told him his record would probably never be broken, he answered something simple."
+   ],
+   "bg": "ny_street",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "He said he hoped nobody would ever have to break it."
+   ],
+   "bg": "ny_street",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Think about what he had out there.",
+    "Some biscuits. A jug. A flashlight, a few nails, and a rope."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow",
+   "chapter": "What he had"
+  },
+  {
+   "lines": [
+    "He had no training, no map, and no idea where he was."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "What he did have was this.",
+    "When help didn't come, he stopped waiting for it."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "He turned a nail into a hook. A shirt into a signal. A life jacket into a rain catcher."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "fish",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And he got up every single day, and did the next small thing that kept him alive."
+   ],
+   "bg": "sea_day",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "happy",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "Most of us will never be lost at sea.",
+    "But all of us, at some point, will wait for help that doesn't come."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 880,
+     "face": "neutral",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "When that happens, remember the man on the raft.",
+    "Look at what you have. And start building."
+   ],
+   "bg": "sea_sunset",
+   "figs": [
+    {
+     "who": "poon",
+     "pose": "stand",
+     "x": 900,
+     "y": 880,
+     "face": "determined",
+     "torn": true
+    }
+   ],
+   "raft": {
+    "x": 960,
+    "y": 900
+   },
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "If you liked this story, watch the next one.",
+    "A climber's best friend is forced to cut the rope, and everyone believes he is dead."
+   ],
+   "bg": "glacier",
+   "cam": "slow",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "It's linked on the screen, and in the description."
+   ],
+   "bg": "glacier",
+   "cam": "in"
+  }
+ ]
+}

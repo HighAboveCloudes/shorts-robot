@@ -32,7 +32,7 @@ jobs:
       due: ${{ steps.check.outputs.due }}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref_name }}"}
       - id: check
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python3 src/slots.py >> "$GITHUB_OUTPUT"; fi
@@ -41,10 +41,10 @@ jobs:
     if: needs.gate.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
-    concurrency: {group: post, cancel-in-progress: false}
+    concurrency: {group: "${{ inputs.dry_run && format('test-{0}', github.run_id) || 'post' }}", cancel-in-progress: false}   # tests never queue behind or cancel real posts
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v4
@@ -85,8 +85,11 @@ jobs:
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
           ffmpeg -loglevel error -y -i "$f" -vf "fps=48/$d,scale=320:-1,tile=6x8" -frames:v 1 /tmp/preview.png
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan previews && git rm -rfq . && cp /tmp/preview.png preview.png
-          git add preview.png && git commit -qm "Preview $(date -u +%F)" && git push -f origin previews
+          b="preview-${{ inputs.script || 'latest' }}"
+          t=$(ls out/*.jpg 2>/dev/null | head -1); [ -n "$t" ] && cp "$t" /tmp/thumb.jpg
+          git checkout --orphan "$b" && git rm -rfq . && cp /tmp/preview.png preview.png
+          [ -f /tmp/thumb.jpg ] && cp /tmp/thumb.jpg thumb.jpg
+          git add preview.png $( [ -f thumb.jpg ] && echo thumb.jpg ) && git commit -qm "Preview $(date -u +%F)" && git push -f origin "$b"
       - name: Collect stats
         if: always() && !inputs.dry_run
         env:

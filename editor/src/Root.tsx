@@ -7,6 +7,7 @@ import {Long, LongProps} from './Long';
 import {LongStick, LongStickProps} from './LongStick';
 import {LongToon, LongToonProps} from './LongToon';
 import {Thumb, ThumbProps} from './Thumb';
+import {TrailerToon, TrailerProps} from './TrailerToon';
 
 const defaults: ShortProps = {
   durationSec: 5, series: 'DAY 1', voice: 'voice.wav', music: 'music.wav', sfx: [],
@@ -26,6 +27,9 @@ export const Root: React.FC = () => (
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
   <Composition id="LongToon" component={LongToon} width={1920} height={1080} fps={FPS} durationInFrames={150}
     defaultProps={{durationSec: 5, voice: '', words: [], scenes: []} as LongToonProps}
+    calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
+  <Composition id="TrailerToon" component={TrailerToon} width={1080} height={1920} fps={FPS} durationInFrames={150}
+    defaultProps={{durationSec: 5, voice: '', words: [], scenes: [], hook: 'TEST HOOK'} as TrailerProps}
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
   <Still id="LongStickStill" component={LongStick} width={1920} height={1080} defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps} />
   <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: '', text: 'THEY LAUGHED'} as ThumbProps} />

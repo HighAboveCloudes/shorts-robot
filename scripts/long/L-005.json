@@ -1,0 +1,3259 @@
+{
+ "id": "L-005",
+ "style": "long",
+ "render": "toon",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "sentence_gap": 0.7,
+ "scene_gap": 1.0,
+ "music": "warm",
+ "sfx": "soft",
+ "music_seed": 52,
+ "first_chapter": "Cold open",
+ "fade_in": 1.2,
+ "post_on": "2026-12-16",
+ "youtube": {
+  "next": "L-004",
+  "title": "His Best Friend Cut the Rope. He Crawled Back From the Dead.",
+  "title_tests": [
+   "He Was Left For Dead in a Crevasse. He Crawled 8 km Back.",
+   "His Partner Cut the Rope. What Happened Next Is Unbelievable."
+  ],
+  "description": "1985, the Andes of Peru. Joe Simpson breaks his leg high on Siula Grande, and his climbing partner Simon Yates is forced to cut the rope. Everyone believes Joe is dead. This is the true story of how he crawled out of a crevasse and back to base camp with one working leg, twenty minutes at a time. #truestory #survivalstory #mountaineering\n\nNext story, the girl who fell from the sky: {next}\n\n{chapters}",
+  "tags": [
+   "joe simpson",
+   "touching the void",
+   "simon yates",
+   "siula grande",
+   "survival story",
+   "true story",
+   "mountaineering",
+   "never give up"
+  ],
+  "comment": "Would you have cut the rope if you were Simon? Be honest. 👇"
+ },
+ "thumb": {
+  "scene": {
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 620,
+     "y": 960,
+     "face": "scared",
+     "hurt": true,
+     "size": 1.35
+    }
+   ],
+   "rope": [
+    [
+     620,
+     -40,
+     620,
+     125
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "none"
+  },
+  "text": "HE CUT THE ROPE",
+  "side": "right"
+ },
+ "scenes": [
+  {
+   "lines": [
+    "1985. High in the Andes mountains of Peru, a man is hanging from a rope."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     140
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "slow",
+   "music": "cut",
+   "amb": "mountain"
+  },
+  {
+   "lines": [
+    "Below his boots there is nothing.",
+    "Just dark air, falling snow, and far down, a black crack in the ice."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     140
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "At the other end of that rope, somewhere up the slope in the storm, his best friend is sitting in a hole dug into the snow."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 760,
+     "y": 1000,
+     "face": "scared"
+    }
+   ],
+   "rope": [
+    [
+     900,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "And the snow under him is starting to give way."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 820,
+     "y": 1000,
+     "face": "pain"
+    }
+   ],
+   "rope": [
+    [
+     960,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "He can hold on and be pulled off the mountain with him.",
+    "Or he can do the one thing a climber must never do."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 820,
+     "y": 1000,
+     "face": "pain",
+     "hold": "knife"
+    }
+   ],
+   "rope": [
+    [
+     960,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "In his pocket, there is a knife."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 820,
+     "y": 1000,
+     "face": "sad",
+     "hold": "knife"
+    }
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "slow",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "This is the true story of Joe Simpson and Simon Yates.",
+    "Of a rope that was cut, a man everyone thought was dead, and the impossible journey he made to prove them wrong."
+   ],
+   "bg": "peaks_dawn",
+   "cam": "slow",
+   "music": "on",
+   "chapter": "Two friends, one rope"
+  },
+  {
+   "lines": [
+    "Joe Simpson and Simon Yates were two young British climbers in their twenties."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 700,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 1180,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "right",
+   "card": {
+    "big": "ENGLAND",
+    "small": "1985"
+   }
+  },
+  {
+   "lines": [
+    "Joe was the talker. Funny, stubborn, a little reckless."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "wave",
+     "x": 700,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1180,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Simon was quieter, strong and calm, the kind of person you wanted on the other end of your rope."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 700,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1180,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "In 1985 they traveled to Peru, to a remote range called the Cordillera Huayhuash."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 640,
+     "y": 1040,
+     "face": "happy",
+     "pack": true,
+     "size": 0.8
+    },
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 900,
+     "y": 1040,
+     "face": "happy",
+     "pack": true,
+     "size": 0.8
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Their goal was a mountain called Siula Grande."
+   ],
+   "bg": "peaks_dawn",
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "It took days of walking just to reach the bottom of the mountains.",
+    "No roads. No phones. No rescue teams."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 640,
+     "y": 1040,
+     "face": "neutral",
+     "pack": true,
+     "size": 0.8
+    },
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 900,
+     "y": 1040,
+     "face": "neutral",
+     "pack": true,
+     "size": 0.8
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "If something went wrong up there, nobody was coming to help.",
+    "They knew that. It was part of why they went."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 640,
+     "y": 1040,
+     "face": "determined",
+     "pack": true,
+     "size": 0.8
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 900,
+     "y": 1040,
+     "face": "determined",
+     "pack": true,
+     "size": 0.8
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Six thousand three hundred and forty four meters tall."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 6344,
+    "suffix": " M",
+    "label": "Siula Grande, Peru"
+   }
+  },
+  {
+   "lines": [
+    "And one side of it, the West Face, had never been climbed by anyone.",
+    "A huge wall of ice and snow."
+   ],
+   "bg": "west_face",
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "They set up a small base camp by a lake below the mountain."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 620,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 860,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "With them was a third man, Richard Hawking, a traveler they had met on the way.",
+    "He wasn't a climber."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "richard",
+     "pose": "wave",
+     "x": 1300,
+     "y": 1040,
+     "face": "happy",
+     "glasses": true
+    },
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 620,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 860,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "His job was simple.",
+    "Wait at camp and look after their things until they came back down."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "richard",
+     "pose": "sitground",
+     "x": 1200,
+     "y": 1030,
+     "face": "happy",
+     "glasses": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Remember him. He'll matter later."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "richard",
+     "pose": "sitground",
+     "x": 1200,
+     "y": 1030,
+     "face": "neutral",
+     "glasses": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "The climb was brutal.",
+    "For days they hacked their way up the ice with axes and crampons, tied to each other by a rope."
+   ],
+   "bg": "ice_wall",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 760,
+     "y": 900,
+     "face": "determined",
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "climb",
+     "x": 1160,
+     "y": 1060,
+     "face": "determined",
+     "hold": "axe"
+    }
+   ],
+   "rope": [
+    [
+     780,
+     680,
+     1180,
+     840
+    ]
+   ],
+   "cam": "slow",
+   "chapter": "The West Face"
+  },
+  {
+   "lines": [
+    "That rope is everything in climbing.",
+    "If one of you falls, the other one holds."
+   ],
+   "bg": "ice_wall",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 760,
+     "y": 900,
+     "face": "neutral",
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "climb",
+     "x": 1160,
+     "y": 1060,
+     "face": "determined",
+     "hold": "axe"
+    }
+   ],
+   "rope": [
+    [
+     780,
+     680,
+     1180,
+     840
+    ]
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "You trust it with your life, and you trust the person at the other end even more."
+   ],
+   "bg": "ice_wall",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 760,
+     "y": 900,
+     "face": "happy",
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "climb",
+     "x": 1160,
+     "y": 1060,
+     "face": "happy",
+     "hold": "axe"
+    }
+   ],
+   "rope": [
+    [
+     780,
+     680,
+     1180,
+     840
+    ]
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "Some of the snow was so soft it was like climbing up sugar.",
+    "Some of the ice was as hard as glass."
+   ],
+   "bg": "west_face",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 960,
+     "y": 960,
+     "face": "pain",
+     "hold": "axe"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "One slip, and the rope between them would be the only thing that stopped them falling thousands of meters."
+   ],
+   "bg": "west_face",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 960,
+     "y": 960,
+     "face": "scared",
+     "hold": "axe"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "At night they slept in snow holes on the face, with the wind roaring outside."
+   ],
+   "bg": "ridge",
+   "fx": [
+    "night",
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And then, after days of climbing, they did it."
+   ],
+   "bg": "ridge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 700,
+     "y": 1030,
+     "face": "determined",
+     "size": 0.8
+    },
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 980,
+     "y": 1030,
+     "face": "determined",
+     "size": 0.8
+    }
+   ],
+   "rope": [
+    [
+     740,
+     840,
+     980,
+     840
+    ]
+   ],
+   "cam": "right",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "They stood on the summit of Siula Grande, the first people ever to reach it by the West Face."
+   ],
+   "bg": "summit",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "wave",
+     "x": 760,
+     "y": 1030,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "graduate",
+     "x": 1160,
+     "y": 1030,
+     "face": "happy"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "But every climber knows something about mountains.",
+    "Getting to the top is only half the job."
+   ],
+   "bg": "summit",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 760,
+     "y": 1030,
+     "face": "neutral"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1030,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Most accidents happen on the way down."
+   ],
+   "bg": "summit",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 760,
+     "y": 1030,
+     "face": "neutral"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "cam": "in",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "The descent was slow.",
+    "Clouds came in. Snow blew sideways. They were tired, cold and almost out of fuel for melting water."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 820,
+     "y": 1030,
+     "face": "determined"
+    },
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 1240,
+     "y": 1030,
+     "face": "determined",
+     "size": 0.85
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right",
+   "chapter": "The fall"
+  },
+  {
+   "lines": [
+    "Joe was in front, climbing down a steep ice cliff."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 960,
+     "y": 960,
+     "face": "determined",
+     "hold": "axe"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He swung his ice axe into the ice.",
+    "And the ice broke."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 960,
+     "y": 960,
+     "face": "shock",
+     "hold": "axe"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "shake",
+   "music": "cut",
+   "hit": "crack"
+  },
+  {
+   "lines": [
+    "Joe fell."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "fall",
+     "x": 960,
+     "y": 500,
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    "snow",
+    "blur"
+   ],
+   "silence": true
+  },
+  {
+   "lines": [
+    "He hit the slope below, feet first, and felt his right leg break."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 760,
+     "y": 1000,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "The bone of his lower leg had been driven up into his knee."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 760,
+     "y": 1000,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Simon climbed down and found him."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "pain",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 1120,
+     "y": 1030,
+     "face": "scared"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Both of them knew what a broken leg meant this high in the mountains, days away from help."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "sad",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 1120,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Joe later said he expected Simon to leave him there.",
+    "Most people would have."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "sad",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1120,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Simon didn't."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "neutral",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1120,
+     "y": 1030,
+     "face": "determined"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "Instead, he came up with a plan that was almost crazy."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "point",
+     "x": 960,
+     "y": 1030,
+     "face": "determined"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right",
+   "chapter": "The plan"
+  },
+  {
+   "lines": [
+    "He tied their two ropes together, about ninety meters long."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1030,
+     "face": "determined",
+     "hold": "coil"
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He would dig a seat in the snow, sit in it, and lower Joe down the mountain on the rope."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 760,
+     "y": 1010,
+     "face": "determined"
+    },
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 1300,
+     "y": 1080,
+     "face": "pain",
+     "hurt": true,
+     "size": 0.8
+    }
+   ],
+   "rope": [
+    [
+     880,
+     980,
+     1300,
+     980
+    ]
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "When the rope ran out, Joe would wait. Simon would climb down to him, dig a new seat, and do it all again."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 760,
+     "y": 1030,
+     "face": "determined"
+    },
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 1300,
+     "y": 1080,
+     "face": "neutral",
+     "hurt": true,
+     "size": 0.8
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Ninety meters at a time. Down a mountain. In a storm."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 760,
+     "y": 1010,
+     "face": "determined"
+    },
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 1300,
+     "y": 1080,
+     "face": "pain",
+     "hurt": true,
+     "size": 0.8
+    }
+   ],
+   "rope": [
+    [
+     880,
+     980,
+     1300,
+     980
+    ]
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "And it worked.",
+    "Again and again, Joe slid down the slope, screaming every time his leg hit the snow."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 900,
+     "y": 1010,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     0,
+     600,
+     980,
+     960
+    ]
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "They dropped nearly a thousand meters like that."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1040,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "But the light was going, and the storm was getting worse."
+   ],
+   "bg": "slope_night",
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "They were racing the dark.",
+    "One more lower, they told themselves. Then we can rest."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 760,
+     "y": 1010,
+     "face": "determined"
+    }
+   ],
+   "rope": [
+    [
+     880,
+     980,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "On that last lower, Joe felt the slope get steeper under him."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 900,
+     "y": 960,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     0,
+     500,
+     960,
+     920
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "slow",
+   "chapter": "The knife",
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Steeper.",
+    "And then there was no slope at all."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 1100,
+     "y": 960,
+     "face": "shock",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     0,
+     500,
+     1160,
+     920
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He slid over the edge of an ice cliff and dropped into empty air, until the rope caught him."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "shock",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     140
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "shake",
+   "hit": "boom"
+  },
+  {
+   "lines": [
+    "Now he was hanging free, turning slowly on the rope.",
+    "The wall of ice was too far away to touch."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     140
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "He tried to climb up the rope.",
+    "But his hands were frozen, and his fingers wouldn't work."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     140
+    ]
+   ],
+   "fx": [
+    "snow",
+    "dark"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Up on the slope, Simon couldn't see him.",
+    "He couldn't hear him over the wind."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 820,
+     "y": 1000,
+     "face": "scared"
+    }
+   ],
+   "rope": [
+    [
+     960,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "All he could feel was the whole weight of his friend, pulling on the rope, pulling him toward the edge."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1000,
+     "face": "pain"
+    }
+   ],
+   "rope": [
+    [
+     1040,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "He held on.",
+    "For a long time, he held on."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1000,
+     "face": "pain"
+    }
+   ],
+   "rope": [
+    [
+     1040,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Then the snow seat under him started to crumble."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 980,
+     "y": 1000,
+     "face": "shock"
+    }
+   ],
+   "rope": [
+    [
+     1120,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "shake",
+   "hit": "crack"
+  },
+  {
+   "lines": [
+    "If he did nothing, in a few minutes they would both fall to their deaths."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 980,
+     "y": 1000,
+     "face": "scared"
+    }
+   ],
+   "rope": [
+    [
+     1120,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Put yourself in his place for a second.",
+    "You can't see your friend. You can't talk to him. You don't know if he's even still alive."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 980,
+     "y": 1000,
+     "face": "scared"
+    }
+   ],
+   "rope": [
+    [
+     1120,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "All you know is that you are slipping, and the rope is dragging you toward the edge."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 1000,
+     "y": 1000,
+     "face": "pain"
+    }
+   ],
+   "rope": [
+    [
+     1140,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "shake"
+  },
+  {
+   "lines": [
+    "He remembered the knife in his bag."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 980,
+     "y": 1000,
+     "face": "sad",
+     "hold": "knife"
+    }
+   ],
+   "rope": [
+    [
+     1120,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "slow",
+   "silence": true
+  },
+  {
+   "lines": [
+    "He pressed the blade against the rope."
+   ],
+   "bg": "slope_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 980,
+     "y": 1000,
+     "face": "cry",
+     "hold": "knife"
+    }
+   ],
+   "rope": [
+    [
+     1120,
+     1000,
+     1920,
+     1080
+    ]
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in",
+   "silence": true
+  },
+  {
+   "lines": [
+    "And he cut it."
+   ],
+   "card": {
+    "big": "HE CUT THE ROPE",
+    "red": true
+   },
+   "hit": "boom"
+  },
+  {
+   "lines": [
+    "Below the cliff, Joe fell into the dark."
+   ],
+   "bg": "sky_void",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "fall",
+     "x": 960,
+     "y": 500,
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    "snow",
+    "dark",
+    "blur"
+   ],
+   "amb": "fall"
+  },
+  {
+   "lines": [
+    "He fell a long way.",
+    "Down past the ice, into a crevasse, a deep crack in the glacier."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 820,
+     "y": 900,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "music": "cut",
+   "chapter": "The crevasse",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "And by some miracle, he landed on a narrow bridge of snow inside it.",
+    "Below him, the crack went down into blackness."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 820,
+     "y": 900,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "The end of the rope fell down after him.",
+    "Joe pulled it in, and found the end. Cut clean."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "shock",
+     "hurt": true,
+     "hold": "coil"
+    }
+   ],
+   "cam": "in",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "He understood right away.",
+    "Simon thought he was dead."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "And up above, that's exactly what Simon thought."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "He dug a snow hole and spent the night there, alone, with the cut rope beside him."
+   ],
+   "bg": "cliff_edge",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 960,
+     "y": 1020,
+     "face": "cry"
+    }
+   ],
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "The next morning he climbed down past the ice cliff and saw the crevasse below it."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "He shouted Joe's name.",
+    "Nothing came back."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 960,
+     "y": 1030,
+     "face": "cry"
+    }
+   ],
+   "cam": "in",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Nobody could survive a fall like that.",
+    "So Simon walked away, back toward camp, carrying the guilt of the man who cut the rope."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 1100,
+     "y": 1030,
+     "face": "sad",
+     "size": 0.8
+    }
+   ],
+   "cam": "left",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Joe wasn't dead.",
+    "But he was in a hole in a glacier with a broken leg, and no one was coming."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1,
+   "music": "stop",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "He tried to climb up the ice walls toward the hole in the roof.",
+    "With one leg, it was impossible."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "climb",
+     "x": 820,
+     "y": 820,
+     "face": "pain",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "in",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "He shouted for Simon until his voice was gone."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "cry",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "He was too scared to move. Then he realized something.",
+    "If he stayed on that snow bridge, he would die there."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "There was only one way left to go.",
+    "Down."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 820,
+     "y": 920,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "Joe tied the rope to the ice, and lowered himself into the darkness below, not knowing if the rope would reach the bottom, or if there even was one."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     145
+    ]
+   ],
+   "cam": "slow",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "It may be the bravest thing he ever did."
+   ],
+   "bg": "crevasse",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "hang",
+     "x": 960,
+     "y": 760,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "rope": [
+    [
+     960,
+     -40,
+     960,
+     145
+    ]
+   ],
+   "cam": "in",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "His feet touched snow.",
+    "And when he looked around, he saw it."
+   ],
+   "bg": "crevasse_light",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "shock",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "A slope of snow, rising up through the ice, toward a beam of sunlight."
+   ],
+   "bg": "crevasse_light",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1020,
+     "face": "happy",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 1,
+   "music": "swell",
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "He crawled up it for hours.",
+    "And he pulled himself out of the crevasse into the light."
+   ],
+   "bg": "crevasse_light",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1010,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1,
+   "amb": "cave"
+  },
+  {
+   "lines": [
+    "But when he looked around, his heart sank."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1030,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "out",
+   "day": 1,
+   "chapter": "Twenty minutes",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Base camp was about eight kilometers away.",
+    "Across a glacier full of crevasses, then a huge field of loose rocks."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1030,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "He had no food. Almost no water. And one working leg."
+   ],
+   "visual": {
+    "type": "number",
+    "value": 8,
+    "suffix": " KM",
+    "label": "to base camp, with a broken leg"
+   }
+  },
+  {
+   "lines": [
+    "And there was a bigger problem.",
+    "Simon and Richard believed he was dead. They had no reason to wait for him."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1030,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Any day now, they would pack up and leave."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 700,
+     "y": 1030,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "So Joe started to crawl."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "right",
+   "day": 1,
+   "music": "on"
+  },
+  {
+   "lines": [
+    "At first he found Simon's footprints in the snow, and followed them through the crevasses like a trail of breadcrumbs."
+   ],
+   "bg": "glacier_sun",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "right",
+   "day": 1
+  },
+  {
+   "lines": [
+    "Then the wind filled them in, and he was on his own."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow",
+   "day": 1
+  },
+  {
+   "lines": [
+    "That's when something strange happened in his head."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "neutral",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "cam": "in",
+   "day": 2
+  },
+  {
+   "lines": [
+    "He started hearing a voice.",
+    "Calm, clear, and very bossy."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 800,
+     "y": 1030,
+     "face": "neutral",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 2
+  },
+  {
+   "lines": [
+    "It told him not to think about the whole eight kilometers.",
+    "Only about the next small target."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 800,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 2
+  },
+  {
+   "lines": [
+    "That rock over there. That patch of snow.",
+    "Get there in twenty minutes."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "point",
+     "x": 800,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 2
+  },
+  {
+   "lines": [
+    "Joe looked at his watch, picked a target, and crawled.",
+    "If he made it in time, he picked another one."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "right",
+   "day": 2
+  },
+  {
+   "lines": [
+    "If he was late, he was furious with himself, and went faster."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "cam": "right",
+   "day": 2
+  },
+  {
+   "lines": [
+    "Twenty minutes at a time."
+   ],
+   "card": {
+    "big": "20 MINUTES AT A TIME"
+   }
+  },
+  {
+   "lines": [
+    "When he reached the end of the glacier, things got worse.",
+    "The ground turned into a giant field of boulders."
+   ],
+   "bg": "moraine",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 2
+  },
+  {
+   "lines": [
+    "He couldn't crawl over rocks with a broken leg.",
+    "So he made a splint out of his sleeping mat, and used his ice axe like a crutch."
+   ],
+   "bg": "moraine",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 900,
+     "y": 1030,
+     "face": "pain",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "in",
+   "day": 2
+  },
+  {
+   "lines": [
+    "Every hop sent a bolt of pain through his whole body.",
+    "He fell again and again."
+   ],
+   "bg": "moraine",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 900,
+     "y": 1000,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "cam": "shake",
+   "day": 2
+  },
+  {
+   "lines": [
+    "And every time, he got up."
+   ],
+   "bg": "moraine",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 900,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "right",
+   "day": 2,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "At night he lay between the rocks, shaking with cold, too tired to sleep."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 800,
+     "y": 1000,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "slow",
+   "day": 2,
+   "music": "low"
+  },
+  {
+   "lines": [
+    "He was desperately thirsty.",
+    "When he finally found a trickle of meltwater, he drank like he had never drunk before."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 800,
+     "y": 1030,
+     "face": "happy",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night"
+   ],
+   "cam": "in",
+   "day": 3
+  },
+  {
+   "lines": [
+    "Day three.",
+    "He was so weak now that he was starting to lose track of where he was."
+   ],
+   "bg": "lakes",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "day": 3
+  },
+  {
+   "lines": [
+    "A song got stuck in his head, and he couldn't make it stop.",
+    "He talked to himself. He cried. He kept going."
+   ],
+   "bg": "lakes",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 900,
+     "y": 1030,
+     "face": "cry",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "right",
+   "day": 3
+  },
+  {
+   "lines": [
+    "He started seeing things.",
+    "Tents that weren't there. Friends calling his name. Then nothing but rocks again."
+   ],
+   "bg": "lakes",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "scared",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "fog"
+   ],
+   "cam": "slow",
+   "day": 3
+  },
+  {
+   "lines": [
+    "But the voice never stopped.",
+    "Twenty minutes. Next rock. Keep moving."
+   ],
+   "bg": "lakes",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 900,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "right",
+   "day": 3
+  },
+  {
+   "lines": [
+    "Because there was one thing that scared him more than dying.",
+    "Dying alone, out there, where no one would ever find him."
+   ],
+   "bg": "lakes",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 800,
+     "y": 1030,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "in",
+   "day": 3,
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "Meanwhile, at base camp, Simon had told Richard everything."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sitground",
+     "x": 760,
+     "y": 1030,
+     "face": "cry"
+    },
+    {
+     "who": "richard",
+     "pose": "sitground",
+     "x": 1160,
+     "y": 1030,
+     "face": "sad",
+     "glasses": true
+    }
+   ],
+   "cam": "slow",
+   "chapter": "The last night",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Simon was destroyed.",
+    "He had cut the rope. He had looked down into the crevasse. Joe was gone."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "holdhead",
+     "x": 760,
+     "y": 1030,
+     "face": "cry"
+    },
+    {
+     "who": "richard",
+     "pose": "sitground",
+     "x": 1160,
+     "y": 1030,
+     "face": "sad",
+     "glasses": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He burned Joe's clothes."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 960,
+     "y": 1030,
+     "face": "sad"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And they decided to leave the next morning."
+   ],
+   "bg": "basecamp",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 760,
+     "y": 1030,
+     "face": "sad"
+    },
+    {
+     "who": "richard",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1030,
+     "face": "sad",
+     "glasses": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "That night it was raining. Simon and Richard were in their tents, ready to go."
+   ],
+   "bg": "camp_night",
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 4
+  },
+  {
+   "lines": [
+    "And out in the dark, less than a kilometer away, something was crawling toward them."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "in",
+   "day": 4,
+   "music": "stop"
+  },
+  {
+   "lines": [
+    "In the darkness, a smell hit him.",
+    "It was the toilet area at the edge of the camp."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "shock",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "in",
+   "day": 4
+  },
+  {
+   "lines": [
+    "Joe said later it was the best thing he had ever smelled in his life.",
+    "It meant people. It meant he was close."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1030,
+     "face": "happy",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 4
+  },
+  {
+   "lines": [
+    "Joe had reached the rocks near the camp.",
+    "He couldn't go any further."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 900,
+     "y": 1000,
+     "face": "pain",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 4
+  },
+  {
+   "lines": [
+    "So he did the only thing he had left.",
+    "He shouted."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1030,
+     "face": "cry",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "in",
+   "day": 4,
+   "silence": true
+  },
+  {
+   "lines": [
+    "Simon!",
+    "Simon!"
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sitground",
+     "x": 900,
+     "y": 1030,
+     "face": "cry",
+     "hurt": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "shake",
+   "day": 4,
+   "silence": true
+  },
+  {
+   "lines": [
+    "Inside the tent, Simon heard something in the rain.",
+    "A voice. Calling his name."
+   ],
+   "bg": "camp_night",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "in",
+   "day": 4
+  },
+  {
+   "lines": [
+    "He grabbed a torch and ran out into the dark, and there, in the rocks, he found him."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 820,
+     "y": 1000,
+     "face": "pain",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 1160,
+     "y": 1030,
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 4,
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "Joe Simpson. Alive.",
+    "Starving, frozen, with a shattered leg, but alive."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 820,
+     "y": 1000,
+     "face": "cry",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 1160,
+     "y": 1030,
+     "face": "cry"
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "in",
+   "day": 4
+  },
+  {
+   "lines": [
+    "If he had arrived a few hours later, the camp would have been empty."
+   ],
+   "bg": "moraine_night",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 820,
+     "y": 1000,
+     "face": "sleep",
+     "hurt": true
+    },
+    {
+     "who": "simon",
+     "pose": "kneel",
+     "x": 1160,
+     "y": 1030,
+     "face": "cry"
+    },
+    {
+     "who": "richard",
+     "pose": "kneel",
+     "x": 1420,
+     "y": 1030,
+     "face": "shock",
+     "glasses": true
+    }
+   ],
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "cam": "slow",
+   "day": 4
+  },
+  {
+   "lines": [
+    "Joe was carried out of the mountains and taken to hospital."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "lie",
+     "x": 760,
+     "y": 960,
+     "face": "sleep",
+     "hurt": true
+    }
+   ],
+   "cam": "slow",
+   "chapter": "After the void",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "He needed six operations on his leg.",
+    "It took him years to recover."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "sad",
+     "hurt": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "But here is the part that surprises people the most."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral",
+     "hurt": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "When Joe got home, some climbers called Simon a traitor.",
+    "The man who cut the rope."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "simon",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "Joe never did.",
+    "He defended Simon again and again."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 760,
+     "y": 1040,
+     "face": "determined",
+     "hurt": true,
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1040,
+     "face": "sad"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "He said Simon had saved his life, by lowering him all those hours through the storm.",
+    "And that if they had swapped places, he would have cut the rope too."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 760,
+     "y": 1040,
+     "face": "happy",
+     "hurt": true,
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Because Simon had not given up on him.",
+    "He had stayed with a broken man on a mountain, when walking away would have been so much easier."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 760,
+     "y": 1040,
+     "face": "happy",
+     "hurt": true,
+     "hold": "axe"
+    },
+    {
+     "who": "simon",
+     "pose": "stand",
+     "x": 1160,
+     "y": 1040,
+     "face": "neutral"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "They stayed friends."
+   ],
+   "bg": "uk_street",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "wave",
+     "x": 760,
+     "y": 1040,
+     "face": "happy"
+    },
+    {
+     "who": "simon",
+     "pose": "wave",
+     "x": 1160,
+     "y": 1040,
+     "face": "happy"
+    }
+   ],
+   "cam": "out"
+  },
+  {
+   "lines": [
+    "Joe wrote a book about what happened, called Touching the Void.",
+    "It was later made into an award-winning documentary film."
+   ],
+   "bg": "writing_desk",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "neutral"
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "And he walked again. He even went back to climbing mountains."
+   ],
+   "bg": "writing_desk",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "sit",
+     "x": 960,
+     "y": 1030,
+     "face": "happy"
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "Years later, people asked him how he survived.",
+    "His answer wasn't strength, or luck, or courage."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "neutral",
+     "pack": true
+    }
+   ],
+   "cam": "slow",
+   "music": "low"
+  },
+  {
+   "lines": [
+    "It was those twenty minutes."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "crawl",
+     "x": 900,
+     "y": 1020,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "The whole journey was impossible.",
+    "But the next rock wasn't."
+   ],
+   "bg": "glacier",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "point",
+     "x": 800,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true
+    }
+   ],
+   "cam": "in"
+  },
+  {
+   "lines": [
+    "So he never fought the whole mountain.",
+    "Only the next twenty minutes. Again, and again, and again."
+   ],
+   "bg": "moraine",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 900,
+     "y": 1030,
+     "face": "determined",
+     "hurt": true,
+     "hold": "axe"
+    }
+   ],
+   "cam": "right",
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "Whatever feels impossible for you right now, maybe you don't have to beat all of it today."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "stand",
+     "x": 960,
+     "y": 1040,
+     "face": "happy",
+     "pack": true
+    }
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "Just pick the next rock.",
+    "And get there."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "joe",
+     "pose": "walk",
+     "x": 960,
+     "y": 1040,
+     "face": "determined",
+     "pack": true
+    }
+   ],
+   "cam": "right"
+  },
+  {
+   "lines": [
+    "If you liked this story, watch the next one.",
+    "A seventeen-year-old girl falls out of a plane over the Amazon, and walks out of the jungle alone."
+   ],
+   "bg": "cabin",
+   "cam": "slow",
+   "music": "on"
+  },
+  {
+   "lines": [
+    "It's linked on the screen, and in the description."
+   ],
+   "bg": "cabin",
+   "cam": "in"
+  }
+ ]
+}
