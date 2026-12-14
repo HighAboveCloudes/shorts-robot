@@ -1,0 +1,707 @@
+{
+ "at": "2026-12-14T10:12+00:00",
+ "ids": {
+  "6oB-22gT5l4": "day-001",
+  "ZGoGdoao1sY": "day-002",
+  "52O-b89sENI": "day-003",
+  "F4Olk7_Hbgk": "day-004",
+  "ex4JbX1YtKU": "x-001",
+  "bc7zwTpTuko": "x-002",
+  "_hyDoN5Me_0": "L-001",
+  "k712xLHGero": "t-1211",
+  "mgloU_hL__0": "x-003",
+  "mPSYLHOAa9g": "x-004",
+  "k2rbNHFdygA": "L-002",
+  "g39L8wZ1P4M": "t-1212",
+  "UqGX8C1icg0": "x-005",
+  "dmwMPRqdpdY": "x-006",
+  "D-Bc6Qz8vIg": "S-001",
+  "oQ0EnsgAW-A": "t-1213",
+  "ZDwQ34ROAGg": "x-007",
+  "Jp8pWy39xQs": "x-008",
+  "zCljuFV8tR8": "L-004",
+  "jPGBAK-yJPI": "T-L004"
+ },
+ "channel": {
+  "viewCount": "14898",
+  "subscriberCount": "26",
+  "hiddenSubscriberCount": false,
+  "videoCount": "19"
+ },
+ "per_video": [
+  {
+   "video": "6oB-22gT5l4",
+   "views": 1694,
+   "engagedViews": 828,
+   "estimatedMinutesWatched": 363,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 77.61,
+   "likes": 56,
+   "shares": 5,
+   "comments": 1,
+   "subscribersGained": 8,
+   "subscribersLost": 0
+  },
+  {
+   "video": "mgloU_hL__0",
+   "views": 1125,
+   "engagedViews": 503,
+   "estimatedMinutesWatched": 120,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 60.68,
+   "likes": 16,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
+  },
+  {
+   "video": "bc7zwTpTuko",
+   "views": 1111,
+   "engagedViews": 506,
+   "estimatedMinutesWatched": 130,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 65.12,
+   "likes": 5,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
+  },
+  {
+   "video": "ex4JbX1YtKU",
+   "views": 1057,
+   "engagedViews": 577,
+   "estimatedMinutesWatched": 161,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 58.43000000000001,
+   "likes": 12,
+   "shares": 1,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
+  },
+  {
+   "video": "mPSYLHOAa9g",
+   "views": 1055,
+   "engagedViews": 463,
+   "estimatedMinutesWatched": 117,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 64.1,
+   "likes": 10,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
+  },
+  {
+   "video": "ZGoGdoao1sY",
+   "views": 963,
+   "engagedViews": 452,
+   "estimatedMinutesWatched": 146,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 58.87,
+   "likes": 34,
+   "shares": 0,
+   "comments": 1,
+   "subscribersGained": 4,
+   "subscribersLost": 0
+  },
+  {
+   "video": "F4Olk7_Hbgk",
+   "views": 882,
+   "engagedViews": 292,
+   "estimatedMinutesWatched": 71,
+   "averageViewDuration": 11,
+   "averageViewPercentage": 45.42,
+   "likes": 10,
+   "shares": 3,
+   "comments": 0,
+   "subscribersGained": 2,
+   "subscribersLost": 0
+  },
+  {
+   "video": "52O-b89sENI",
+   "views": 545,
+   "engagedViews": 258,
+   "estimatedMinutesWatched": 76,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 47.16,
+   "likes": 10,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0
+  },
+  {
+   "video": "k712xLHGero",
+   "views": 354,
+   "engagedViews": 113,
+   "estimatedMinutesWatched": 30,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 58.97,
+   "likes": 5,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  },
+  {
+   "video": "_hyDoN5Me_0",
+   "views": 3,
+   "engagedViews": 3,
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 291,
+   "averageViewPercentage": 63.91,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  },
+  {
+   "video": "k2rbNHFdygA",
+   "views": 2,
+   "engagedViews": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 11.08,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  }
+ ],
+ "by_day": [
+  {
+   "day": "2026-12-08",
+   "views": 1258,
+   "estimatedMinutesWatched": 219,
+   "subscribersGained": 5
+  },
+  {
+   "day": "2026-12-09",
+   "views": 1449,
+   "estimatedMinutesWatched": 231,
+   "subscribersGained": 5
+  },
+  {
+   "day": "2026-12-10",
+   "views": 2962,
+   "estimatedMinutesWatched": 380,
+   "subscribersGained": 4
+  },
+  {
+   "day": "2026-12-11",
+   "views": 3122,
+   "estimatedMinutesWatched": 401,
+   "subscribersGained": 5
+  }
+ ],
+ "content_type": [
+  {
+   "creatorContentType": "shorts",
+   "views": 8804,
+   "engagedViews": 3996,
+   "estimatedMinutesWatched": 1219,
+   "subscribersGained": 19
+  },
+  {
+   "creatorContentType": "videoOnDemand",
+   "views": 5,
+   "engagedViews": 5,
+   "estimatedMinutesWatched": 15,
+   "subscribersGained": 0
+  }
+ ],
+ "traffic": [
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 8462,
+   "estimatedMinutesWatched": 1174
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 163,
+   "estimatedMinutesWatched": 19
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 101,
+   "estimatedMinutesWatched": 16
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 33,
+   "estimatedMinutesWatched": 12
+  },
+  {
+   "insightTrafficSourceType": "NOTIFICATION",
+   "views": 9,
+   "estimatedMinutesWatched": 1
+  },
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 3,
+   "estimatedMinutesWatched": 7
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "PLAYLIST",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  }
+ ],
+ "country": [
+  {
+   "country": "US",
+   "views": 5433,
+   "estimatedMinutesWatched": 764
+  },
+  {
+   "country": "IN",
+   "views": 486,
+   "estimatedMinutesWatched": 114
+  },
+  {
+   "country": "CA",
+   "views": 272,
+   "estimatedMinutesWatched": 33
+  },
+  {
+   "country": "GB",
+   "views": 244,
+   "estimatedMinutesWatched": 26
+  },
+  {
+   "country": "DE",
+   "views": 156,
+   "estimatedMinutesWatched": 19
+  },
+  {
+   "country": "AU",
+   "views": 96,
+   "estimatedMinutesWatched": 11
+  },
+  {
+   "country": "ZA",
+   "views": 71,
+   "estimatedMinutesWatched": 8
+  },
+  {
+   "country": "NL",
+   "views": 61,
+   "estimatedMinutesWatched": 6
+  },
+  {
+   "country": "TR",
+   "views": 59,
+   "estimatedMinutesWatched": 7
+  },
+  {
+   "country": "PL",
+   "views": 42,
+   "estimatedMinutesWatched": 4
+  },
+  {
+   "country": "ID",
+   "views": 39,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "country": "PH",
+   "views": 34,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "country": "FR",
+   "views": 31,
+   "estimatedMinutesWatched": 2
+  },
+  {
+   "country": "NZ",
+   "views": 28,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "country": "SE",
+   "views": 26,
+   "estimatedMinutesWatched": 2
+  }
+ ],
+ "subscribed": [
+  {
+   "subscribedStatus": "UNSUBSCRIBED",
+   "views": 8765,
+   "averageViewDuration": 16
+  },
+  {
+   "subscribedStatus": "SUBSCRIBED",
+   "views": 12,
+   "averageViewDuration": 16
+  }
+ ],
+ "age_gender": [
+  {
+   "ageGroup": "age13-17",
+   "gender": "female",
+   "viewerPercentage": 6.7
+  },
+  {
+   "ageGroup": "age13-17",
+   "gender": "male",
+   "viewerPercentage": 19.9
+  },
+  {
+   "ageGroup": "age18-24",
+   "gender": "female",
+   "viewerPercentage": 2.3
+  },
+  {
+   "ageGroup": "age18-24",
+   "gender": "male",
+   "viewerPercentage": 7.1
+  },
+  {
+   "ageGroup": "age25-34",
+   "gender": "female",
+   "viewerPercentage": 3.9
+  },
+  {
+   "ageGroup": "age25-34",
+   "gender": "male",
+   "viewerPercentage": 18.1
+  },
+  {
+   "ageGroup": "age35-44",
+   "gender": "female",
+   "viewerPercentage": 5.1
+  },
+  {
+   "ageGroup": "age35-44",
+   "gender": "male",
+   "viewerPercentage": 15.1
+  },
+  {
+   "ageGroup": "age45-54",
+   "gender": "female",
+   "viewerPercentage": 3
+  },
+  {
+   "ageGroup": "age45-54",
+   "gender": "male",
+   "viewerPercentage": 11.7
+  },
+  {
+   "ageGroup": "age55-64",
+   "gender": "female",
+   "viewerPercentage": 0.8
+  },
+  {
+   "ageGroup": "age55-64",
+   "gender": "male",
+   "viewerPercentage": 3.5
+  },
+  {
+   "ageGroup": "age65-",
+   "gender": "female",
+   "viewerPercentage": 0.5
+  },
+  {
+   "ageGroup": "age65-",
+   "gender": "male",
+   "viewerPercentage": 2.3
+  }
+ ],
+ "device": [
+  {
+   "deviceType": "MOBILE",
+   "views": 6957
+  },
+  {
+   "deviceType": "DESKTOP",
+   "views": 643
+  },
+  {
+   "deviceType": "TABLET",
+   "views": 597
+  },
+  {
+   "deviceType": "TV",
+   "views": 572
+  }
+ ],
+ "traffic_per_video": {
+  "day-001": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1634
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 28
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 14
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 9
+   },
+   {
+    "insightTrafficSourceType": "NOTIFICATION",
+    "views": 4
+   },
+   {
+    "insightTrafficSourceType": "EXT_URL",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "day-002": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 918
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 23
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 10
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 8
+   },
+   {
+    "insightTrafficSourceType": "NOTIFICATION",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "day-003": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 516
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 19
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 5
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 4
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "day-004": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 845
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 20
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 9
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 4
+   },
+   {
+    "insightTrafficSourceType": "PLAYLIST",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "x-001": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1019
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 18
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 11
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "SUBSCRIBER",
+    "views": 1
+   },
+   {
+    "insightTrafficSourceType": "NOTIFICATION",
+    "views": 1
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "x-002": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1078
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 21
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 10
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 1
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "L-001": [
+   {
+    "insightTrafficSourceType": "RELATED_VIDEO",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 1
+   }
+  ],
+  "t-1211": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 349
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 3
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 0
+   }
+  ],
+  "x-003": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1083
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 21
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 20
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 1
+   }
+  ],
+  "x-004": [
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1020
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 18
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 15
+   },
+   {
+    "insightTrafficSourceType": "NOTIFICATION",
+    "views": 2
+   },
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0
+   }
+  ],
+  "L-002": [
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 1
+   },
+   {
+    "insightTrafficSourceType": "RELATED_VIDEO",
+    "views": 1
+   }
+  ],
+  "t-1212": [],
+  "x-005": [],
+  "x-006": [],
+  "S-001": [],
+  "t-1213": [],
+  "x-007": [],
+  "x-008": [],
+  "L-004": [],
+  "T-L004": []
+ },
+ "retention_long": {
+  "L-001": [],
+  "L-002": [],
+  "S-001": [],
+  "L-004": []
+ },
+ "reach": {
+  "error": "GET https://youtubereporting.googleapis.com/v1/reportTypes -> 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Reporting API has not been used in project 303777445581 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubereporting.googleapi"
+ }
+}
