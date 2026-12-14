@@ -1,6 +1,6 @@
 # Story and character playbook (illustrated true stories)
 
-The owner's winning format (Dec 2026): illustrated true survival stories, warm female narrator (af_heart), film sound (docs/SOUND.md), and a trailer Short for each video. Read this before writing a long script. Packaging and upload rules are in docs/YOUTUBE.md.
+The owner's winning format (Dec 2026): illustrated true survival stories, warm female narrator (af_heart), film sound (docs/SOUND.md), and a trailer Short for each video. Read this before writing a long script. Packaging and upload rules are in docs/YOUTUBE.md; growth rules (search-first titles with the name, US units, ad-safe depiction, compilations) in docs/GROWTH.md.
 
 ## Picking a story
 - A real, well-documented person, against impossible odds, mostly **alone**, with a clear physical goal (get out, get home, get rescued). Survival works best: plane crash, mountain, ocean, Arctic.

@@ -1,6 +1,6 @@
 # YouTube playbook (YouTube only since 2026-12-14; Instagram dropped)
 
-Read this before writing a script, a title or a thumbnail. Sources: vidIQ "Horrible YouTube Upload Mistakes That Kill Small Channels", YouTube Help (Test & Compare), YouTube Data API docs, creator retention guides. Re-check yearly.
+Read this before writing a script, a title or a thumbnail. **Growth rules (why we stalled, packaging formula, US units, ad safety, monetization math) are in docs/GROWTH.md; read it first.** Sources: vidIQ "Horrible YouTube Upload Mistakes That Kill Small Channels", YouTube Help (Test & Compare), YouTube Data API docs, creator retention guides. Re-check yearly.
 
 ## What YouTube rewards
 - **Watch time and viewer satisfaction**, not clicks alone. YouTube's own title/thumbnail test (Test & Compare) picks the winner by watch time, not CTR.

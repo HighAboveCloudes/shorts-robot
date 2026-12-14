@@ -23,3 +23,4 @@ Read docs/HANDOFF.md first. It describes the whole system, the current plan and 
 - Facts in true-story scripts must be correct. Check dates and numbers.
 - Sound for long videos follows docs/SOUND.md (music cues, ambience, silence). Read it before writing a script.
 - YouTube only (Instagram dropped 2026-12-14). Titles, thumbnails, scripts and uploads follow docs/YOUTUBE.md.
+- docs/GROWTH.md is the growth playbook (data, monetization math, packaging formula, Shorts first frame, ad safety). Follow it for every story, title and Short, and use its review loop for "where are we" questions.
