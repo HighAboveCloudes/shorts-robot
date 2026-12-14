@@ -25,6 +25,17 @@
  "end_lines": [
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "A VOICE IN THE DARK",
+  "accent": "VOICE",
+  "bg": "camp_night",
+  "pos": "left",
+  "hero": {
+   "who": "simon",
+   "face": "shock",
+   "pose": "holdhead"
+  }
+ },
  "youtube": {
   "title": "His Friends Were Leaving. Then They Heard Him Calling | Joe Simpson",
   "tags": [

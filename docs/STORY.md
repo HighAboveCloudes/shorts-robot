@@ -27,6 +27,9 @@ The owner's winning format (Dec 2026): illustrated true survival stories, warm f
 - **Faces carry the story.** Pick an expression for every figure in every scene (scared, pain, determined, sad, cry, happy, shock). Body poses: stand, walk, crawl, hang, climb, fish, sitground, kneel, lie, fall, point, wave, reach.
 - Props tell the story without audio: `rope`, `raft`, `cat`, `seats`, `canoe`, and `hold` (axe, rifle, knife, fish, coil, can, paper...). `hurt` adds a splint. `torn` adds torn clothes. `pack` adds a backpack. `parka` adds the Arctic parka.
 - **Sound-off test:** the main idea of every scene must read from the picture alone (setting + expression + prop + DAY badge).
+- **v3 acting (2026-12-14), so nothing looks like frozen AI slop:** a standing character changes gesture every ~3 s by emotion (scared: hands up, then hands on head), tilts the head, glances around, blinks and breathes. Faces have irises, lids, teeth and tears; hands have thumbs; head and hair are shaded. Pose `panic` (both hands up) is for fear and shock.
+- **Shot variety is automatic:** in a run of scenes on the same background, every second plain push-in becomes a **close-up on the lead's face** (cam `face`, longform.closeups). A scene that needs its own move keeps its `cam` (shake, left, right). To force a close-up, set `"cam": "face"`.
+- **One picture, not stickers on a painting:** characters take the background's light (row `light`, from its mean colour, baked into their colours so it costs no render time).
 
 ## Backgrounds (laptop: ai-video\test\stories\bgtool.py)
 - 18–24 per story. No people, no text. Painted storybook style. Keys starting with sky_, sea_, map_ or x_ get no "flat ground" phrase.
@@ -40,6 +43,7 @@ The owner's winning format (Dec 2026): illustrated true survival stories, warm f
 ## Authoring
 - Write the story as ai-video\test\stories\L0NN.py using dsl.py (F = figure, S = scene). Run it to produce the JSON (it prints the word count and estimated minutes).
 - Dry run (daily.yml dry_run=true script=<ID>), check the preview strip and stills (stills.yml), then date it with post_on.
+- Packaging is part of the script (GROWTH.md §5): `thumb` gets `hero`, `poster_bg`, `text`, `accent`; every trailer and clip gets a `cover`. stills.yml renders the story's thumbnail and all its Shorts covers next to the frames (branch `stills-<ID>`): check them at phone size before the story goes live.
 
 Sources: [Creative Bloq: silhouettes](https://www.creativebloq.com/art/character-design/how-to-design-instantly-recognisable-characters-using-strong-silhouettes), [RocketBrush: shape language](https://rocketbrush.com/blog/shape-language-in-game-character-design-how-to-make-characters-readable-and-consistent), [Duolingo illustration guidelines](https://design.duolingo.com/illustration/characters), [1of10: storytelling techniques](https://1of10.com/blog/storytelling-techniques-top-youtubers-use-to-keep-viewers-hooked), [Cinema story mechanics for retention](https://videotoblog.ai/blog/youtube-retention-cinema-story-mechanics-show-intention-obstacle-cause-effect).
 

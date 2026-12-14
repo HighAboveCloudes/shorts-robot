@@ -7,6 +7,7 @@ import {Long, LongProps} from './Long';
 import {LongStick, LongStickProps} from './LongStick';
 import {LongToon, LongToonProps} from './LongToon';
 import {Thumb, ThumbProps} from './Thumb';
+import {PosterProps, ShortCover, ThumbToon} from './Poster';
 import {TrailerToon, TrailerProps} from './TrailerToon';
 
 const defaults: ShortProps = {
@@ -33,6 +34,8 @@ export const Root: React.FC = () => (
     calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationSec * FPS)})} />
   <Still id="LongStickStill" component={LongStick} width={1920} height={1080} defaultProps={{durationSec: 5, series: '', voice: '', words: [], scenes: []} as LongStickProps} />
   <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{bg: '', text: 'THEY LAUGHED'} as ThumbProps} />
+  <Still id="ThumbToon" component={ThumbToon} width={1280} height={720} defaultProps={{bg: '', hero: {who: 'juliane', x: 0, y: 0}, text: 'ONE SURVIVED'} as PosterProps} />
+  <Still id="ShortCover" component={ShortCover} width={1080} height={1920} defaultProps={{bg: '', hero: {who: 'juliane', x: 0, y: 0}, text: 'ONE SURVIVED'} as PosterProps} />
   <Still id="Avatar" component={Avatar} width={1080} height={1080} defaultProps={{variant: 0}} />
   <Still id="Avatar2" component={Avatar} width={1080} height={1080} defaultProps={{variant: 1}} />
   <Still id="Banner" component={Banner} width={2560} height={1440} />

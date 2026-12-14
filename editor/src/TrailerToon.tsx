@@ -6,7 +6,8 @@ import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame} fro
 import '@fontsource/anton/400.css';
 import '@fontsource/inter/800.css';
 import type {Word} from './Short';
-import {LongToon, LongToonProps} from './LongToon';
+import {LongToon, LongToonProps, faceBox} from './LongToon';
+import {HEAD, K} from './Toon';
 
 const FPS = 30;
 const RED = '#FF3348';
@@ -46,7 +47,16 @@ export const TrailerToon: React.FC<TrailerProps> = (p) => {
   const pulse = 1 + 0.04 * Math.sin(f / 4);
   const words = p.hook.split(' ');
   const xs = (cur && cur.figs ? cur.figs : []).map((g) => (g as {x?: number}).x).filter((x): x is number => typeof x === 'number');
-  const cx = Math.min(1380, Math.max(540, xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 960));
+  const fb = cur && cur.cam === 'face' ? faceBox(cur, interpolate(now, [cur.s, cur.e], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})) : null;
+  const cx = Math.min(1380, Math.max(540, fb ? fb.x : xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 960));
+  // tighter framing: push in 1.3x on the characters (they were small in a full-height wide shot); not for maps, charts,
+  // close-ups (already tight), wide groups, or falling/hanging figures whose height is unknown
+  const live = (cur && cur.figs ? cur.figs : []).filter((g) => !g.dim);
+  const spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
+  const push = !fb && live.length > 0 && !cur.visual && !cur.map && spread <= 600 && !live.some((g) => ['hang', 'fall', 'climb'].includes(g.pose || 'stand'));
+  const Zw = push ? 1.3 : 1;
+  const cy = push ? live.reduce((a, g) => a + g.y - (HEAD[g.pose || 'stand'] ?? 80) * (g.size || 1) * K * 0.62, 0) / live.length : 540;
+  const wx = Math.min(0, Math.max(1080 - Zw * 1920, 540 - Zw * cx)), wy = Math.min(0, Math.max(1080 - Zw * 1080, 540 - Zw * cy));
   return (
     <AbsoluteFill style={{background: '#0b0b0d'}}>
       {cur && cur.bg && <Img src={staticFile(cur.bg)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(28px) brightness(.38)', transform: 'scale(1.15)'}} />}
@@ -57,7 +67,7 @@ export const TrailerToon: React.FC<TrailerProps> = (p) => {
         </div>
       </div>
       <div style={{position: 'absolute', top: 356, left: 0, width: 1080, height: 1080, overflow: 'hidden', borderTop: '6px solid #000', borderBottom: '6px solid #000'}}>
-        <div style={{position: 'absolute', left: 540 - cx, top: 0, width: 1920, height: 1080}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `translate(${wx}px, ${wy}px) scale(${Zw})`, transformOrigin: '0 0'}}>
           <LongToon {...p} subs={false} />
         </div>
       </div>

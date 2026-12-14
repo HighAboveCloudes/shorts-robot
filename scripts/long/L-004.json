@@ -50,8 +50,15 @@
    ],
    "cam": "none"
   },
-  "text": "11 DAYS",
-  "side": "right"
+  "text": "1 OF 92 SURVIVED",
+  "side": "left",
+  "hero": {
+   "who": "juliane",
+   "face": "shock",
+   "pose": "panic"
+  },
+  "poster_bg": "sky_fall",
+  "accent": "SURVIVED"
  },
  "scenes": [
   {

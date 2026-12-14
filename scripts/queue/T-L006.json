@@ -22,6 +22,18 @@
   "Torpedoed. Left behind. Alone for one hundred and thirty three days.",
   "His full story is on our channel."
  ],
+ "cover": {
+  "text": "A WORLD RECORD",
+  "accent": "RECORD",
+  "bg": "sea_ship",
+  "pos": "left",
+  "hero": {
+   "who": "poon",
+   "face": "sad",
+   "pose": "wave",
+   "torn": true
+  }
+ },
  "youtube": {
   "title": "He Survived 133 Days Alone on a Raft. Ships Sailed Past Him.",
   "tags": [

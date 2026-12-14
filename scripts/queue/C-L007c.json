@@ -18,6 +18,18 @@
   "She refused to give up.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "THE LAST ONE",
+  "accent": "LAST",
+  "bg": "camp_winter",
+  "pos": "left",
+  "hero": {
+   "who": "ada",
+   "face": "cry",
+   "pose": "kneel",
+   "parka": true
+  }
+ },
  "youtube": {
   "title": "Nobody Knew She Was Still Alive on This Island | Ada Blackjack",
   "tags": [

@@ -18,6 +18,19 @@
   "That shark kept him alive.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "HE WON",
+  "accent": "WON",
+  "bg": "sea_storm",
+  "pos": "right",
+  "hero": {
+   "who": "poon",
+   "face": "determined",
+   "pose": "stand",
+   "hold": "knife",
+   "torn": true
+  }
+ },
  "youtube": {
   "title": "Starving on a Raft, He Went After a Shark | Poon Lim",
   "tags": [

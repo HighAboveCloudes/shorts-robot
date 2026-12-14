@@ -82,6 +82,22 @@ def channel_handle():
     r = request("GET", "https://www.googleapis.com/youtube/v3/channels", headers=_auth(), params={"part": "snippet", "mine": "true"})
     return r["items"][0]["snippet"].get("customUrl", "")
 
+def wait_processed(video_id, timeout=480, every=20):
+    """Wait until YouTube has processed an upload (up to 8 min). Returns the processing status."""
+    t0, st = time.time(), None
+    while time.time() - t0 < timeout:
+        try:
+            items = request("GET", "https://www.googleapis.com/youtube/v3/videos", headers=_auth(),
+                            params={"part": "processingDetails", "id": video_id}).get("items") or []
+            st = items[0].get("processingDetails", {}).get("processingStatus") if items else None
+        except Exception as e:
+            print("processing check failed:", str(e)[:200])
+        if st in ("succeeded", "failed", "terminated"):
+            return st
+        time.sleep(every)
+    return st or "timeout"
+
+
 def set_thumbnail(video_id, image_path):
     """Custom thumbnails need a phone-verified channel (youtube.com/verify); fails with 403 otherwise."""
     return request("POST", "https://www.googleapis.com/upload/youtube/v3/thumbnails/set",

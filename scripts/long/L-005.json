@@ -61,7 +61,14 @@
    "cam": "none"
   },
   "text": "HE CUT THE ROPE",
-  "side": "right"
+  "side": "right",
+  "hero": {
+   "who": "joe",
+   "face": "scared",
+   "pose": "reach",
+   "hurt": true
+  },
+  "accent": "ROPE"
  },
  "scenes": [
   {

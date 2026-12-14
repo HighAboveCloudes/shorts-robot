@@ -19,6 +19,17 @@
   "And what happened next is one of the greatest survival stories ever told.",
   "Watch the full story on our channel."
  ],
+ "cover": {
+  "text": "HE WAS STILL ALIVE",
+  "accent": "ALIVE",
+  "bg": "sky_void",
+  "hero": {
+   "who": "joe",
+   "face": "scared",
+   "pose": "panic",
+   "hurt": true
+  }
+ },
  "youtube": {
   "title": "His Best Friend Had to Cut the Rope",
   "tags": [

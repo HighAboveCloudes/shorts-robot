@@ -20,6 +20,16 @@
   "And she had one rule that would save her life.",
   "Her full story is on our channel."
  ],
+ "cover": {
+  "text": "1 OF 92 SURVIVED",
+  "accent": "SURVIVED",
+  "bg": "sky_fall",
+  "hero": {
+   "who": "juliane",
+   "face": "shock",
+   "pose": "panic"
+  }
+ },
  "youtube": {
   "title": "She Fell 3 km From the Sky and Woke Up in the Jungle",
   "tags": [

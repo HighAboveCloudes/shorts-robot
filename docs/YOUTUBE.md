@@ -9,7 +9,7 @@ Read this before writing a script, a title or a thumbnail. **Growth rules (why w
 
 ## Packaging (every video)
 - **Title:** under about 70 characters so it isn't cut off on phones. Build a curiosity gap (a question in the viewer's head) that the video answers, never a lie. Write 3 or more options and pick the strongest. Put 2–3 variants in the script under `youtube.title_tests` for the owner's Test & Compare.
-- **Thumbnail:** one subject, 1–3 big words that add to the title (don't repeat it), high contrast, readable at phone size (about 160 px wide). Check it against competitors in search and home before publishing.
+- **Thumbnail:** one subject, 1–3 big words that add to the title (don't repeat it), high contrast, readable at phone size (about 160 px wide). Check it against competitors in search and home before publishing. Shorts get a custom cover too (GROWTH.md §5).
 - **Description:** the first 2 lines matter most (they show in search). Hook plus the key names and keywords. Then chapters, then the playlist and subscribe footer (added automatically).
 - **Hashtags:** 3 relevant ones in the description. The first 3 show above the title.
 - **Tags:** 5–10 accurate tags, no spam. They only help with spelling and context.

@@ -18,6 +18,18 @@
   "Four men. One young mother. Only one of them came home.",
   "Her full story is on our channel."
  ],
+ "cover": {
+  "text": "SHE WAS 23",
+  "accent": "23",
+  "bg": "blizzard",
+  "hero": {
+   "who": "ada",
+   "face": "determined",
+   "pose": "stand",
+   "parka": true,
+   "hold": "rifle"
+  }
+ },
  "youtube": {
   "title": "Four Men Died on This Island. She Survived Alone.",
   "tags": [

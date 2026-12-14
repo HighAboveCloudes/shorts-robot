@@ -7,7 +7,7 @@ import '@fontsource/inter/800.css';
 import type {Word} from './Short';
 import {Card, Chapter, Subs} from './Long';
 import {GridViz, NumberViz, SVisual} from './LongStick';
-import {SeatRow, Toon, ToonFig} from './Toon';
+import {HEAD, K, SeatRow, Toon, ToonFig} from './Toon';
 
 const FPS = 30;
 const RED = '#FF3348';
@@ -17,7 +17,20 @@ export type MapSpec = {stage?: 'home' | 'flight' | 'crash' | 'route'; progress?:
   pins?: [number, number, string][]; path?: [number, number][]; bg?: string};
 export type TScene = {s: number; e: number; bg?: string; figs?: ToonFig[]; fx?: string[]; cam?: string; day?: number; map?: MapSpec;
   visual?: SVisual; chapter?: {n: number; title: string}; card?: {big: string; small?: string; red?: boolean}; seats?: {x: number; y: number; size?: number; rot?: number}[]; canoe?: {x: number; y: number; size?: number};
-  rope?: [number, number, number, number][]; raft?: {x: number; y: number; size?: number}; cat?: {x: number; y: number; size?: number}};
+  rope?: [number, number, number, number][]; raft?: {x: number; y: number; size?: number}; cat?: {x: number; y: number; size?: number};
+  light?: number[]};   // light: per-channel multipliers that match the drawn characters to the background's light (longform.py)
+
+// Close-up camera (cam "face"): push in on the lead character's head. Head height above the feet per pose, in Toon units.
+export const faceBox = (sc: TScene, p: number) => {
+  const lead = (sc.figs || []).filter((g) => HEAD[g.pose || 'stand'] !== undefined && !g.dim).sort((a, b) => (b.size || 1) - (a.size || 1))[0];
+  if (!lead) return null;
+  const s = (lead.size || 1) * K;
+  const hx = lead.x, hy = lead.y - HEAD[lead.pose || 'stand'] * s;
+  const Z = Math.min(2.2, Math.max(1.3, 324 / (132 * s))) * (1 + 0.04 * p);   // head about 30% of the frame height, slow push
+  const tx = Math.min(0, Math.max(1920 - 1920 * Z, 960 - Z * hx));
+  const ty = Math.min(0, Math.max(1080 - 1080 * Z, 430 - Z * hy));
+  return {Z, tx, ty, x: tx + Z * hx};
+};
 export type LongToonProps = {durationSec: number; voice: string; words: Word[]; scenes: TScene[]; fadeIn?: number; subs?: boolean};
 
 // ---------- weather / light ----------
@@ -193,14 +206,17 @@ const SceneView: React.FC<{sc: TScene; len: number; idx: number}> = ({sc, len, i
   if (cam === 'right') { sc0 = sc1 = 1.08; x0 = -40; x1 = 40; }
   const shake = cam === 'shake' ? `translate(${6 * Math.sin(f * 1.7)}px, ${5 * Math.sin(f * 2.3)}px)` : '';
   const zoom = sc0 + (sc1 - sc0) * p, tx = x0 + (x1 - x0) * p;
+  const fb = cam === 'face' ? faceBox(sc, p) : null;
+  const lt = sc.light && sc.light.length === 3 ? sc.light : null;
   return (
-    <AbsoluteFill style={{transform: `${shake} translateX(${tx}px) scale(${zoom})`, transformOrigin: '50% 62%'}}>
+    <AbsoluteFill style={fb ? {transform: `translate(${fb.tx}px, ${fb.ty}px) scale(${fb.Z})`, transformOrigin: '0 0'}
+      : {transform: `${shake} translateX(${tx}px) scale(${zoom})`, transformOrigin: '50% 62%'}}>
       {sc.bg ? <Img src={staticFile(sc.bg)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: (sc.fx || []).includes('blur') ? 'blur(9px)' : undefined}} /> : <AbsoluteFill style={{background: '#0b0b0b'}} />}
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
         {(sc.seats || []).map((s, i) => <SeatRow key={i} {...s} />)}
         {(sc.rope || []).map((r, i) => <Rope key={`r${i}`} r={r} />)}
         {sc.raft && <Raft {...sc.raft} />}
-        {(sc.figs || []).map((fg, i) => <Toon key={i} f={fg} />)}
+        {(sc.figs || []).map((fg, i) => <Toon key={i} f={lt ? {...fg, light: lt} : fg} />)}
         {sc.canoe && <Canoe {...sc.canoe} />}
         {sc.cat && <Cat {...sc.cat} />}
       </svg>

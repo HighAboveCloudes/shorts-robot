@@ -48,7 +48,9 @@ def publish_youtube(p, sc, vid, video, rules, rec):
     rec["public_at"] = at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     steps = []
     thumb = ROOT / "out" / f"{vid}.jpg"
-    if thumb.exists(): steps.append(("thumbnail", lambda: youtube.set_thumbnail(vid_id, thumb)))
+    if thumb.exists():   # a Short takes its custom cover only after YouTube has processed it (thumbnails.set docs)
+        steps.append(("thumbnail", (lambda: (youtube.wait_processed(vid_id), youtube.set_thumbnail(vid_id, thumb))) if kind == "short"
+                      else (lambda: youtube.set_thumbnail(vid_id, thumb))))
     srt = ROOT / "out" / f"{vid}.srt"
     if srt.exists(): steps.append(("captions", lambda: youtube.add_captions(vid_id, srt)))
     if pl_id: steps.append(("playlist", lambda: youtube.add_to_playlist(pl_id, vid_id)))

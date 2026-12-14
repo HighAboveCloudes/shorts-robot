@@ -22,6 +22,17 @@
   "And that was only the beginning of his crawl.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "THE ONLY WAY OUT",
+  "accent": "ONLY WAY",
+  "bg": "crevasse_light",
+  "pos": "left",
+  "hero": {
+   "who": "joe",
+   "face": "determined",
+   "pose": "reach"
+  }
+ },
  "youtube": {
   "title": "Trapped in a Crevasse, He Chose to Go Deeper | Joe Simpson",
   "tags": [
