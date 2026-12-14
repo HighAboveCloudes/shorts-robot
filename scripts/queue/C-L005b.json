@@ -18,6 +18,14 @@
   "That voice got him across the glacier.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "5 MILES. BROKEN LEG.",
+  "accent": "BROKEN LEG",
+  "hero": {
+   "face": "pain",
+   "pose": "stand"
+  }
+ },
  "youtube": {
   "title": "He Crawled 5 Miles on a Broken Leg, 20 Minutes at a Time | Joe Simpson",
   "tags": [

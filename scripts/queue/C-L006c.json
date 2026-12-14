@@ -18,6 +18,14 @@
   "No one has ever beaten his record.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "THE WATER TURNED GREEN",
+  "accent": "GREEN",
+  "hero": {
+   "face": "shock",
+   "pose": "stand"
+  }
+ },
  "youtube": {
   "title": "After 133 Days Alone on a Raft, the Water Turned Green | Poon Lim",
   "tags": [

@@ -18,6 +18,14 @@
   "She refused to give up.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "NOBODY KNEW",
+  "accent": "NOBODY",
+  "hero": {
+   "face": "sad",
+   "pose": "stand"
+  }
+ },
  "youtube": {
   "title": "Nobody Knew She Was Still Alive on This Island | Ada Blackjack",
   "tags": [

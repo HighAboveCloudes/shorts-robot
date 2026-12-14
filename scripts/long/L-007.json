@@ -53,7 +53,16 @@
    "cam": "none"
   },
   "text": "LAST ONE ALIVE",
-  "side": "right"
+  "side": "right",
+  "hero": {
+   "who": "ada",
+   "face": "scared",
+   "pose": "stand",
+   "parka": true,
+   "hold": "rifle"
+  },
+  "poster_bg": "ice_bear",
+  "accent": "ALIVE"
  },
  "scenes": [
   {

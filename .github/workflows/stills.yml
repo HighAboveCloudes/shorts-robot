@@ -19,11 +19,12 @@ jobs:
         with: {node-version: "22", cache: npm, cache-dependency-path: editor/package-lock.json}
       - run: |
           pip install -q numpy soundfile kokoro-onnx==0.6.1
+          sudo apt-get -qq update && sudo apt-get -qq install -y --fix-missing ffmpeg
           cd editor && npm ci --silent
       - env: {GITHUB_TOKEN: "${{ github.token }}"}
         run: python src/toon_stills.py "scripts/long/${{ inputs.script }}.json" "${{ inputs.scenes }}"
       - run: |
           git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p /tmp/st && cp out/stills/*.png /tmp/st/
-          git checkout --orphan stills && git rm -rfq . && cp /tmp/st/*.png .
-          git add *.png && git commit -qm "Stills ${{ inputs.script }}" && git push -f origin stills
+          mkdir -p /tmp/st && cp out/stills/* /tmp/st/
+          git checkout --orphan "stills-${{ inputs.script }}" && git rm -rfq . && cp /tmp/st/* .
+          git add -A && git commit -qm "Stills ${{ inputs.script }}" && git push -f origin "stills-${{ inputs.script }}"

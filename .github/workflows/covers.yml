@@ -1,0 +1,38 @@
+name: Covers
+# Custom thumbnails for videos already on YouTube (src/covers.py). apply=no renders them to the covers branch for review.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "Script ids, e.g. T-L004,C-L004a,L-004", required: true}
+      apply: {description: "yes = set them on YouTube, no = only render for review", required: true, default: "no"}
+      retitle: {description: "Optional, with apply=yes: T-L004=New title;C-L004a=Other title", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22", cache: npm, cache-dependency-path: editor/package-lock.json}
+      - run: |
+          pip install -q numpy soundfile kokoro-onnx==0.6.1
+          sudo apt-get -qq update && sudo apt-get -qq install -y --fix-missing ffmpeg
+          cd editor && npm ci --silent
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          RETITLE: ${{ inputs.retitle }}
+        run: python src/covers.py "${{ inputs.ids }}" ${{ inputs.apply == 'yes' && 'apply' || 'review' }}
+      - if: always()
+        run: |
+          git config user.name "shorts-robot"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p /tmp/cv && cp out/*.jpg /tmp/cv/ 2>/dev/null || true
+          git checkout --orphan covers && git rm -rfq . && cp /tmp/cv/*.jpg . 2>/dev/null || true
+          git add -A && git commit -qm "Covers ${{ inputs.ids }}" && git push -f origin covers || true

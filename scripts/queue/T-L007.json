@@ -18,6 +18,15 @@
   "Four men. One young mother. Only one of them came home.",
   "Her full story is on our channel."
  ],
+ "cover": {
+  "text": "LAST ONE ALIVE",
+  "accent": "ALIVE",
+  "hero": {
+   "face": "scared",
+   "pose": "stand"
+  },
+  "bg": "ice_bear"
+ },
  "youtube": {
   "title": "Four Men Died on This Island. She Survived Alone.",
   "tags": [

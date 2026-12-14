@@ -18,6 +18,14 @@
   "She survived on that island until a ship finally came.",
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "A POLAR BEAR CAME",
+  "accent": "POLAR BEAR",
+  "hero": {
+   "face": "scared",
+   "pose": "panic"
+  }
+ },
  "youtube": {
   "title": "Alone in the Arctic, a Polar Bear Was Coming | Ada Blackjack",
   "tags": [

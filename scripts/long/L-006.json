@@ -54,7 +54,15 @@
    "cam": "none"
   },
   "text": "133 DAYS ALONE",
-  "side": "right"
+  "side": "right",
+  "hero": {
+   "who": "poon",
+   "face": "determined",
+   "pose": "stand",
+   "torn": true
+  },
+  "poster_bg": "sea_storm",
+  "accent": "133"
  },
  "scenes": [
   {

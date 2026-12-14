@@ -22,6 +22,14 @@
   "Torpedoed. Left behind. Alone for one hundred and thirty three days.",
   "His full story is on our channel."
  ],
+ "cover": {
+  "text": "133 DAYS ALONE",
+  "accent": "133",
+  "hero": {
+   "face": "determined",
+   "pose": "stand"
+  }
+ },
  "youtube": {
   "title": "He Survived 133 Days Alone on a Raft. Ships Sailed Past Him.",
   "tags": [

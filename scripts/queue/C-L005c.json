@@ -25,6 +25,15 @@
  "end_lines": [
   "Full story on our channel. Subscribe for the next one."
  ],
+ "cover": {
+  "text": "THEY HEARD HIM",
+  "accent": "HEARD",
+  "hero": {
+   "who": "simon",
+   "face": "shock",
+   "pose": "stand"
+  }
+ },
  "youtube": {
   "title": "His Friends Were Leaving. Then They Heard Him Calling | Joe Simpson",
   "tags": [

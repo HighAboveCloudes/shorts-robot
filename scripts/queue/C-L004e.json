@@ -22,6 +22,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "open_from": 38,
+ "cover": {
+  "text": "SHE WENT BACK",
+  "accent": "BACK",
+  "hero": {
+   "face": "happy",
+   "pose": "stand"
+  },
+  "bg": "bats_dusk"
+ },
  "youtube": {
   "title": "She Survived the Jungle. Then She Went Back. | Juliane Koepcke",
   "tags": [

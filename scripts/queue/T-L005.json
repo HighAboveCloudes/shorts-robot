@@ -19,6 +19,14 @@
   "And what happened next is one of the greatest survival stories ever told.",
   "Watch the full story on our channel."
  ],
+ "cover": {
+  "text": "THE ROPE WAS CUT",
+  "accent": "CUT",
+  "hero": {
+   "face": "scared",
+   "pose": "panic"
+  }
+ },
  "youtube": {
   "title": "His Best Friend Had to Cut the Rope",
   "tags": [

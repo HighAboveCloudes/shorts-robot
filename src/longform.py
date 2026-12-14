@@ -228,6 +228,47 @@ def _build_stick(sc, job, vid, duration, scene_times, words, t0):
     return out
 
 
+LIGHT = {}   # background file name -> light multipliers for the drawn characters (see _light)
+
+
+def _light(path):
+    """How to light the drawn characters so they belong in this picture: per-channel multipliers from its mean
+    colour (darker and bluer at night, warmer at sunset, untouched in daylight). Docs: STORY.md (characters)."""
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf", "scale=1:1:flags=area", "-f", "rawvideo",
+                              "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout[:3]
+        r, g, b = (x / 255 for x in raw)
+    except Exception:
+        return None
+    lum = 0.299 * r + 0.587 * g + 0.114 * b
+    br = min(1.0, 0.66 + 0.62 * lum)
+    return [round(br * (0.78 + 0.22 * min(1.25, max(0.8, c / max(lum, 0.05)))), 3) for c in (r, g, b)]
+
+
+def _grain(job):
+    """A fixed film-grain tile laid over every frame, so painted backgrounds and drawn characters read as one picture."""
+    if not (job / "grain.png").exists():
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=512x512", "-vf", "noise=alls=40:allf=u",
+                        "-frames:v", "1", str(job / "grain.png")], check=False)
+
+
+CLOSE_POSES = {"stand", "walk", "wade", "point", "wave", "holdhead", "reach", "graduate", "panic", "sit", "kneel", "sitground", "fish"}
+
+
+def closeups(src):
+    """Shot variety: inside a run of scenes on the same background, every second scene cuts to a close-up of the lead
+    character (cam "face", LongToon). Plain push-ins (in, slow, out) may be replaced; deliberate moves (shake, pans) stay.
+    Returns the scene indexes."""
+    out, run = set(), 0
+    for i, s in enumerate(src):
+        run = run + 1 if i > 0 and s.get("bg") and s.get("bg") == src[i - 1].get("bg") else 0
+        ok = s.get("cam") in (None, "in", "slow", "out") and not any(s.get(k) for k in ("visual", "map", "card")) and any(
+            (g.get("pose") or "stand") in CLOSE_POSES and g.get("face") != "sleep" and not g.get("dim") for g in s.get("figs") or [])
+        if ok and run % 2 == 1:
+            out.add(i)
+    return out
+
+
 def _release_files(vid, job, prefix, want=None):
     """Download release clips-<id> assets whose name starts with prefix (and is in want, if given) into job/.
     Retries: many parallel renders can get a 403/429 from GitHub's download servers. Returns the names."""
@@ -248,6 +289,8 @@ def _release_files(vid, job, prefix, want=None):
                     if i == 4: raise
                     print(f"[{vid}] download retry {a['name']}: {e}"); time.sleep(5 * 2 ** i)
             got.add(a["name"])
+            if a["name"].startswith("bg-"):
+                LIGHT[a["name"]] = _light(job / a["name"])
     print(f"[{vid}] release files ({prefix}*): {len(got)}")
     return got
 
@@ -261,6 +304,8 @@ def toon_row(s, have):
         name = f"bg-{s['bg']}.jpg"
         if name not in have: raise SystemExit(f"missing background {name} in release")
         row["bg"] = name
+        if LIGHT.get(name):
+            row["light"] = LIGHT[name]
     return row
 
 
@@ -269,19 +314,71 @@ def _toon_thumbnail(sc, job, vid, have):
     if not th:
         return None
     try:
+        png = job / "thumb.png"; out = ROOT / "out" / f"{vid}.jpg"
+        if th.get("hero"):   # v2 (docs/GROWTH.md §5): the lead in close-up with a readable emotion, 2-4 huge words
+            bg = f"bg-{th.get('poster_bg') or th['scene']['bg']}.jpg"
+            if bg not in have: raise SystemExit(f"missing background {bg} in release")
+            props = {"bg": bg, "hero": th["hero"], "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left"),
+                     "light": LIGHT.get(bg)}
+            (job / "thumb.json").write_text(json.dumps(props))
+            _remotion(["still", "src/index.ts", "ThumbToon", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}"])
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
+            print(f"[{vid}] thumbnail v2 -> {out}")
+            return out
         still = {"durationSec": 5, "voice": "", "words": [], "subs": False, "scenes": [{"s": 0, "e": 5, "cam": "none", **toon_row(th["scene"], have)}]}
         (job / "thumb_scene.json").write_text(json.dumps(still))
         _remotion(["still", "src/index.ts", "LongToon", str(job / "thumb_bg.png"), "--frame=20", f"--props={job/'thumb_scene.json'}", f"--public-dir={job}"])
         props = {"bg": "thumb_bg.png", "text": th["text"], "accent": th.get("accent", ""), "side": th.get("side", "left")}
         (job / "thumb.json").write_text(json.dumps(props))
-        png = job / "thumb.png"; out = ROOT / "out" / f"{vid}.jpg"
         _remotion(["still", "src/index.ts", "Thumb", str(png), f"--props={job/'thumb.json'}", f"--public-dir={job}"])
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
         print(f"[{vid}] thumbnail -> {out}")
         return out
-    except Exception as e:
+    except (Exception, SystemExit) as e:
         print(f"[{vid}] thumbnail failed: {e}")
         return None
+
+
+def short_cover(sc, job, vid, have):
+    """out/<id>.jpg: the custom thumbnail of a Short (ShortCover, 1080x1920; docs/GROWTH.md §5). The script's "cover":
+    {"text": "2-4 WORDS", "accent": "WORD", "hero": {fig overrides, e.g. "face": "shock", "pose": "panic"}, "bg": key};
+    by default the lead of the opening scene, its background and the hook."""
+    cv = sc.get("cover") or {}
+    try:
+        first = sc["scenes"][0]
+        figs = [g for g in first.get("figs") or [] if not g.get("dim")]
+        lead = max(figs, key=lambda g: g.get("size", 1)) if figs else {"who": "man", "x": 960}
+        hero = {k: v for k, v in lead.items() if k in ("who", "face", "glasses", "hold", "torn", "hurt", "parka", "pack", "old", "sling")}
+        hero.update(cv.get("hero") or {})
+        if hero.get("pose") not in ("stand", "panic", "point", "wave", "holdhead", "reach"):
+            hero["pose"] = "panic" if hero.get("face") in ("scared", "shock") else "stand"
+        hero.update({"x": 0, "y": 0})
+        bg = f"bg-{cv['bg']}.jpg" if cv.get("bg") else (first.get("bg") and f"bg-{first['bg']}.jpg")
+        if bg and bg not in have: raise SystemExit(f"missing background {bg} in release")
+        text = cv.get("text") or sc.get("hook", "")
+        props = {"bg": bg or "", "hero": hero, "text": text, "accent": cv.get("accent") or text.split()[-1], "light": LIGHT.get(bg),
+                 "bgx": round(100 * lead.get("x", 960) / 1920, 1)}
+        (job / "cover.json").write_text(json.dumps(props))
+        png = job / "cover.png"; out = ROOT / "out" / f"{vid}.jpg"
+        _remotion(["still", "src/index.ts", "ShortCover", str(png), f"--props={job/'cover.json'}", f"--public-dir={job}"])
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(png), "-q:v", "3", str(out)], check=True)
+        print(f"[{vid}] Shorts cover -> {out}")
+        return out
+    except (Exception, SystemExit) as e:
+        print(f"[{vid}] Shorts cover failed: {e}")
+        return None
+
+
+def make_cover(sc, vid):
+    """Only the thumbnail of a script (src/covers.py): the Shorts cover of a trailer or clip, the thumbnail of a long video."""
+    if sc.get("trailer_of") or sc.get("clip_of"):
+        sc = trailer_script(sc)
+    (ROOT / "out").mkdir(exist_ok=True)
+    job = ROOT / "out" / f"cover_{vid}"; job.mkdir(parents=True, exist_ok=True)
+    th = sc.get("thumb") or {}
+    keys = [s.get("bg") for s in sc["scenes"][:1]] + [(sc.get("cover") or {}).get("bg"), (th.get("scene") or {}).get("bg"), th.get("poster_bg")]
+    have = _release_files(sc.get("bg_from", vid), job, "bg-", {f"bg-{k}.jpg" for k in keys if k})
+    return short_cover(sc, job, vid, have) if sc.get("vertical") else _toon_thumbnail(sc, job, vid, have)
 
 
 def trailer_script(t):
@@ -303,12 +400,14 @@ def trailer_script(t):
     end.update({"lines": t["end_lines"], "music": "swell", "cam": "in"})
     out = {k: v for k, v in p.items() if k not in ("scenes", "thumb", "youtube", "post_on")}
     out.update({"id": t["id"], "scenes": scenes + [end], "vertical": True, "hook": t["hook"], "bg_from": p["id"],
-                "fade_in": 0.2, "youtube": t["youtube"], "trailer_of": t.get("trailer_of"), "clip_of": t.get("clip_of")})
+                "fade_in": 0.2, "youtube": t["youtube"], "trailer_of": t.get("trailer_of"), "clip_of": t.get("clip_of"), "cover": t.get("cover")})
     return out
 
 
 def _build_toon(sc, job, vid, duration, scene_times, words, t0):
-    want = {f"bg-{s['bg']}.jpg" for s in sc["scenes"] + [(sc.get("thumb") or {}).get("scene") or {}] if s.get("bg")}
+    th = sc.get("thumb") or {}
+    want = {f"bg-{s['bg']}.jpg" for s in sc["scenes"] + [th.get("scene") or {}] if s.get("bg")}
+    want |= {f"bg-{k}.jpg" for k in (th.get("poster_bg"), (sc.get("cover") or {}).get("bg")) if k}
     have = _release_files(sc.get("bg_from", vid), job, "bg-", want)   # only the backgrounds this video uses
     scenes, n_ch = [], 0
     for i, s in enumerate(sc["scenes"]):
@@ -318,6 +417,9 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
         if s.get("chapter"):
             n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
         scenes.append(row)
+    for i in closeups(sc["scenes"]):
+        scenes[i]["cam"] = "face"
+    _grain(job)
     props = {"durationSec": round(duration, 3), "voice": "mix.wav", "words": words, "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
     out = ROOT / "out" / f"{vid}.mp4"
     if sc.get("vertical"):
@@ -326,6 +428,7 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
         _remotion(["render", "src/index.ts", "TrailerToon", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
                    "--codec=h264", "--crf=19", "--concurrency=100%"])
         loudness(out)
+        short_cover(sc, job, vid, have)
         print(f"[{vid}] trailer done -> {out} ({duration:.0f}s video, {time.time()-t0:.0f}s total)")
         return out
     (job / "props.json").write_text(json.dumps(props))
