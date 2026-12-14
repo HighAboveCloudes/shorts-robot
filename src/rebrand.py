@@ -19,9 +19,9 @@ KEYWORDS = ('"survival stories" "true stories" "true survival story" "plane cras
 
 # video id -> (new title, first line added to the description for search)
 RETITLE = {
-    "_hyDoN5Me_0": ("Apollo 13: Their Spaceship Exploded 200,000 Miles From Earth", "The true story of Apollo 13."),
-    "k2rbNHFdygA": ("28 Men Trapped in Antarctica: The Shackleton Endurance Story", "The true story of Ernest Shackleton and the Endurance."),
-    "zCljuFV8tR8": ("The Girl Who Fell Nearly 2 Miles Into the Amazon: Juliane Koepcke", "The true story of Juliane Koepcke, the only survivor of LANSA Flight 508."),
+    "_hyDoN5Me_0": ("28 Men Trapped in Antarctica: The Shackleton Endurance Story", "The true story of Ernest Shackleton and the Endurance."),  # L-001
+    "k2rbNHFdygA": ("Apollo 13: Their Spaceship Exploded 200,000 Miles From Earth", "The true story of Apollo 13."),  # L-002
+    "zCljuFV8tR8": ("The Girl Who Fell Nearly 2 Miles Into the Amazon: Juliane Koepcke", "The true story of Juliane Koepcke, the only survivor of LANSA Flight 508."),  # L-004
 }
 
 def retitle(vid, title, first_line):
