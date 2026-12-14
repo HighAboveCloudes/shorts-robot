@@ -65,7 +65,7 @@
   "hero": {
    "who": "joe",
    "face": "scared",
-   "pose": "panic",
+   "pose": "reach",
    "hurt": true
   },
   "accent": "ROPE"

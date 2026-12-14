@@ -18,11 +18,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "THEY FOUND ONE",
-  "accent": "ONE",
+  "text": "SHE MADE IT",
+  "accent": "MADE IT",
+  "bg": "ship_rescue",
+  "pos": "right",
   "hero": {
+   "who": "ada",
    "face": "happy",
-   "pose": "stand"
+   "pose": "wave",
+   "parka": true
   }
  },
  "youtube": {

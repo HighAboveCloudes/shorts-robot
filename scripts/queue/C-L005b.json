@@ -19,11 +19,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "5 MILES. BROKEN LEG.",
-  "accent": "BROKEN LEG",
+  "text": "NO ONE WAS COMING",
+  "accent": "NO ONE",
+  "bg": "glacier_sun",
+  "pos": "right",
   "hero": {
+   "who": "joe",
    "face": "pain",
-   "pose": "stand"
+   "pose": "kneel",
+   "hurt": true
   }
  },
  "youtube": {

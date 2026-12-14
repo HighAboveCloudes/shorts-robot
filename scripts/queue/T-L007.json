@@ -19,13 +19,16 @@
   "Her full story is on our channel."
  ],
  "cover": {
-  "text": "LAST ONE ALIVE",
-  "accent": "ALIVE",
+  "text": "SHE WAS 23",
+  "accent": "23",
+  "bg": "blizzard",
   "hero": {
-   "face": "scared",
-   "pose": "stand"
-  },
-  "bg": "ice_bear"
+   "who": "ada",
+   "face": "determined",
+   "pose": "stand",
+   "parka": true,
+   "hold": "rifle"
+  }
  },
  "youtube": {
   "title": "Four Men Died on This Island. She Survived Alone.",

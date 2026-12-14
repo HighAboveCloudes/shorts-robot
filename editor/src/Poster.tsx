@@ -5,10 +5,12 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import '@fontsource/anton/400.css';
 import '@fontsource/inter/800.css';
-import {K, Toon, ToonFig} from './Toon';
+import {HEAD, K, Toon, ToonFig} from './Toon';
 
 export type PosterProps = {bg: string; hero: ToonFig; text: string; accent?: string; side?: 'left' | 'right'; light?: number[];
-  tag?: string; bgx?: number};
+  tag?: string; bgx?: number; pos?: 'left' | 'center' | 'right'};
+// feet position that puts the head centre at headY for this pose
+const feet = (headY: number, pose: string | undefined, s: number) => headY + (HEAD[pose || 'stand'] ?? 314) * s;
 
 const GOLD = '#FFD400';
 const RED = '#FF3348';
@@ -52,27 +54,27 @@ const BG: React.FC<{bg: string; pos?: string}> = ({bg, pos}) => bg
       filter: 'contrast(1.12) saturate(1.35) brightness(.93)'}} />
   : <AbsoluteFill style={{background: '#101014'}} />;
 
-// side = where the words go; the character stands on the other side, head about 37% of the frame height
+// side = where the words go; the character is on the other side, head about half the frame height (bust shot)
 export const ThumbToon: React.FC<PosterProps> = ({bg, hero, text, accent, side = 'left', light}) => {
-  const s = 3.0;
-  const fig: ToonFig = {...hero, x: side === 'left' ? 1430 : 490, y: 430 + 314 * s, size: s / K, flip: hero.flip ?? side === 'left'};
+  const s = 4.0;
+  const fig: ToonFig = {...hero, x: side === 'left' ? 1450 : 470, y: feet(410, hero.pose, s), size: s / K, flip: hero.flip ?? side === 'left'};
   const n = text.split(' ').length;
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <BG bg={bg} />
       <AbsoluteFill style={{background: `linear-gradient(${side === 'left' ? 90 : 270}deg, rgba(0,0,0,.8) 0%, rgba(0,0,0,.45) 40%, transparent 62%)`}} />
       <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{position: 'absolute'}}><Hero fig={fig} light={light} /></svg>
-      <div style={{position: 'absolute', top: 36, bottom: 36, [side]: 42, width: 610, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
-        <Words text={text} accent={accent} size={n > 3 ? 118 : 138} align="left" />
+      <div style={{position: 'absolute', top: 30, bottom: 30, [side]: 40, width: 640, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
+        <Words text={text} accent={accent} size={n > 3 ? 128 : 152} align="left" />
       </div>
     </AbsoluteFill>
   );
 };
 
 // Shorts cover: TRUE STORY tag + 2-4 huge words on top, the character's face in the middle, nothing important in the bottom 20%
-export const ShortCover: React.FC<PosterProps> = ({bg, hero, text, accent, light, tag = 'TRUE STORY', bgx = 50}) => {
-  const s = 3.3;
-  const fig: ToonFig = {...hero, x: 540, y: 1130 + 314 * s, size: s / K};
+export const ShortCover: React.FC<PosterProps> = ({bg, hero, text, accent, light, tag = 'TRUE STORY', bgx = 50, pos = 'center'}) => {
+  const s = 4.4;
+  const fig: ToonFig = {...hero, x: pos === 'left' ? 470 : pos === 'right' ? 610 : 540, y: feet(1070, hero.pose, s), size: s / K};
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <BG bg={bg} pos={`${Math.round(bgx)}% 50%`} />

@@ -23,11 +23,13 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "SHE HEARD VOICES",
-  "accent": "VOICES",
+  "text": "WHO'S THERE?",
+  "accent": "THERE?",
+  "bg": "hut",
+  "pos": "left",
   "hero": {
    "face": "shock",
-   "pose": "stand"
+   "pose": "reach"
   }
  },
  "youtube": {

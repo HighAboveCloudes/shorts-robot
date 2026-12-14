@@ -57,8 +57,8 @@
   "side": "right",
   "hero": {
    "who": "poon",
-   "face": "determined",
-   "pose": "stand",
+   "face": "scared",
+   "pose": "wave",
    "torn": true
   },
   "poster_bg": "sea_storm",

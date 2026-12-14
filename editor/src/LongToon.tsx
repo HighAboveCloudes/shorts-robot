@@ -7,7 +7,7 @@ import '@fontsource/inter/800.css';
 import type {Word} from './Short';
 import {Card, Chapter, Subs} from './Long';
 import {GridViz, NumberViz, SVisual} from './LongStick';
-import {K, SeatRow, Toon, ToonFig} from './Toon';
+import {HEAD, K, SeatRow, Toon, ToonFig} from './Toon';
 
 const FPS = 30;
 const RED = '#FF3348';
@@ -21,8 +21,6 @@ export type TScene = {s: number; e: number; bg?: string; figs?: ToonFig[]; fx?: 
   light?: number[]};   // light: per-channel multipliers that match the drawn characters to the background's light (longform.py)
 
 // Close-up camera (cam "face"): push in on the lead character's head. Head height above the feet per pose, in Toon units.
-const HEAD: Record<string, number> = {stand: 314, walk: 314, wade: 314, point: 314, wave: 314, holdhead: 314, reach: 314, graduate: 314,
-  panic: 314, sit: 312, kneel: 278, sitground: 216, fish: 216};
 export const faceBox = (sc: TScene, p: number) => {
   const lead = (sc.figs || []).filter((g) => HEAD[g.pose || 'stand'] !== undefined && !g.dim).sort((a, b) => (b.size || 1) - (a.size || 1))[0];
   if (!lead) return null;

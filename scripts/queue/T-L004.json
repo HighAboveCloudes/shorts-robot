@@ -21,13 +21,13 @@
   "Her full story is on our channel."
  ],
  "cover": {
-  "text": "SHE FELL 10,000 FT",
-  "accent": "10,000 FT",
+  "text": "1 OF 92 SURVIVED",
+  "accent": "SURVIVED",
+  "bg": "sky_fall",
   "hero": {
    "face": "shock",
    "pose": "panic"
-  },
-  "bg": "sky_fall"
+  }
  },
  "youtube": {
   "title": "She Fell 3 km From the Sky and Woke Up in the Jungle",

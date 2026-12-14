@@ -19,11 +19,16 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "A POLAR BEAR CAME",
-  "accent": "POLAR BEAR",
+  "text": "TOO CLOSE",
+  "accent": "CLOSE",
+  "bg": "ice_bear",
+  "pos": "left",
   "hero": {
+   "who": "ada",
    "face": "scared",
-   "pose": "panic"
+   "pose": "stand",
+   "parka": true,
+   "hold": "rifle"
   }
  },
  "youtube": {

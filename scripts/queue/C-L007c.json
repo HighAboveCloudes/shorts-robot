@@ -19,11 +19,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "NOBODY KNEW",
-  "accent": "NOBODY",
+  "text": "THE LAST ONE",
+  "accent": "LAST",
+  "bg": "camp_winter",
+  "pos": "left",
   "hero": {
-   "face": "sad",
-   "pose": "stand"
+   "who": "ada",
+   "face": "cry",
+   "pose": "kneel",
+   "parka": true
   }
  },
  "youtube": {

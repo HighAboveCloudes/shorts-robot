@@ -26,12 +26,14 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "THEY HEARD HIM",
-  "accent": "HEARD",
+  "text": "A VOICE IN THE DARK",
+  "accent": "VOICE",
+  "bg": "camp_night",
+  "pos": "left",
   "hero": {
    "who": "simon",
    "face": "shock",
-   "pose": "stand"
+   "pose": "holdhead"
   }
  },
  "youtube": {

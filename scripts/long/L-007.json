@@ -52,7 +52,7 @@
    ],
    "cam": "none"
   },
-  "text": "LAST ONE ALIVE",
+  "text": "ALONE WITH BEARS",
   "side": "right",
   "hero": {
    "who": "ada",
@@ -62,7 +62,7 @@
    "hold": "rifle"
   },
   "poster_bg": "ice_bear",
-  "accent": "ALIVE"
+  "accent": "BEARS"
  },
  "scenes": [
   {

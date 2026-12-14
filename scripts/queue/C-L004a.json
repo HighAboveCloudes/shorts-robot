@@ -25,8 +25,12 @@
  "cover": {
   "text": "SHE HAD NO CHOICE",
   "accent": "NO CHOICE",
+  "bg": "hut_inside",
+  "pos": "right",
   "hero": {
-   "face": "determined"
+   "face": "pain",
+   "pose": "stand",
+   "hold": "can"
   }
  },
  "youtube": {

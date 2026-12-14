@@ -20,11 +20,14 @@
   "Watch the full story on our channel."
  ],
  "cover": {
-  "text": "THE ROPE WAS CUT",
-  "accent": "CUT",
+  "text": "HE WAS STILL ALIVE",
+  "accent": "ALIVE",
+  "bg": "sky_void",
   "hero": {
+   "who": "joe",
    "face": "scared",
-   "pose": "panic"
+   "pose": "panic",
+   "hurt": true
   }
  },
  "youtube": {

@@ -23,11 +23,15 @@
   "His full story is on our channel."
  ],
  "cover": {
-  "text": "133 DAYS ALONE",
-  "accent": "133",
+  "text": "A WORLD RECORD",
+  "accent": "RECORD",
+  "bg": "sea_ship",
+  "pos": "left",
   "hero": {
-   "face": "determined",
-   "pose": "stand"
+   "who": "poon",
+   "face": "sad",
+   "pose": "wave",
+   "torn": true
   }
  },
  "youtube": {

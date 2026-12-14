@@ -23,13 +23,14 @@
  ],
  "open_from": 38,
  "cover": {
-  "text": "SHE WENT BACK",
-  "accent": "BACK",
+  "text": "NOW SHE PROTECTS IT",
+  "accent": "PROTECTS",
+  "bg": "station",
+  "pos": "right",
   "hero": {
    "face": "happy",
-   "pose": "stand"
-  },
-  "bg": "bats_dusk"
+   "pose": "point"
+  }
  },
  "youtube": {
   "title": "She Survived the Jungle. Then She Went Back. | Juliane Koepcke",

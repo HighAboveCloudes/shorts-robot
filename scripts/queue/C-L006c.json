@@ -19,11 +19,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "THE WATER TURNED GREEN",
-  "accent": "GREEN",
+  "text": "LAND?!",
+  "accent": "LAND",
+  "bg": "sea_green",
+  "pos": "left",
   "hero": {
+   "who": "poon",
    "face": "shock",
-   "pose": "stand"
+   "pose": "point",
+   "torn": true
   }
  },
  "youtube": {

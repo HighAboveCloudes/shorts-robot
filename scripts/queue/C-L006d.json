@@ -18,11 +18,15 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "HE REFUSED TO WAIT",
-  "accent": "REFUSED",
+  "text": "SHARKS BELOW",
+  "accent": "SHARKS",
+  "bg": "underwater",
+  "pos": "right",
   "hero": {
-   "face": "determined",
-   "pose": "stand"
+   "who": "poon",
+   "face": "scared",
+   "pose": "stand",
+   "torn": true
   }
  },
  "youtube": {

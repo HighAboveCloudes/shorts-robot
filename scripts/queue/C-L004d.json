@@ -23,11 +23,13 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "THEY COULDN'T SEE HER",
-  "accent": "SEE HER",
+  "text": "I'M DOWN HERE!",
+  "accent": "HERE!",
+  "bg": "jungle_floor",
+  "pos": "left",
   "hero": {
    "face": "scared",
-   "pose": "panic"
+   "pose": "wave"
   }
  },
  "youtube": {

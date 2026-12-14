@@ -23,10 +23,13 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "ONE RULE SAVED HER",
-  "accent": "ONE RULE",
+  "text": "NO MAP. ONE SHOE.",
+  "accent": "ONE SHOE",
+  "bg": "jungle_dense",
+  "pos": "right",
   "hero": {
-   "face": "determined"
+   "face": "determined",
+   "pose": "point"
   }
  },
  "youtube": {

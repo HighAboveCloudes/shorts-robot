@@ -11,6 +11,9 @@ const FPS = 30;
 const INK = '#1e1a17';
 const SKIN = '#fbe3cc';
 export const K = 1.3; // global character scale
+// head centre above the feet per pose, in Toon units (close-up camera, thumbnails, covers)
+export const HEAD: Record<string, number> = {stand: 314, walk: 314, wade: 314, point: 314, wave: 314, holdhead: 314, reach: 314, graduate: 314,
+  panic: 314, sit: 312, kneel: 278, sitground: 216, fish: 216};
 
 export type Face = 'neutral' | 'happy' | 'scared' | 'pain' | 'determined' | 'sad' | 'sleep' | 'shock' | 'cry';
 export type Pose = 'stand' | 'walk' | 'wade' | 'sit' | 'sitground' | 'kneel' | 'lie' | 'fall' | 'point' | 'wave' | 'holdhead' | 'reach' | 'graduate'
@@ -89,9 +92,9 @@ const FaceDraw: React.FC<{face: Face; blink: boolean; glasses?: boolean; t: numb
         <circle cx={px - 2.5} cy={py - 3.5} r={big ? 2 : 3} fill="#fff" />
         <circle cx={px + 2.6} cy={py + 3} r={1.3} fill="#fff" opacity={0.85} />
         <path d={`M ${x - rx + 1} ${ey - 3} Q ${x} ${ey - ry - 5} ${x + rx - 1} ${ey - 3}`} stroke={INK} strokeWidth={6.5} fill="none" strokeLinecap="round" />
-        {(face === 'sad' || face === 'cry') && <path d={`M ${x - 16} ${ey - 18} L ${x + 16} ${ey - 18} L ${x + (x < 0 ? 16 : -16)} ${ey - 6} Z`} fill={skin} />}
-        {face === 'determined' && <path d={`M ${x - 16} ${ey - 20} L ${x + 16} ${ey - 20} L ${x + 16} ${ey - 5} L ${x - 16} ${ey - 5} Z`} fill={skin} />}
-        {(face === 'sad' || face === 'cry' || face === 'determined') && <path d={face === 'determined' ? `M ${x - 14} ${ey - 5} L ${x + 14} ${ey - 5}` : `M ${x - 14} ${ey + (x < 0 ? -9 : -5)} L ${x + 14} ${ey + (x < 0 ? -5 : -9)}`} stroke={INK} strokeWidth={4} strokeLinecap="round" />}
+        {(face === 'sad' || face === 'cry') && <path d={`M ${x - 17} ${ey - 21} L ${x + 17} ${ey - 21} L ${x + 17} ${ey + (x < 0 ? -12 : -3)} L ${x - 17} ${ey + (x < 0 ? -3 : -12)} Z`} fill={skin} />}
+        {face === 'determined' && <path d={`M ${x - 17} ${ey - 21} L ${x + 17} ${ey - 21} L ${x + 17} ${ey - 8} L ${x - 17} ${ey - 8} Z`} fill={skin} />}
+        {(face === 'sad' || face === 'cry' || face === 'determined') && <path d={face === 'determined' ? `M ${x - 14} ${ey - 8} L ${x + 14} ${ey - 8}` : `M ${x - 14} ${ey + (x < 0 ? -4 : -11)} L ${x + 14} ${ey + (x < 0 ? -11 : -4)}`} stroke={INK} strokeWidth={4} strokeLinecap="round" />}
       </g>
     );
   };

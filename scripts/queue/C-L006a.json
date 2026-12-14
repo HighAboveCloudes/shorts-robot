@@ -24,8 +24,9 @@
  ],
  "open_from": 22,
  "cover": {
-  "text": "TORPEDOED AT NIGHT",
-  "accent": "TORPEDOED",
+  "text": "ABANDON SHIP!",
+  "accent": "ABANDON",
+  "bg": "ship_sinking",
   "hero": {
    "who": "poon",
    "face": "shock",

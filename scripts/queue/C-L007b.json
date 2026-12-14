@@ -18,8 +18,10 @@
   "Full story on our channel. Subscribe for the next one."
  ],
  "cover": {
-  "text": "THEY NEVER CAME BACK",
-  "accent": "NEVER",
+  "text": "LEFT BEHIND",
+  "accent": "BEHIND",
+  "bg": "sea_ice",
+  "pos": "right",
   "hero": {
    "who": "ada",
    "face": "sad",

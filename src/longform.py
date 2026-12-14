@@ -350,14 +350,14 @@ def short_cover(sc, job, vid, have):
         lead = max(figs, key=lambda g: g.get("size", 1)) if figs else {"who": "man", "x": 960}
         hero = {k: v for k, v in lead.items() if k in ("who", "face", "glasses", "hold", "torn", "hurt", "parka", "pack", "old", "sling")}
         hero.update(cv.get("hero") or {})
-        if hero.get("pose") not in ("stand", "panic", "point", "wave", "holdhead", "reach"):
+        if hero.get("pose") not in ("stand", "panic", "point", "wave", "holdhead", "reach", "kneel"):
             hero["pose"] = "panic" if hero.get("face") in ("scared", "shock") else "stand"
         hero.update({"x": 0, "y": 0})
         bg = f"bg-{cv['bg']}.jpg" if cv.get("bg") else (first.get("bg") and f"bg-{first['bg']}.jpg")
         if bg and bg not in have: raise SystemExit(f"missing background {bg} in release")
         text = cv.get("text") or sc.get("hook", "")
         props = {"bg": bg or "", "hero": hero, "text": text, "accent": cv.get("accent") or text.split()[-1], "light": LIGHT.get(bg),
-                 "bgx": round(100 * lead.get("x", 960) / 1920, 1)}
+                 "bgx": cv.get("bgx", 50 if cv.get("bg") else round(100 * lead.get("x", 960) / 1920, 1)), "pos": cv.get("pos", "center")}
         (job / "cover.json").write_text(json.dumps(props))
         png = job / "cover.png"; out = ROOT / "out" / f"{vid}.jpg"
         _remotion(["still", "src/index.ts", "ShortCover", str(png), f"--props={job/'cover.json'}", f"--public-dir={job}"])
