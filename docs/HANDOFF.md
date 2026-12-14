@@ -74,8 +74,22 @@ A $0 automated channel for the owner (a student). It makes motivation Shorts/Ree
 - Ask before irreversible steps. Keep secrets and emails private. Downloads stay inside "cloudes plan".
 - Be honest about free-tool limits.
 
+## Growth system (2026-12-14)
+- **docs/GROWTH.md** is the growth playbook: diagnosis, monetization math, packaging formula, Shorts first frame, ad safety and the review loop.
+- **Insights:** `src/insights.py` writes `data/analytics.json`: per-video metrics, traffic sources, retention, audience. It runs once a day inside the stats step, or by hand with `gh workflow run insights.yml`. CTR and impressions need the YouTube Reporting API enabled in project 303777445581; until then, read them in Studio.
+- **Trailer v3:** a spoken cold open (`start_lines`) over the thumbnail scene, a 1:1 scene that follows the characters, and the call to action only at the end. Chapter cards are dropped.
+- **Clip Shorts:** `scripts/queue/C-*.json` with `clip_of` are moments cut from a posted long (`ranges`, `start_lines`, `end_lines`). Their `post_on` means "not before", and they never post before their long. They open on their own first scene.
+- **Rebrand package (owner approval only):** `rebrand.yml` updates the About, keywords and banner, and retitles L-001, L-002 and L-004 for search.
+
 ## Next steps
-1. When Z-Image is in: test one image, then a dry run of S-001 (dry_run=true, script=S-001). Check the voices, cuts and thumbnail before Dec 13 00:00 UTC.
-2. Write L-004 and S-003 onward.
-3. Read the Dec 12–18 numbers at 72 hours. Decide on Dec 18–19.
-4. Refill Shorts scripts/queue before about Dec 14.
+1. The owner decides on the one-lane switch (survival stories only):
+   - Shelve the stickman Shorts in scripts/queue and scripts/backlog to scripts/shelved.
+   - Run rebrand.yml.
+   - Make 2-3 clips per story.
+2. After the channel is verified (advanced features), the owner:
+   - Sets Related video on every trailer and clip.
+   - Runs Test & Compare with `title_tests`.
+3. Next long stories:
+   - Choose by search demand (a famous name or event), following GROWTH.md §5.
+   - After Dec 20, add a 45-60 min "Full Stories" compilation of L-004..L-007.
+4. Weekly review: GROWTH.md §11.
