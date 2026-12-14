@@ -1,5 +1,6 @@
 name: Channel insights
 on: workflow_dispatch
+permissions: {contents: write}
 jobs:
   insights:
     runs-on: ubuntu-latest
