@@ -13,7 +13,7 @@ jobs:
       - name: Render the survival-stories banner
         run: |
           cd editor && npm ci --silent
-          npx remotion still src/index.ts Banner ../brand/Banner.png --props='{"tagline":"TRUE SURVIVAL STORIES · NEW STORY EVERY OTHER DAY"}'
+          npx remotion still src/index.ts Banner ../brand/Banner.png --props='{"tagline":"TRUE SURVIVAL STORIES · ILLUSTRATED"}'
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
