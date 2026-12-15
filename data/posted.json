@@ -130,12 +130,18 @@
   },
   "C-L004b": {
     "public_at": "2026-12-15T17:45:26Z",
-    "comment_pending": {
-      "id": "mvN4Th4T3Wk",
-      "text": "What would you have done first? \ud83d\udc47"
-    },
     "youtube": "mvN4Th4T3Wk",
     "youtube_at": "2026-12-15T17:26+00:00",
     "date": "2026-12-15T17:26+00:00"
+  },
+  "C-L004d": {
+    "public_at": "2026-12-15T22:28:23Z",
+    "comment_pending": {
+      "id": "L2PzcI2T4d4",
+      "text": "What would you have done? \ud83d\udc47"
+    },
+    "youtube": "L2PzcI2T4d4",
+    "youtube_at": "2026-12-15T22:09+00:00",
+    "date": "2026-12-15T22:09+00:00"
   }
 }
