@@ -154,12 +154,18 @@
   },
   "C-L005a": {
     "public_at": "2026-12-16T17:42:10Z",
-    "comment_pending": {
-      "id": "2EPkztKbFAw",
-      "text": "Would you have gone down into the dark? \ud83d\udc47"
-    },
     "youtube": "2EPkztKbFAw",
     "youtube_at": "2026-12-16T17:22+00:00",
     "date": "2026-12-16T17:22+00:00"
+  },
+  "C-L005b": {
+    "public_at": "2026-12-16T22:52:04Z",
+    "comment_pending": {
+      "id": "BwuKKpJ7PhM",
+      "text": "What keeps you going when it gets hard? \ud83d\udc47"
+    },
+    "youtube": "BwuKKpJ7PhM",
+    "youtube_at": "2026-12-16T22:32+00:00",
+    "date": "2026-12-16T22:32+00:00"
   }
 }
