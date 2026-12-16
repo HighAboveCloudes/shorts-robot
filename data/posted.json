@@ -142,22 +142,24 @@
   },
   "L-005": {
     "public_at": "2026-12-16T03:12:06Z",
-    "comment_pending": {
-      "id": "t09M2JOzDOE",
-      "text": "Would you have cut the rope if you were Simon? Be honest. \ud83d\udc47"
-    },
     "youtube_long": "t09M2JOzDOE",
     "youtube_long_at": "2026-12-16T01:12+00:00",
     "date": "2026-12-16T01:12+00:00"
   },
   "T-L005": {
     "public_at": "2026-12-16T03:12:06Z",
-    "comment_pending": {
-      "id": "X4llmnC4NNM",
-      "text": "Would you have made it? Full story on the channel. \ud83d\udc47"
-    },
     "youtube": "X4llmnC4NNM",
     "youtube_at": "2026-12-16T01:15+00:00",
     "date": "2026-12-16T01:15+00:00"
+  },
+  "C-L005a": {
+    "public_at": "2026-12-16T17:42:10Z",
+    "comment_pending": {
+      "id": "2EPkztKbFAw",
+      "text": "Would you have gone down into the dark? \ud83d\udc47"
+    },
+    "youtube": "2EPkztKbFAw",
+    "youtube_at": "2026-12-16T17:22+00:00",
+    "date": "2026-12-16T17:22+00:00"
   }
 }
