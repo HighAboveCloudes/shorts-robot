@@ -190,12 +190,18 @@
   },
   "C-L006a": {
     "public_at": "2026-12-18T17:34:47Z",
-    "comment_pending": {
-      "id": "Hylh66whj2s",
-      "text": "How long could you last out there? \ud83d\udc47"
-    },
     "youtube": "Hylh66whj2s",
     "youtube_at": "2026-12-18T17:15+00:00",
     "date": "2026-12-18T17:15+00:00"
+  },
+  "C-L006b": {
+    "public_at": "2026-12-18T22:28:49Z",
+    "comment_pending": {
+      "id": "p3_GBOZ1ir4",
+      "text": "Could you have done this? \ud83d\udc47"
+    },
+    "youtube": "p3_GBOZ1ir4",
+    "youtube_at": "2026-12-18T22:09+00:00",
+    "date": "2026-12-18T22:09+00:00"
   }
 }
