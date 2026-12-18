@@ -178,22 +178,24 @@
   },
   "L-006": {
     "public_at": "2026-12-18T02:40:45Z",
-    "comment_pending": {
-      "id": "Qg0o0tBh87U",
-      "text": "What would you have done first on that raft? \ud83d\udc47"
-    },
     "youtube_long": "Qg0o0tBh87U",
     "youtube_long_at": "2026-12-18T00:40+00:00",
     "date": "2026-12-18T00:40+00:00"
   },
   "T-L006": {
     "public_at": "2026-12-18T02:40:45Z",
-    "comment_pending": {
-      "id": "Df-_todM2tk",
-      "text": "Would you have made it? Full story on the channel. \ud83d\udc47"
-    },
     "youtube": "Df-_todM2tk",
     "youtube_at": "2026-12-18T00:44+00:00",
     "date": "2026-12-18T00:44+00:00"
+  },
+  "C-L006a": {
+    "public_at": "2026-12-18T17:34:47Z",
+    "comment_pending": {
+      "id": "Hylh66whj2s",
+      "text": "How long could you last out there? \ud83d\udc47"
+    },
+    "youtube": "Hylh66whj2s",
+    "youtube_at": "2026-12-18T17:15+00:00",
+    "date": "2026-12-18T17:15+00:00"
   }
 }
