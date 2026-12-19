@@ -202,12 +202,18 @@
   },
   "C-L006c": {
     "public_at": "2026-12-19T17:28:39Z",
-    "comment_pending": {
-      "id": "_OzEoTrBkWc",
-      "text": "Did you know this record? \ud83d\udc47"
-    },
     "youtube": "_OzEoTrBkWc",
     "youtube_at": "2026-12-19T17:09+00:00",
     "date": "2026-12-19T17:09+00:00"
+  },
+  "C-L006d": {
+    "public_at": "2026-12-19T22:48:42Z",
+    "comment_pending": {
+      "id": "PoBrkBu0RVQ",
+      "text": "Which rule would be hardest for you? \ud83d\udc47"
+    },
+    "youtube": "PoBrkBu0RVQ",
+    "youtube_at": "2026-12-19T22:29+00:00",
+    "date": "2026-12-19T22:29+00:00"
   }
 }
