@@ -214,22 +214,24 @@
   },
   "L-007": {
     "public_at": "2026-12-20T02:58:52Z",
-    "comment_pending": {
-      "id": "PMB1V-kigeA",
-      "text": "Who do you know who never gave up for their family? \ud83d\udc47"
-    },
     "youtube_long": "PMB1V-kigeA",
     "youtube_long_at": "2026-12-20T00:59+00:00",
     "date": "2026-12-20T00:59+00:00"
   },
   "T-L007": {
     "public_at": "2026-12-20T02:58:52Z",
-    "comment_pending": {
-      "id": "LFxgoacmpiY",
-      "text": "Would you have made it? Full story on the channel. \ud83d\udc47"
-    },
     "youtube": "LFxgoacmpiY",
     "youtube_at": "2026-12-20T01:01+00:00",
     "date": "2026-12-20T01:01+00:00"
+  },
+  "C-L007a": {
+    "public_at": "2026-12-20T17:27:30Z",
+    "comment_pending": {
+      "id": "Y-SyrxHKWWc",
+      "text": "Would you have stayed or run? \ud83d\udc47"
+    },
+    "youtube": "Y-SyrxHKWWc",
+    "youtube_at": "2026-12-20T17:08+00:00",
+    "date": "2026-12-20T17:08+00:00"
   }
 }
