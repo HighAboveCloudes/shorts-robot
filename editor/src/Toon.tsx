@@ -47,6 +47,10 @@ const LOOKS: Record<string, Look> = {
   poon: {hair: '#16110e', hairStyle: 'short', top: '#f3f0e6', bottom: '#2e2e33', skin: '#e2b48a', shoes: '#2a2420'},
   fisher1: {hair: '#16110e', hairStyle: 'strawhat', hat: '#e0c06a', top: '#e8d48a', bottom: '#4a5a7a', skin: '#a8724a'},
   fisher2: {hair: '#16110e', hairStyle: 'short', top: '#b8453a', bottom: '#3d4a5e', skin: '#8f5d3b'},
+  // N-001 Vesna Vulovic (Shorts v4)
+  vesna: {hair: '#e0b45c', hairStyle: 'long', top: '#2c4a86', dress: true, shoes: '#22242c', sleeves: 'long'},
+  vesna2: {hair: '#4a2c1c', hairStyle: 'bun', top: '#2c4a86', dress: true, shoes: '#22242c', sleeves: 'long'},
+  honke: {hair: '#8a8278', hairStyle: 'cap', top: '#5d5a3c', bottom: '#3a3530', jacket: true, sleeves: 'long'},
   // L-007 Ada Blackjack
   ada: {hair: '#141010', hairStyle: 'braids', top: '#9a5a3a', dress: true, skin: '#cf9a70', parka: '#7a4a2a', shoes: '#5a3a22'},
   boy: {hair: '#141010', hairStyle: 'short', top: '#6aa0c8', bottom: '#3d4a5e', skin: '#cf9a70'},

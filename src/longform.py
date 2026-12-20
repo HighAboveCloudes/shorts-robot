@@ -92,7 +92,7 @@ def build_long(script_path):
                                                                speed=sc.get("speed", 1.0), lead=0.3, scene_gap=sc.get("scene_gap", 0.15),
                                                                sentence_gap=sc.get("sentence_gap", 0.3),
                                                                voices=sc.get("voices"))
-    duration = len(voice) / audio.SR + 2.0
+    duration = len(voice) / audio.SR + sc.get("tail", 2.0)   # a looping Short (v4) ends almost on its last word
     print(f"[{vid}] voice ready: {duration/60:.1f} min ({time.time()-t0:.0f}s)")
     write_srt(words, ROOT / "out" / f"{vid}.srt")
 
@@ -288,7 +288,7 @@ def _release_files(vid, job, prefix, want=None):
     return got
 
 
-TOON_KEYS = ("figs", "fx", "cam", "day", "map", "visual", "card", "seats", "canoe", "rope", "raft", "cat")
+TOON_KEYS = ("figs", "fx", "cam", "day", "map", "visual", "card", "seats", "canoe", "rope", "raft", "cat", "z")
 
 
 def toon_row(s, have):
@@ -408,7 +408,9 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
     th = sc.get("thumb") or {}
     want = {f"bg-{s['bg']}.jpg" for s in sc["scenes"] + [th.get("scene") or {}] if s.get("bg")}
     want |= {f"bg-{k}.jpg" for k in (th.get("poster_bg"), (sc.get("cover") or {}).get("bg")) if k}
-    have = _release_files(sc.get("bg_from", vid), job, "bg-", want)   # only the backgrounds this video uses
+    src, have = sc.get("bg_from", vid), set()   # only the backgrounds this video uses; a v4 Short may mix several stories
+    for r in src if isinstance(src, list) else [src]:
+        if want - have: have |= _release_files(r, job, "bg-", want - have)
     scenes, n_ch = [], 0
     for i, s in enumerate(sc["scenes"]):
         st = 0.0 if i == 0 else scene_times[i][0]
@@ -417,12 +419,12 @@ def _build_toon(sc, job, vid, duration, scene_times, words, t0):
         if s.get("chapter"):
             n_ch += 1; row["chapter"] = {"n": n_ch, "title": s["chapter"]}
         scenes.append(row)
-    for i in closeups(sc["scenes"]):
+    for i in [] if sc.get("full") else closeups(sc["scenes"]):   # v4 frames its own close-ups (FullToon)
         scenes[i]["cam"] = "face"
     props = {"durationSec": round(duration, 3), "voice": "mix.wav", "words": words, "scenes": scenes, "fadeIn": sc.get("fade_in", 0)}
     out = ROOT / "out" / f"{vid}.mp4"
     if sc.get("vertical"):
-        props.update(hook=sc.get("hook", ""), cta=sc.get("cta", "FULL STORY ON OUR CHANNEL"))
+        props.update(full=bool(sc.get("full")), hook=sc.get("hook", ""), cta=sc.get("cta", "FULL STORY ON OUR CHANNEL"))
         (job / "props.json").write_text(json.dumps(props))
         _remotion(["render", "src/index.ts", "TrailerToon", str(out), f"--props={job/'props.json'}", f"--public-dir={job}",
                    "--codec=h264", "--crf=19", "--concurrency=100%"])

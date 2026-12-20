@@ -12,7 +12,7 @@ import {HEAD, K} from './Toon';
 const FPS = 30;
 const RED = '#FF3348';
 const GOLD = '#FFD23F';
-export type TrailerProps = LongToonProps & {hook: string; cta?: string};
+export type TrailerProps = LongToonProps & {hook: string; cta?: string; full?: boolean};
 
 const chunks = (words: Word[]) => {
   const out: Word[][] = []; let cur: Word[] = [];
@@ -24,14 +24,14 @@ const chunks = (words: Word[]) => {
   return out;
 };
 
-const BigSubs: React.FC<{words: Word[]}> = ({words}) => {
+const BigSubs: React.FC<{words: Word[]; top?: number}> = ({words, top = 1452}) => {
   const f = useCurrentFrame(); const now = f / FPS;
   const gs = React.useMemo(() => chunks(words), [words]);
   const i = gs.findIndex((g, k) => now >= g[0].s - 0.05 && now < (gs[k + 1] ? gs[k + 1][0].s - 0.05 : g[g.length - 1].e + 0.6));
   if (i < 0) return null;
   const g = gs[i]; const p = spring({frame: f - Math.round(g[0].s * FPS), fps: FPS, config: {damping: 13, stiffness: 180}});
   return (
-    <div style={{position: 'absolute', top: 1452, width: '100%', textAlign: 'center', padding: '0 130px', transform: `scale(${0.85 + 0.15 * p})`}}>
+    <div style={{position: 'absolute', top, width: '100%', textAlign: 'center', padding: '0 130px', transform: `scale(${0.85 + 0.15 * p})`}}>
       {g.map((w, k) => <span key={k} style={{fontFamily: 'Anton', fontSize: 96, lineHeight: 1.1, margin: '0 12px', display: 'inline-block', textTransform: 'uppercase',
         color: w.emph ? GOLD : now >= w.s - 0.03 ? '#fff' : 'rgba(255,255,255,.55)', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill',
         textShadow: '0 6px 18px rgba(0,0,0,.85)'}}>{w.t}</span>)}
@@ -39,7 +39,41 @@ const BigSubs: React.FC<{words: Word[]}> = ({words}) => {
   );
 };
 
-export const TrailerToon: React.FC<TrailerProps> = (p) => {
+// Shorts v4 (docs/GROWTH.md §7): one whole story in ~25 s. The scene fills the phone (no boxed window, no header bar),
+// the shot size changes on every scene, the hook shows only at the start, and the last frame cuts straight into the first.
+const FullToon: React.FC<TrailerProps> = (p) => {
+  const f = useCurrentFrame(); const now = f / FPS;
+  const i = Math.max(0, p.scenes.findIndex((s) => now >= s.s && now < s.e));
+  const cur = p.scenes[i];
+  const BASE = 1920 / 1080;
+  const live = (cur.figs || []).filter((g) => !g.dim);
+  const lead = live.length ? live.reduce((a, b) => ((b.size || 1) > (a.size || 1) ? b : a)) : null;
+  const xs = live.map((g) => g.x), spread = xs.length ? Math.max(...xs) - Math.min(...xs) : 0;
+  const t = interpolate(now, [cur.s, cur.e], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const Z = (cur.z || (lead && spread < 250 && i % 2 ? 2.35 : BASE)) * (1 + 0.06 * t);
+  const cx = lead ? (spread > 0 && spread < 450 ? (Math.max(...xs) + Math.min(...xs)) / 2 : lead.x) : 960;
+  const cy = lead ? lead.y - (HEAD[lead.pose || 'stand'] ?? 60) * (lead.size || 1) * K : 540;
+  const wx = Math.min(0, Math.max(1080 - Z * 1920, 540 - Z * cx)), wy = Math.min(0, Math.max(1920 - Z * 1080, 800 - Z * cy));
+  const hookOut = interpolate(now, [2.6, 2.9], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const words = p.hook.split(' ');
+  return (
+    <AbsoluteFill style={{background: '#0b0b0d', overflow: 'hidden'}}>
+      <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `translate(${wx}px, ${wy}px) scale(${Z})`, transformOrigin: '0 0'}}>
+        <LongToon {...p} subs={false} />
+      </div>
+      {hookOut > 0 && <div style={{position: 'absolute', top: 230, width: '100%', textAlign: 'center', padding: '0 90px', opacity: hookOut}}>
+        <div style={{fontFamily: 'Anton', fontSize: 124, lineHeight: 1.05, textTransform: 'uppercase', textWrap: 'balance' as React.CSSProperties['textWrap'], WebkitTextStroke: '12px #000', paintOrder: 'stroke fill', textShadow: '0 8px 24px rgba(0,0,0,.8)'}}>
+          {words.map((w, k) => <span key={k} style={{color: k >= words.length - 2 ? GOLD : '#fff'}}>{w} </span>)}
+        </div>
+      </div>}
+      <BigSubs words={p.words} top={1330} />
+    </AbsoluteFill>
+  );
+};
+
+export const TrailerToon: React.FC<TrailerProps> = (p) => p.full ? <FullToon {...p} /> : <BoxedToon {...p} />;
+
+const BoxedToon: React.FC<TrailerProps> = (p) => {
   const f = useCurrentFrame(); const now = f / FPS;
   const cur = p.scenes.find((s) => now >= s.s && now < s.e) || p.scenes[0];
   const pop = spring({frame: f, fps: FPS, config: {damping: 12}});

@@ -1,0 +1,231 @@
+{
+ "id": "N-001",
+ "style": "long",
+ "render": "toon",
+ "vertical": true,
+ "full": true,
+ "voice": "af_heart",
+ "speed": 1.12,
+ "sentence_gap": 0.12,
+ "scene_gap": 0.06,
+ "tail": 0.3,
+ "music": "warm",
+ "sfx": "soft",
+ "music_seed": 71,
+ "fade_in": 0,
+ "bg_from": [
+  "L-004",
+  "L-005"
+ ],
+ "hook": "33,000 FEET. NO PARACHUTE.",
+ "scenes": [
+  {
+   "lines": [
+    "She fell thirty three thousand feet without a parachute, and lived."
+   ],
+   "bg": "mountains_far",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "fall",
+     "face": "shock",
+     "x": 960,
+     "y": 480
+    }
+   ],
+   "fx": [
+    
+   ],
+   "cam": "shake",
+   "z": 2.1,
+   "music": "on",
+   "hit": "boom"
+  },
+  {
+   "lines": [
+    "Vesna wasn't even supposed to be on that plane."
+   ],
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "stand",
+     "face": "happy",
+     "x": 960,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "lines": [
+    "She said the airline mixed her up with another Vesna."
+   ],
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "stand",
+     "face": "neutral",
+     "x": 800,
+     "y": 1010
+    },
+    {
+     "who": "vesna2",
+     "pose": "wave",
+     "face": "happy",
+     "x": 1130,
+     "y": 1010,
+     "flip": true
+    }
+   ],
+   "music": "low"
+  },
+  {
+   "lines": [
+    "Then it blew apart in the sky."
+   ],
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "panic",
+     "face": "scared",
+     "x": 960,
+     "y": 1010
+    }
+   ],
+   "fx": [
+    "debris"
+   ],
+   "cam": "shake",
+   "music": "cut"
+  },
+  {
+   "lines": [
+    "Everyone else on board died."
+   ],
+   "bg": "ridge_storm",
+   "fx": [
+    "snow"
+   ],
+   "cam": "slow"
+  },
+  {
+   "lines": [
+    "But on a snowy mountain, a villager heard screaming."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "honke",
+     "pose": "holdhead",
+     "face": "shock",
+     "x": 900,
+     "y": 1010
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "music": "on"
+  },
+  {
+   "lines": [
+    "He had been a medic in the war. He kept her alive."
+   ],
+   "bg": "ridge_storm",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "sitground",
+     "face": "pain",
+     "x": 850,
+     "y": 1010,
+     "torn": true
+    },
+    {
+     "who": "honke",
+     "pose": "kneel",
+     "face": "determined",
+     "x": 1130,
+     "y": 1010,
+     "flip": true
+    }
+   ],
+   "fx": [
+    "snow"
+   ]
+  },
+  {
+   "lines": [
+    "Her skull was fractured. Both legs were broken."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "sitground",
+     "face": "sad",
+     "x": 900,
+     "y": 1010,
+     "hurt": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    "But she walked again."
+   ],
+   "bg": "hospital",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "walk",
+     "face": "determined",
+     "x": 900,
+     "y": 1010
+    }
+   ],
+   "music": "swell"
+  },
+  {
+   "lines": [
+    "And then, she asked for her old job back."
+   ],
+   "bg": "cabin",
+   "figs": [
+    {
+     "who": "vesna",
+     "pose": "wave",
+     "face": "happy",
+     "x": 960,
+     "y": 1010
+    }
+   ],
+   "z": 2.35
+  }
+ ],
+ "cover": {
+  "text": "NO PARACHUTE",
+  "accent": "NO",
+  "bg": "mountains_far",
+  "hero": {
+   "who": "vesna",
+   "face": "shock",
+   "pose": "panic"
+  }
+ },
+ "youtube": {
+  "title": "She Fell 33,000 Feet Without a Parachute and Lived | Vesna Vulovi\u0107",
+  "ai_realistic": false,
+  "tags": [
+   "vesna vulovic",
+   "survival story",
+   "true story",
+   "plane crash survivor",
+   "world record"
+  ],
+  "description": "On January 26, 1972, flight attendant Vesna Vulovi\u0107 was the only survivor of JAT Flight 367. Guinness World Records lists hers as the highest fall survived without a parachute. True story, illustrated.\n#truestory #survival #shorts",
+  "comment": "Would you ever get on a plane again? \ud83d\udc47"
+ }
+}

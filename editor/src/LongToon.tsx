@@ -18,7 +18,7 @@ export type MapSpec = {stage?: 'home' | 'flight' | 'crash' | 'route'; progress?:
 export type TScene = {s: number; e: number; bg?: string; figs?: ToonFig[]; fx?: string[]; cam?: string; day?: number; map?: MapSpec;
   visual?: SVisual; chapter?: {n: number; title: string}; card?: {big: string; small?: string; red?: boolean}; seats?: {x: number; y: number; size?: number; rot?: number}[]; canoe?: {x: number; y: number; size?: number};
   rope?: [number, number, number, number][]; raft?: {x: number; y: number; size?: number}; cat?: {x: number; y: number; size?: number};
-  light?: number[]};   // light: per-channel multipliers that match the drawn characters to the background's light (longform.py)
+  z?: number; light?: number[]};   // light: per-channel multipliers that match the drawn characters to the background's light (longform.py)
 
 // Close-up camera (cam "face"): push in on the lead character's head. Head height above the feet per pose, in Toon units.
 export const faceBox = (sc: TScene, p: number) => {
