@@ -238,12 +238,18 @@
   },
   "C-L007c": {
     "public_at": "2026-12-21T17:36:23Z",
-    "comment_pending": {
-      "id": "3c8gws1zunI",
-      "text": "What would keep you going? \ud83d\udc47"
-    },
     "youtube": "3c8gws1zunI",
     "youtube_at": "2026-12-21T17:16+00:00",
     "date": "2026-12-21T17:16+00:00"
+  },
+  "C-L007d": {
+    "public_at": "2026-12-21T22:44:53Z",
+    "comment_pending": {
+      "id": "Mb1S4_vCw-Y",
+      "text": "Would you have survived? \ud83d\udc47"
+    },
+    "youtube": "Mb1S4_vCw-Y",
+    "youtube_at": "2026-12-21T22:25+00:00",
+    "date": "2026-12-21T22:25+00:00"
   }
 }
