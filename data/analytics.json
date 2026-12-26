@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T00:18+00:00",
+ "at": "2026-12-26T00:02+00:00",
  "ids": {
   "6oB-22gT5l4": "day-001",
   "ZGoGdoao1sY": "day-002",
@@ -45,7 +45,7 @@
   "Mb1S4_vCw-Y": "C-L007d"
  },
  "channel": {
-  "viewCount": "19291",
+  "viewCount": "19293",
   "subscriberCount": "31",
   "hiddenSubscriberCount": false,
   "videoCount": "42"
@@ -312,6 +312,19 @@
    "subscribersLost": 0
   },
   {
+   "video": "3c8gws1zunI",
+   "views": 133,
+   "engagedViews": 44,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 37.95,
+   "likes": 0,
+   "shares": 0,
+   "comments": 1,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  },
+  {
    "video": "Df-_todM2tk",
    "views": 115,
    "engagedViews": 46,
@@ -319,6 +332,19 @@
    "averageViewDuration": 32,
    "averageViewPercentage": 53.03,
    "likes": 1,
+   "shares": 0,
+   "comments": 1,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  },
+  {
+   "video": "Mb1S4_vCw-Y",
+   "views": 115,
+   "engagedViews": 36,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 26.51,
+   "likes": 2,
    "shares": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -338,13 +364,13 @@
    "subscribersLost": 0
   },
   {
-   "video": "3c8gws1zunI",
-   "views": 62,
-   "engagedViews": 27,
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 44.81,
-   "likes": 0,
+   "video": "p3_GBOZ1ir4",
+   "views": 57,
+   "engagedViews": 19,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 48.65,
+   "likes": 1,
    "shares": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -358,32 +384,6 @@
    "averageViewDuration": 162,
    "averageViewPercentage": 17.44,
    "likes": 0,
-   "shares": 0,
-   "comments": 1,
-   "subscribersGained": 0,
-   "subscribersLost": 0
-  },
-  {
-   "video": "p3_GBOZ1ir4",
-   "views": 56,
-   "engagedViews": 19,
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 48.65,
-   "likes": 1,
-   "shares": 0,
-   "comments": 1,
-   "subscribersGained": 0,
-   "subscribersLost": 0
-  },
-  {
-   "video": "Mb1S4_vCw-Y",
-   "views": 43,
-   "engagedViews": 19,
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 27.9,
-   "likes": 2,
    "shares": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -443,7 +443,7 @@
   },
   {
    "video": "BwuKKpJ7PhM",
-   "views": 14,
+   "views": 16,
    "engagedViews": 7,
    "estimatedMinutesWatched": 3,
    "averageViewDuration": 31,
@@ -714,14 +714,20 @@
    "views": 137,
    "estimatedMinutesWatched": 24,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-23",
+   "views": 146,
+   "estimatedMinutesWatched": 11,
+   "subscribersGained": 0
   }
  ],
  "content_type": [
   {
    "creatorContentType": "shorts",
-   "views": 19051,
-   "engagedViews": 8971,
-   "estimatedMinutesWatched": 2987,
+   "views": 19197,
+   "engagedViews": 9005,
+   "estimatedMinutesWatched": 2999,
    "subscribersGained": 33
   },
   {
@@ -735,17 +741,17 @@
  "traffic": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 18182,
-   "estimatedMinutesWatched": 2843
+   "views": 18323,
+   "estimatedMinutesWatched": 2855
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 455,
+   "views": 459,
    "estimatedMinutesWatched": 69
   },
   {
    "insightTrafficSourceType": "YT_OTHER_PAGE",
-   "views": 220,
+   "views": 221,
    "estimatedMinutesWatched": 31
   },
   {
@@ -864,7 +870,7 @@
  "subscribed": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 19088,
+   "views": 19234,
    "averageViewDuration": 18
   },
   {
@@ -948,19 +954,19 @@
  "device": [
   {
    "deviceType": "MOBILE",
-   "views": 14586
+   "views": 14701
   },
   {
    "deviceType": "TABLET",
-   "views": 1649
+   "views": 1667
   },
   {
    "deviceType": "TV",
-   "views": 1517
+   "views": 1524
   },
   {
    "deviceType": "DESKTOP",
-   "views": 1377
+   "views": 1383
   }
  ],
  "traffic_per_video": {
@@ -1601,7 +1607,7 @@
   "C-L005b": [
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 6
+    "views": 8
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
@@ -1713,7 +1719,7 @@
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 6
+    "views": 7
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
@@ -1823,11 +1829,11 @@
   "C-L007c": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 51
+    "views": 120
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 7
+    "views": 8
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
@@ -1835,7 +1841,7 @@
    },
    {
     "insightTrafficSourceType": "YT_OTHER_PAGE",
-    "views": 1
+    "views": 2
    },
    {
     "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -1845,7 +1851,7 @@
   "C-L007d": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 38
+    "views": 110
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
