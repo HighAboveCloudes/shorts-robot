@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T00:11+00:00",
+ "at": "2026-12-28T00:18+00:00",
  "ids": {
   "6oB-22gT5l4": "day-001",
   "ZGoGdoao1sY": "day-002",
@@ -45,7 +45,7 @@
   "Mb1S4_vCw-Y": "C-L007d"
  },
  "channel": {
-  "viewCount": "19295",
+  "viewCount": "19298",
   "subscriberCount": "31",
   "hiddenSubscriberCount": false,
   "videoCount": "42"
@@ -110,7 +110,7 @@
    "estimatedMinutesWatched": 141,
    "averageViewDuration": 12,
    "averageViewPercentage": 71.39,
-   "likes": 19,
+   "likes": 18,
    "shares": 2,
    "comments": 0,
    "subscribersGained": 0,
@@ -123,7 +123,7 @@
    "estimatedMinutesWatched": 138,
    "averageViewDuration": 12,
    "averageViewPercentage": 62.97999999999999,
-   "likes": 20,
+   "likes": 19,
    "shares": 0,
    "comments": 1,
    "subscribersGained": 2,
@@ -248,7 +248,7 @@
   },
   {
    "video": "k712xLHGero",
-   "views": 510,
+   "views": 511,
    "engagedViews": 160,
    "estimatedMinutesWatched": 46,
    "averageViewDuration": 12,
@@ -261,7 +261,7 @@
   },
   {
    "video": "u1TFqo8Rawc",
-   "views": 449,
+   "views": 450,
    "engagedViews": 261,
    "estimatedMinutesWatched": 188,
    "averageViewDuration": 39,
@@ -726,12 +726,18 @@
    "views": 2,
    "estimatedMinutesWatched": 0,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-25",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
   }
  ],
  "content_type": [
   {
    "creatorContentType": "shorts",
-   "views": 19199,
+   "views": 19201,
    "engagedViews": 9006,
    "estimatedMinutesWatched": 2999,
    "subscribersGained": 33
@@ -747,7 +753,7 @@
  "traffic": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 18324,
+   "views": 18326,
    "estimatedMinutesWatched": 2855
   },
   {
@@ -876,7 +882,7 @@
  "subscribed": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 19236,
+   "views": 19238,
    "averageViewDuration": 18
   },
   {
@@ -960,7 +966,7 @@
  "device": [
   {
    "deviceType": "MOBILE",
-   "views": 14703
+   "views": 14705
   },
   {
    "deviceType": "TABLET",
@@ -1157,7 +1163,7 @@
   "t-1211": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 485
+    "views": 486
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
@@ -1485,7 +1491,7 @@
   "C-L004c": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 420
+    "views": 421
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
