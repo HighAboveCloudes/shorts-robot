@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T00:18+00:00",
+ "at": "2026-12-29T00:31+00:00",
  "ids": {
   "6oB-22gT5l4": "day-001",
   "ZGoGdoao1sY": "day-002",
@@ -45,7 +45,7 @@
   "Mb1S4_vCw-Y": "C-L007d"
  },
  "channel": {
-  "viewCount": "19298",
+  "viewCount": "19299",
   "subscriberCount": "31",
   "hiddenSubscriberCount": false,
   "videoCount": "42"
@@ -274,7 +274,7 @@
   },
   {
    "video": "X4llmnC4NNM",
-   "views": 345,
+   "views": 346,
    "engagedViews": 181,
    "estimatedMinutesWatched": 74,
    "averageViewDuration": 23,
@@ -287,7 +287,7 @@
   },
   {
    "video": "_OzEoTrBkWc",
-   "views": 334,
+   "views": 335,
    "engagedViews": 199,
    "estimatedMinutesWatched": 128,
    "averageViewDuration": 36,
@@ -313,7 +313,7 @@
   },
   {
    "video": "3c8gws1zunI",
-   "views": 133,
+   "views": 134,
    "engagedViews": 44,
    "estimatedMinutesWatched": 18,
    "averageViewDuration": 22,
@@ -732,12 +732,18 @@
    "views": 2,
    "estimatedMinutesWatched": 0,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-26",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
   }
  ],
  "content_type": [
   {
    "creatorContentType": "shorts",
-   "views": 19201,
+   "views": 19204,
    "engagedViews": 9006,
    "estimatedMinutesWatched": 2999,
    "subscribersGained": 33
@@ -753,7 +759,7 @@
  "traffic": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 18326,
+   "views": 18329,
    "estimatedMinutesWatched": 2855
   },
   {
@@ -882,7 +888,7 @@
  "subscribed": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 19238,
+   "views": 19241,
    "averageViewDuration": 18
   },
   {
@@ -966,7 +972,7 @@
  "device": [
   {
    "deviceType": "MOBILE",
-   "views": 14705
+   "views": 14708
   },
   {
    "deviceType": "TABLET",
@@ -1579,7 +1585,7 @@
   "T-L005": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 332
+    "views": 333
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
@@ -1745,7 +1751,7 @@
   "C-L006c": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 320
+    "views": 321
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
@@ -1841,7 +1847,7 @@
   "C-L007c": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 120
+    "views": 121
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
