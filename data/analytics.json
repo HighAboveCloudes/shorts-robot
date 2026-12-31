@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T00:06+00:00",
+ "at": "2026-12-31T00:05+00:00",
  "ids": {
   "6oB-22gT5l4": "day-001",
   "ZGoGdoao1sY": "day-002",
@@ -45,7 +45,7 @@
   "Mb1S4_vCw-Y": "C-L007d"
  },
  "channel": {
-  "viewCount": "19304",
+  "viewCount": "19305",
   "subscriberCount": "31",
   "hiddenSubscriberCount": false,
   "videoCount": "42"
@@ -300,7 +300,7 @@
   },
   {
    "video": "L2PzcI2T4d4",
-   "views": 161,
+   "views": 162,
    "engagedViews": 103,
    "estimatedMinutesWatched": 54,
    "averageViewDuration": 28,
@@ -326,7 +326,7 @@
   },
   {
    "video": "Mb1S4_vCw-Y",
-   "views": 116,
+   "views": 117,
    "engagedViews": 36,
    "estimatedMinutesWatched": 11,
    "averageViewDuration": 15,
@@ -339,7 +339,7 @@
   },
   {
    "video": "Df-_todM2tk",
-   "views": 115,
+   "views": 116,
    "engagedViews": 46,
    "estimatedMinutesWatched": 27,
    "averageViewDuration": 32,
@@ -352,7 +352,7 @@
   },
   {
    "video": "KLorwsKYvXc",
-   "views": 107,
+   "views": 108,
    "engagedViews": 56,
    "estimatedMinutesWatched": 20,
    "averageViewDuration": 18,
@@ -365,7 +365,7 @@
   },
   {
    "video": "p3_GBOZ1ir4",
-   "views": 57,
+   "views": 58,
    "engagedViews": 19,
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 28,
@@ -744,12 +744,18 @@
    "views": 1,
    "estimatedMinutesWatched": 0,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-28",
+   "views": 5,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
   }
  ],
  "content_type": [
   {
    "creatorContentType": "shorts",
-   "views": 19205,
+   "views": 19210,
    "engagedViews": 9006,
    "estimatedMinutesWatched": 2999,
    "subscribersGained": 33
@@ -765,7 +771,7 @@
  "traffic": [
   {
    "insightTrafficSourceType": "SHORTS",
-   "views": 18330,
+   "views": 18335,
    "estimatedMinutesWatched": 2855
   },
   {
@@ -894,7 +900,7 @@
  "subscribed": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 19242,
+   "views": 19247,
    "averageViewDuration": 18
   },
   {
@@ -978,7 +984,7 @@
  "device": [
   {
    "deviceType": "MOBILE",
-   "views": 14708
+   "views": 14713
   },
   {
    "deviceType": "TABLET",
@@ -1547,7 +1553,7 @@
   "C-L004d": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 151
+    "views": 152
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
@@ -1649,7 +1655,7 @@
   "C-L004e": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 84
+    "views": 85
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
@@ -1699,7 +1705,7 @@
   "T-L006": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 108
+    "views": 109
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
@@ -1739,7 +1745,7 @@
   "C-L006b": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 47
+    "views": 48
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
@@ -1816,6 +1822,10 @@
    {
     "insightTrafficSourceType": "NO_LINK_OTHER",
     "views": 0
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 0
    }
   ],
   "C-L007a": [
@@ -1875,7 +1885,7 @@
   "C-L007d": [
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 110
+    "views": 111
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
