@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:05+00:00",
+ "at": "2027-01-01T01:00+00:00",
  "ids": {
   "6oB-22gT5l4": "day-001",
   "ZGoGdoao1sY": "day-002",
@@ -468,6 +468,19 @@
    "subscribersLost": 0
   },
   {
+   "video": "mvN4Th4T3Wk",
+   "views": 13,
+   "engagedViews": 6,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 63.9,
+   "likes": 0,
+   "shares": 0,
+   "comments": 1,
+   "subscribersGained": 0,
+   "subscribersLost": 0
+  },
+  {
    "video": "k2rbNHFdygA",
    "views": 12,
    "engagedViews": 8,
@@ -477,19 +490,6 @@
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0
-  },
-  {
-   "video": "mvN4Th4T3Wk",
-   "views": 12,
-   "engagedViews": 6,
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 63.9,
-   "likes": 0,
-   "shares": 0,
-   "comments": 1,
    "subscribersGained": 0,
    "subscribersLost": 0
   },
@@ -750,12 +750,18 @@
    "views": 5,
    "estimatedMinutesWatched": 0,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-29",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
   }
  ],
  "content_type": [
   {
    "creatorContentType": "shorts",
-   "views": 19210,
+   "views": 19211,
    "engagedViews": 9006,
    "estimatedMinutesWatched": 2999,
    "subscribersGained": 33
@@ -776,7 +782,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 460,
+   "views": 461,
    "estimatedMinutesWatched": 69
   },
   {
@@ -900,7 +906,7 @@
  "subscribed": [
   {
    "subscribedStatus": "UNSUBSCRIBED",
-   "views": 19247,
+   "views": 19248,
    "averageViewDuration": 18
   },
   {
@@ -984,7 +990,7 @@
  "device": [
   {
    "deviceType": "MOBILE",
-   "views": 14713
+   "views": 14714
   },
   {
    "deviceType": "TABLET",
@@ -1534,11 +1540,11 @@
   ],
   "C-L004b": [
    {
-    "insightTrafficSourceType": "YT_CHANNEL",
-    "views": 5
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 6
    },
    {
-    "insightTrafficSourceType": "YT_SEARCH",
+    "insightTrafficSourceType": "YT_CHANNEL",
     "views": 5
    },
    {
